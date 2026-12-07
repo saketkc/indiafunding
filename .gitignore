@@ -1,0 +1,21 @@
+# secrets and local settings
+.env
+.env.*
+.claude/settings.local.json
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# os and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+*.log
+.ruff_cache/
+.gstack/

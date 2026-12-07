@@ -1,0 +1,36 @@
+name: Update agency calls
+
+on:
+  schedule:
+    - cron: "30 1 * * *"   # 07:00 IST daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/scrape.py --selftest
+      - run: python scripts/scrape.py
+      - run: python scripts/make_feed.py
+      - name: Commit if a call changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/scraped.json feed.xml
+          # scrape.py leaves the file alone when only timestamps would change
+          git diff --cached --quiet || { git commit -m "Update agency calls" && git push; }
+      - name: Check links on active calls
+        run: python scripts/check_links.py --active
+        continue-on-error: true   # transient external 5xx/timeouts should not fail a healthy scrape run

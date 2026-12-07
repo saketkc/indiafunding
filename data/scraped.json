@@ -1,0 +1,3367 @@
+{
+ "updated": "2026-12-07T10:10:02Z",
+ "sources": {
+  "ANRF": {
+   "ok": true,
+   "count": 19,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://anrfonline.in/ANRF/resources/app_srv/serb/gl/jssrc/schemeinterval.js"
+  },
+  "ICMR": {
+   "ok": true,
+   "count": 12,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://www.icmr.gov.in/call-for-proposals"
+  },
+  "DBT": {
+   "ok": true,
+   "count": 15,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://dbt.gov.in/data-view?name=whats-new"
+  },
+  "DST": {
+   "ok": true,
+   "count": 3,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://www.dst.gov.in/cms/wp-json/post-page/initiatives?limit=100&page=1&order=&search="
+  },
+  "BIRAC": {
+   "ok": true,
+   "count": 10,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://birac.nic.in/cfp.php"
+  },
+  "DHR": {
+   "ok": true,
+   "count": 5,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://schemes.dhr.gov.in/"
+  },
+  "CSIR": {
+   "ok": true,
+   "count": 1,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://csirhrdg.res.in/Home/Index"
+  },
+  "IA": {
+   "ok": true,
+   "count": 7,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://api.indiaalliance.org/web/Fetch_All_Phase3"
+  },
+  "BFI": {
+   "ok": true,
+   "count": 1,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://blockchainforimpact.in/open-call"
+  },
+  "IHF": {
+   "ok": true,
+   "count": 1,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://www.indiahealthfund.org/request-for-proposals/"
+  },
+  "CZI": {
+   "ok": true,
+   "count": 0,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://chanzuckerberg.com/wp-json/wp/v2/czi_rfa?per_page=25&orderby=date&order=desc"
+  },
+  "BIOHUB": {
+   "ok": true,
+   "count": 1,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://biohub.org/funding/"
+  },
+  "BISWAS": {
+   "ok": true,
+   "count": 1,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://www.biswasfamilyfoundation.org/science/fast-grants"
+  },
+  "WELLCOME": {
+   "ok": true,
+   "count": 4,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://wellcome.org/research-funding/schemes"
+  },
+  "COEFF": {
+   "ok": true,
+   "count": 5,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://coefficientgiving.org/apply-for-funding/"
+  },
+  "GC": {
+   "ok": true,
+   "count": 1,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://www.grandchallenges.org/grant-opportunities"
+  },
+  "GCC": {
+   "ok": true,
+   "count": 1,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://www.grandchallenges.ca/apply-for-funding/"
+  },
+  "CEPI": {
+   "ok": true,
+   "count": 1,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://cepi.net/calls-for-proposals"
+  },
+  "IDRC": {
+   "ok": true,
+   "count": 3,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://idrc-crdi.ca/en/funding"
+  },
+  "ICGEB": {
+   "ok": true,
+   "count": 1,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://www.icgeb.org/grants/"
+  },
+  "EMBO": {
+   "ok": true,
+   "count": 1,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://www.embo.org/funding/fellowships-grants-and-career-support/global-investigator-network/"
+  },
+  "FOGARTY": {
+   "ok": false,
+   "error": "RemoteDisconnected: Remote end closed connection without response",
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://www.fic.nih.gov/Funding/Pages/Fogarty-Funding-Opps.aspx",
+   "last_ok": "2026-12-06T09:07:38Z"
+  },
+  "HORIZON": {
+   "ok": true,
+   "count": 21,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://api.tech.ec.europa.eu/search-api/prod/rest/search"
+  },
+  "RCONSORTIUM": {
+   "ok": true,
+   "count": 2,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://r-consortium.org/all-projects/callforproposals.html"
+  },
+  "AMAZON": {
+   "ok": true,
+   "count": 2,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://www.amazon.science/research-awards/call-for-proposals.rss"
+  },
+  "GOOGLE": {
+   "ok": true,
+   "count": 2,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://research.google/programs-and-events/google-academic-research-awards/"
+  },
+  "ICSSR": {
+   "ok": true,
+   "count": 1,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://icssr.org/"
+  },
+  "NUMFOCUS": {
+   "ok": true,
+   "count": 0,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://numfocus.org/programs/small-development-grants"
+  },
+  "ONLINEDST": {
+   "ok": true,
+   "count": 1,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://onlinedst.gov.in/"
+  },
+  "BRNS": {
+   "ok": true,
+   "count": 2,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://brns.res.in/"
+  },
+  "SPARC": {
+   "ok": true,
+   "count": 0,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://sparc.iitkgp.ac.in/"
+  },
+  "SLOAN": {
+   "ok": true,
+   "count": 0,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://sloan.org/grants/open-calls"
+  },
+  "CEFIPRA": {
+   "ok": true,
+   "count": 0,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://www.cefipra.org/"
+  },
+  "NIH": {
+   "ok": true,
+   "count": 10,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://api.grants.gov/v1/api/search2"
+  },
+  "WELLCOMELEAP": {
+   "ok": true,
+   "count": 3,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://wellcomeleap.org/wp-json/wp/v2/pages?per_page=100&orderby=modified&order=desc&_fields=slug,link,title,modified"
+  },
+  "SIMONS": {
+   "ok": true,
+   "count": 3,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://www.simonsfoundation.org/funding-opportunities/?status=Open"
+  },
+  "HFSP": {
+   "ok": true,
+   "count": 3,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://www.hfsp.org/funding/hfsp-funding/research-grants"
+  },
+  "EVINDIA": {
+   "ok": true,
+   "count": 1,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://mercatus.tfaforms.net/5099527"
+  },
+  "OS4SCIENCE": {
+   "ok": true,
+   "count": 1,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://os4science.org/wp-json/wp/v2/funding_opportunity?per_page=50&orderby=date&order=desc"
+  },
+  "CATALYST": {
+   "ok": true,
+   "count": 2,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://researchsoftwarecatalyst.fund/"
+  },
+  "CURIOSS": {
+   "ok": true,
+   "count": 1,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://curioss.org/resources/funding-opportunities"
+  },
+  "FLOSSFUND": {
+   "ok": true,
+   "count": 1,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://floss.fund/"
+  },
+  "FOSSUNITED": {
+   "ok": true,
+   "count": 2,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://fossunited.org/grants"
+  },
+  "SOVEREIGNTECH": {
+   "ok": true,
+   "count": 1,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://www.sovereign.tech/programs/fund"
+  },
+  "NLNET": {
+   "ok": true,
+   "count": 1,
+   "checked": "2026-12-07T10:10:02Z",
+   "url": "https://nlnet.nl/propose/"
+  }
+ },
+ "calls": [
+  {
+   "id": "anrf-2d-innovation-hub",
+   "title": "2D Innovation Hub",
+   "agency_code": "ANRF",
+   "agency": "Anusandhan National Research Foundation",
+   "agency_group": "Government of India",
+   "scheme_type": "Centre / large programme",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2025-10-15",
+   "closing_date": "2025-12-06",
+   "deadline_note": null,
+   "url": "https://anrfonline.in/ANRF/mih_anrf?HomePage=New",
+   "source": "scraper:ANRF",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "id": "birac-birac-announces-3rd-call-for-proposal-under-e-yuva-scheme-for-b-32faaf",
+   "title": "BIRAC Announces 3rd Call for Proposal Under E-Yuva Scheme for BIRACs E-Yuva Fellows",
+   "agency_code": "BIRAC",
+   "agency": "Biotechnology Industry Research Assistance Council",
+   "agency_group": "Government of India",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2025-10-15",
+   "closing_date": "2025-12-15",
+   "deadline_note": null,
+   "url": "https://birac.nic.in/cfp_view.php?id=112&scheme_type=41",
+   "source": "scraper:BIRAC",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "birac-accelerating-innovation-in-vaginal-formulations-in-support-of-w-cc7109",
+   "title": "Accelerating Innovation in Vaginal Formulations in Support of Women’s Health",
+   "agency_code": "BIRAC",
+   "agency": "Biotechnology Industry Research Assistance Council",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Life sciences & biotech",
+    "Health & medicine"
+   ],
+   "opening_date": "2025-10-28",
+   "closing_date": "2025-12-16",
+   "deadline_note": null,
+   "url": "https://birac.nic.in/cfp_view.php?id=113&scheme_type=6",
+   "source": "scraper:BIRAC",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "anrf-centre-of-excellence-for-sti-indicators-and-analytics-coe-stiia",
+   "title": "Centre of Excellence for STI INDICATORS and Analytics (COE-STIIA)",
+   "agency_code": "ANRF",
+   "agency": "Anusandhan National Research Foundation",
+   "agency_group": "Government of India",
+   "scheme_type": "Centre / large programme",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2025-11-10",
+   "closing_date": "2025-12-24",
+   "deadline_note": null,
+   "url": "https://anrfonline.in/ANRF/coe_stiia",
+   "source": "scraper:ANRF",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "birac-gci-announces-call-for-women-s-leadership-in-stem-entrepreneurship",
+   "title": "GCI ANNOUNCES CALL FOR WOMEN’S LEADERSHIP IN STEM ENTREPRENEURSHIP",
+   "agency_code": "BIRAC",
+   "agency": "Biotechnology Industry Research Assistance Council",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Life sciences & biotech",
+    "Entrepreneurship & translation"
+   ],
+   "opening_date": "2025-12-18",
+   "closing_date": "2026-01-23",
+   "deadline_note": null,
+   "url": "https://birac.nic.in/cfp_view.php?id=115&scheme_type=6",
+   "source": "scraper:BIRAC",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "birac-birac-announces-call-for-proposal-under-the-national-green-hydr-d79860",
+   "title": "BIRAC Announces Call for Proposal under the National Green Hydrogen Mission Extended Last date to apply – 05th February 2026",
+   "agency_code": "BIRAC",
+   "agency": "Biotechnology Industry Research Assistance Council",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Life sciences & biotech",
+    "Energy, climate & environment"
+   ],
+   "opening_date": "2025-12-26",
+   "closing_date": "2026-02-05",
+   "deadline_note": null,
+   "url": "https://birac.nic.in/cfp_view.php?id=116&scheme_type=52",
+   "source": "scraper:BIRAC",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "anrf-jc-bose-grant",
+   "title": "JC Bose Grant",
+   "agency_code": "ANRF",
+   "agency": "Anusandhan National Research Foundation",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2026-01-01",
+   "closing_date": "2026-02-10",
+   "deadline_note": null,
+   "url": "https://anrfonline.in/ANRF/jcbose_anrf",
+   "source": "scraper:ANRF",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "anrf-national-post-doctoral-fellowship-n-pdf",
+   "title": "National Post Doctoral Fellowship (N-PDF)",
+   "agency_code": "ANRF",
+   "agency": "Anusandhan National Research Foundation",
+   "agency_group": "Government of India",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2026-01-15",
+   "closing_date": "2026-02-20",
+   "deadline_note": null,
+   "url": "https://anrfonline.in/ANRF/npdf?HomePage=New",
+   "source": "scraper:ANRF",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "anrf-maha-critical-raw-material-research",
+   "title": "MAHA Critical Raw Material Research",
+   "agency_code": "ANRF",
+   "agency": "Anusandhan National Research Foundation",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2026-01-07",
+   "closing_date": "2026-02-24",
+   "deadline_note": null,
+   "url": "https://anrfonline.in/ANRF/crm_anrf",
+   "source": "scraper:ANRF",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "idrc-call-for-proposals-for-research-teams-human-developmental-biolo-884132",
+   "title": "Call for proposals for research teams: Human developmental biology – The Joint Canada-Israel Health Research Program Phase II (JCIHRP-II)",
+   "agency_code": "IDRC",
+   "agency": "International Development Research Centre (Canada)",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine",
+    "Life sciences & biotech"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-02-25",
+   "deadline_note": null,
+   "url": "https://idrc-crdi.ca/en/funding/call-proposals-research-teams-human-developmental-biology-joint-canada-israel-health",
+   "source": "scraper:IDRC",
+   "eligibility": "LMIC / Global South research institutions (verify region per call)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dbt-call-for-proposals-for-establishment-of-bioinformatics-computat-887e35",
+   "title": "CALL FOR PROPOSALS for Establishment of Bioinformatics & Computational Biology Centers Under BIO-GRID in the programme Area BTIS-Network (PD-137)",
+   "agency_code": "DBT",
+   "agency": "Department of Biotechnology",
+   "agency_group": "Government of India",
+   "scheme_type": "Centre / large programme",
+   "areas": [
+    "AI, data & computing",
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-02-05",
+   "closing_date": "2026-02-28",
+   "deadline_note": "Closing date is the DBT listing's end date; confirm in the call PDF",
+   "url": "https://dbt.gov.in/storage/media/buUI6VtcAi0U9t4tbvGc6R6vIfU8DL3GCypUFFBw.pdf",
+   "source": "scraper:DBT",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "idrc-2026-international-joint-initiative-for-research-harnessing-dis-6830b6",
+   "title": "2026 International Joint Initiative for Research Harnessing Disruptive Technologies to Address Global Challenges",
+   "agency_code": "IDRC",
+   "agency": "International Development Research Centre (Canada)",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Challenge / prize",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-03-03",
+   "deadline_note": null,
+   "url": "https://idrc-crdi.ca/en/funding/2026-international-joint-initiative-research-harnessing-disruptive-technologies-address",
+   "source": "scraper:IDRC",
+   "eligibility": "LMIC / Global South research institutions (verify region per call)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "anrf-anrf-translational-research-and-innovation-atri",
+   "title": "ANRF Translational Research And Innovation (ATRI)",
+   "agency_code": "ANRF",
+   "agency": "Anusandhan National Research Foundation",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Entrepreneurship & translation"
+   ],
+   "opening_date": "2026-01-15",
+   "closing_date": "2026-03-09",
+   "deadline_note": null,
+   "url": "https://anrfonline.in/ANRF/atri_anrf?HomePage=New",
+   "source": "scraper:ANRF",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "wellcomeleap-wellcome-leap-visible",
+   "title": "Wellcome Leap: VISIBLE",
+   "agency_code": "WELLCOMELEAP",
+   "agency": "Wellcome Leap",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-03-09",
+   "deadline_note": "Abstract submission deadline (11:59 PM US ET); selected performers already announced",
+   "url": "https://wellcomeleap.org/programs/visible/",
+   "source": "scraper:WELLCOMELEAP",
+   "eligibility": "Open globally to universities & research institutions worldwide (incl. India under MARFA)",
+   "total_funding": "$55M program budget",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "birac-birac-announces-call-for-under-proposal-product-commercializati-e5cad9",
+   "title": "BIRAC Announces Call for under Proposal Product Commercialization Program Fund",
+   "agency_code": "BIRAC",
+   "agency": "Biotechnology Industry Research Assistance Council",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Life sciences & biotech",
+    "Entrepreneurship & translation"
+   ],
+   "opening_date": "2026-01-08",
+   "closing_date": "2026-03-15",
+   "deadline_note": null,
+   "url": "https://birac.nic.in/cfp_view.php?id=117&scheme_type=29",
+   "source": "scraper:BIRAC",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dbt-hfsp-research-grants-application-guidelines-award-year-2027",
+   "title": "HFSP RESEARCH GRANTS, Application Guidelines – Award Year 2027",
+   "agency_code": "DBT",
+   "agency": "Department of Biotechnology",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-02-05",
+   "closing_date": "2026-03-17",
+   "deadline_note": "Closing date is the DBT listing's end date; confirm in the call PDF",
+   "url": "https://dbt.gov.in/storage/media/3qr07GDm5tLZHRzgRyNVTdspYk1cWrJSKcBY0nFE.pdf",
+   "source": "scraper:DBT",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dbt-call-for-proposals-for-biotech-hubs-in-the-north-eastern-region",
+   "title": "Call for proposals for Biotech Hubs in the North Eastern Region",
+   "agency_code": "DBT",
+   "agency": "Department of Biotechnology",
+   "agency_group": "Government of India",
+   "scheme_type": "Centre / large programme",
+   "areas": [
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-02-15",
+   "closing_date": "2026-03-30",
+   "deadline_note": "Closing date is the DBT listing's end date; confirm in the call PDF",
+   "url": "https://dbt.gov.in/storage/media/KybJUCogkwLtrmi4UtfesyllYzkTL67eJYjOcndA.pdf",
+   "source": "scraper:DBT",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "wellcome-climate-impacts-awards-unlocking-urgent-climate-action-by-makin-c95317",
+   "title": "Climate Impacts Awards: Unlocking urgent climate action by making the health effects of climate change visible",
+   "agency_code": "WELLCOME",
+   "agency": "Wellcome Trust",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine",
+    "Energy, climate & environment"
+   ],
+   "opening_date": "2026-01-20",
+   "closing_date": "2026-04-08",
+   "deadline_note": null,
+   "url": "https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2",
+   "source": "scraper:WELLCOME",
+   "eligibility": "Anywhere in the world (apart from mainland China)",
+   "total_funding": "Up to £2.5 million per award",
+   "duration": "Up to 3 years",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "simons-simons-collaborations-in-ecology-and-evolution-2027-request-for-4af49f",
+   "title": "Simons Collaborations in Ecology and Evolution – 2027 Request for Applications",
+   "agency_code": "SIMONS",
+   "agency": "Simons Foundation",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-04-15",
+   "deadline_note": "Confirm LOI/proposal cutoff (US ET) & non-US institutional eligibility on Simons page",
+   "url": "https://www.simonsfoundation.org/funding/simons-collaborations-in-ecology-and-evolution-2027/",
+   "source": "scraper:SIMONS",
+   "eligibility": "Verified non-US / international institutions eligible (excludes US-only Simons RFAs)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dbt-call-for-proposal-for-dbt-biotech-kisan",
+   "title": "Call for Proposal for DBT-Biotech KISAN",
+   "agency_code": "DBT",
+   "agency": "Department of Biotechnology",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Life sciences & biotech",
+    "Agriculture & food"
+   ],
+   "opening_date": "2026-02-23",
+   "closing_date": "2026-04-27",
+   "deadline_note": "Closing date is the DBT listing's end date; confirm in the call PDF",
+   "url": "https://dbt.gov.in/storage/media/I8pNq26krs2nCpgBhid1oErDDrmt4uDrZTRTiv9p.pdf",
+   "source": "scraper:DBT",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "rconsortium-r-consortium-isc-grants-first-grant-cycle-2026",
+   "title": "R Consortium ISC Grants — First Grant cycle - 2026",
+   "agency_code": "RCONSORTIUM",
+   "agency": "R Consortium (ISC Grants)",
+   "agency_group": "Industry / CSR",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing",
+    "Mathematics"
+   ],
+   "opening_date": "2026-04-01",
+   "closing_date": "2026-05-01",
+   "deadline_note": "Closes 11:59pm US ET; open globally for R infrastructure & statistical packages",
+   "url": "https://r-consortium.org/all-projects/callforproposals.html",
+   "source": "scraper:RCONSORTIUM",
+   "eligibility": "Open globally to individuals/teams advancing R infrastructure",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dbt-dbt-icmr-snsf-joint-research-projects-call-for-proposals-2026",
+   "title": "DBT, ICMR & SNSF Joint Research Projects: Call for Proposals 2026",
+   "agency_code": "DBT",
+   "agency": "Department of Biotechnology",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-02-05",
+   "closing_date": "2026-05-05",
+   "deadline_note": "Closing date is the DBT listing's end date; confirm in the call PDF",
+   "url": "https://dbt.gov.in/storage/media/vCPcNmW5zt96ZeHhqXX3VdHWpkB4kI0oXprtNzDR.pdf",
+   "source": "scraper:DBT",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "anrf-anrf-catalytic-partnership-program",
+   "title": "ANRF Catalytic Partnership Program",
+   "agency_code": "ANRF",
+   "agency": "Anusandhan National Research Foundation",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2026-04-01",
+   "closing_date": "2026-05-11",
+   "deadline_note": null,
+   "url": "https://anrfonline.in/ANRF/cpp_anrf?HomePage=New",
+   "source": "scraper:ANRF",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dbt-pre-announcement-dbt-research-associateship-programme",
+   "title": "PRE-ANNOUNCEMENT : DBT-Research Associateship programme",
+   "agency_code": "DBT",
+   "agency": "Department of Biotechnology",
+   "agency_group": "Government of India",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-04-09",
+   "closing_date": "2026-05-12",
+   "deadline_note": "Closing date is the DBT listing's end date; confirm in the call PDF",
+   "url": "https://dbt.gov.in/storage/media/QGA5MkMg62yGrjgSERarvi8j6FyjYJmgaNQvOFeQ.pdf",
+   "source": "scraper:DBT",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dbt-call-for-proposals-development-of-next-generation-vaccines-diag-d5cbe8",
+   "title": "Call for Proposals: Development of Next-Generation Vaccines, Diagnostics, and Therapeutics (Livestock and Animal Biotechnology & Aquaculture)",
+   "agency_code": "DBT",
+   "agency": "Department of Biotechnology",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine",
+    "Life sciences & biotech",
+    "Agriculture & food"
+   ],
+   "opening_date": "2026-04-01",
+   "closing_date": "2026-05-15",
+   "deadline_note": "Closing date is the DBT listing's end date; confirm in the call PDF",
+   "url": "https://dbt.gov.in/storage/media/3evyiwTCG0lXpC85dyTMzFv6Kup10H6S1qwLtLvW.pdf",
+   "source": "scraper:DBT",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "ia-india-alliance-phase-iii-multi-institutional-collaborative-grants",
+   "title": "India Alliance Phase III: Multi-institutional Collaborative Grants",
+   "agency_code": "IA",
+   "agency": "DBT/Wellcome Trust India Alliance",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-05-15",
+   "deadline_note": "Phase III deadline read from India Alliance API; confirm active round",
+   "url": "https://www.indiaalliance.org/phase-iii/competitions",
+   "source": "scraper:IA",
+   "eligibility": "Researchers hosted at eligible non-profit institutions in India",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "wellcomeleap-wellcome-leap-focused-antibiotics",
+   "title": "Wellcome Leap: Focused Antibiotics",
+   "agency_code": "WELLCOMELEAP",
+   "agency": "Wellcome Leap",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-05-15",
+   "deadline_note": "Abstract submission deadline (11:59 PM US ET); selected performers already announced",
+   "url": "https://wellcomeleap.org/programs/focused-antibiotics/",
+   "source": "scraper:WELLCOMELEAP",
+   "eligibility": "Open globally to universities & research institutions worldwide (incl. India under MARFA)",
+   "total_funding": "$50M program budget",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "ia-india-alliance-phase-iii-career-development-grants",
+   "title": "India Alliance Phase III: Career Development Grants",
+   "agency_code": "IA",
+   "agency": "DBT/Wellcome Trust India Alliance",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-05-18",
+   "deadline_note": "Phase III deadline read from India Alliance API; confirm active round",
+   "url": "https://www.indiaalliance.org/phase-iii/competitions",
+   "source": "scraper:IA",
+   "eligibility": "Researchers hosted at eligible non-profit institutions in India",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "ia-india-alliance-phase-iii-catalytic-collaborative-grants",
+   "title": "India Alliance Phase III: Catalytic Collaborative Grants",
+   "agency_code": "IA",
+   "agency": "DBT/Wellcome Trust India Alliance",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-05-18",
+   "deadline_note": "Phase III deadline read from India Alliance API; confirm active round",
+   "url": "https://www.indiaalliance.org/phase-iii/competitions",
+   "source": "scraper:IA",
+   "eligibility": "Researchers hosted at eligible non-profit institutions in India",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dbt-call-for-applications-under-dbt-research-associateship-dbt-ra-i-a4f002",
+   "title": "Call for Applications under DBT- Research Associateship (DBT-RA) In Biotechnology & Life Sciences For 2025-26",
+   "agency_code": "DBT",
+   "agency": "Department of Biotechnology",
+   "agency_group": "Government of India",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-04-13",
+   "closing_date": "2026-05-27",
+   "deadline_note": "Closing date is the DBT listing's end date; confirm in the call PDF",
+   "url": "https://dbt.gov.in/",
+   "source": "scraper:DBT",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dhr-call-for-the-research-proposals-for-the-year-2026-2027-for-fell-9c9f3d",
+   "title": "CALL FOR THE RESEARCH PROPOSALS FOR THE YEAR 2026-2027 FOR FELLOWSHIPS/GRANTS UNDER \"HUMAN RESOURCE DEVELOPMENT (HRD) SCHEME FOR HEALTH RESEARCH\" OF DEPARTMENT OF HEALTH RESEARCH (DHR)",
+   "agency_code": "DHR",
+   "agency": "Department of Health Research (MoHFW)",
+   "agency_group": "Government of India",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-05-30",
+   "deadline_note": null,
+   "url": "https://schemes.dhr.gov.in/uploads/advertisement/Advertisement_Call-for-Proposal-HRD-SCheme-2026-27.pdf",
+   "source": "scraper:DHR",
+   "eligibility": "Indian academic/medical institutions & researchers",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "anrf-maha-leapfrog-demonstrators",
+   "title": "MAHA Leapfrog Demonstrators",
+   "agency_code": "ANRF",
+   "agency": "Anusandhan National Research Foundation",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2026-04-23",
+   "closing_date": "2026-06-01",
+   "deadline_note": null,
+   "url": "https://anrfonline.in/ANRF/mld_anrf?HomePage=New",
+   "source": "scraper:ANRF",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "anrf-anrf-maha-drones-components-sub-assemblies-research-innovation-program",
+   "title": "ANRF MAHA Drones: Components & Sub-Assemblies Research & Innovation Program",
+   "agency_code": "ANRF",
+   "agency": "Anusandhan National Research Foundation",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Space & defence"
+   ],
+   "opening_date": "2026-04-27",
+   "closing_date": "2026-06-02",
+   "deadline_note": null,
+   "url": "https://anrfonline.in/ANRF/drone_anrf?HomePage=New",
+   "source": "scraper:ANRF",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "os4science-os4science-open-source-for-the-life-sciences",
+   "title": "OS4Science — Open Source for the Life Sciences",
+   "agency_code": "OS4SCIENCE",
+   "agency": "Open Source for Science Fund (Renaissance Philanthropy)",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "RFP / EoI (commissioned work)",
+   "areas": [
+    "AI, data & computing",
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-05-11",
+   "closing_date": "2026-06-08",
+   "deadline_note": "LOI due 2026-06-08; invited full proposals due 2026-07-21",
+   "url": "https://os4science.org/funding_opportunity/os4ls/",
+   "source": "scraper:OS4SCIENCE",
+   "eligibility": "Universities, non-profits & fiscal sponsors worldwide (incl. India; mature OSS with adoption; FCRA/ED)",
+   "total_funding": "Up to $250,000 / Up to $1,000,000",
+   "duration": "2 years",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "anrf-arg-matrics",
+   "title": "ARG-MATRICS",
+   "agency_code": "ANRF",
+   "agency": "Anusandhan National Research Foundation",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Mathematics"
+   ],
+   "opening_date": "2026-05-15",
+   "closing_date": "2026-06-10",
+   "deadline_note": null,
+   "url": "https://anrfonline.in/ANRF/arg4_anrf",
+   "source": "scraper:ANRF",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "anrf-advanced-research-grant",
+   "title": "Advanced Research Grant",
+   "agency_code": "ANRF",
+   "agency": "Anusandhan National Research Foundation",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2026-05-15",
+   "closing_date": "2026-06-10",
+   "deadline_note": null,
+   "url": "https://anrfonline.in/ANRF/arg_anrf",
+   "source": "scraper:ANRF",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dhr-extension-of-last-date-for-call-sts-and-md-thesis",
+   "title": "EXTENSION OF LAST DATE FOR CALL STS and MD Thesis",
+   "agency_code": "DHR",
+   "agency": "Department of Health Research (MoHFW)",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-06-10",
+   "deadline_note": "Extended",
+   "url": "https://schemes.dhr.gov.in/uploads/advertisement/EXTENSION%20OF%20LAST%20DATE%20FOR%20CALL%20STS%20and%20MD%20Thesis10-jun-20265PM.pdf",
+   "source": "scraper:DHR",
+   "eligibility": "Indian academic/medical institutions & researchers",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dhr-extension-of-last-date-for-call-for-research-proposals-for-the--24ea03",
+   "title": "EXTENSION OF LAST DATE FOR CALL FOR RESEARCH PROPOSALS FOR THE YEAR 2026-27",
+   "agency_code": "DHR",
+   "agency": "Department of Health Research (MoHFW)",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-06-15",
+   "deadline_note": "Extended",
+   "url": "https://schemes.dhr.gov.in/uploads/advertisement/Extension-for-HRD-call-2026-27_to-15-june-2026.pdf",
+   "source": "scraper:DHR",
+   "eligibility": "Indian academic/medical institutions & researchers",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "birac-dbt-birac-joint-call-for-proposals-on-bio-ai-for-fostering-high-bad52d",
+   "title": "DBT-BIRAC Joint Call for Proposals on ‘Bio AI’ for Fostering High Performance Biomanufacturing under BioE3 Policy : Extended Last Date 15th July,2",
+   "agency_code": "BIRAC",
+   "agency": "Biotechnology Industry Research Assistance Council",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing",
+    "Life sciences & biotech",
+    "Social sciences, policy & humanities"
+   ],
+   "opening_date": "2025-11-24",
+   "closing_date": "2026-07-15",
+   "deadline_note": null,
+   "url": "https://birac.nic.in/cfp_view.php?id=114&scheme_type=46",
+   "source": "scraper:BIRAC",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "birac-grand-challenges-india-gci-announces-open-call-for-proposals-on-a162be",
+   "title": "Grand Challenges India GCI Announces Open Call For Proposals on Breakthrough Solutions and Cost-Disruptive Innovations for Screening and Diagnosis -",
+   "agency_code": "BIRAC",
+   "agency": "Biotechnology Industry Research Assistance Council",
+   "agency_group": "Government of India",
+   "scheme_type": "Challenge / prize",
+   "areas": [
+    "Life sciences & biotech",
+    "Health & medicine"
+   ],
+   "opening_date": "2026-05-12",
+   "closing_date": "2026-07-15",
+   "deadline_note": null,
+   "url": "https://birac.nic.in/cfp_view.php?id=118&scheme_type=6",
+   "source": "scraper:BIRAC",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "biohub-accelerating-cryo-et-through-improved-vitrification-and-monitoring-rfa",
+   "title": "Accelerating Cryo-ET Through Improved Vitrification and Monitoring RFA",
+   "agency_code": "BIOHUB",
+   "agency": "Biohub (CZ Biohub Network)",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "RFP / EoI (commissioned work)",
+   "areas": [
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-06-04",
+   "closing_date": "2026-07-16",
+   "deadline_note": null,
+   "url": "https://biohub.org/funding/rfa-cryo-et-vitrification/",
+   "source": "scraper:BIOHUB",
+   "eligibility": "Global / non-US non-profit & academic institutions (check per RFA; FCRA/ED)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "anrf-maha-water-program",
+   "title": "MAHA Water Program",
+   "agency_code": "ANRF",
+   "agency": "Anusandhan National Research Foundation",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Energy, climate & environment"
+   ],
+   "opening_date": "2026-06-01",
+   "closing_date": "2026-07-18",
+   "deadline_note": null,
+   "url": "https://anrfonline.in/ANRF/mahawp_anrf?HomePage=New",
+   "source": "scraper:ANRF",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "wellcomeleap-wellcome-leap-resistance-networks",
+   "title": "Wellcome Leap: Resistance Networks",
+   "agency_code": "WELLCOMELEAP",
+   "agency": "Wellcome Leap",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Centre / large programme",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-07-22",
+   "deadline_note": "Abstract submission deadline (11:59 PM US ET); selected performers already announced",
+   "url": "https://wellcomeleap.org/programs/resistance-networks/",
+   "source": "scraper:WELLCOMELEAP",
+   "eligibility": "Open globally to universities & research institutions worldwide (incl. India under MARFA)",
+   "total_funding": "$50M program budget",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dbt-call-for-proposals-for-establishment-of-dbt-nidan-national-inhe-91fb00",
+   "title": "Call for Proposals for Establishment of “DBT-NIDAN (National Inherited Diseases Administration ) Kendras” under the UMMID Network",
+   "agency_code": "DBT",
+   "agency": "Department of Biotechnology",
+   "agency_group": "Government of India",
+   "scheme_type": "Centre / large programme",
+   "areas": [
+    "Life sciences & biotech",
+    "Health & medicine"
+   ],
+   "opening_date": "2026-06-17",
+   "closing_date": "2026-07-31",
+   "deadline_note": "Closing date is the DBT listing's end date; confirm in the call PDF",
+   "url": "https://dbt.gov.in/storage/media/oFKFQXKwweT89eeyuExsPthNpNwXt0o9Sh2rDOcp.pdf",
+   "source": "scraper:DBT",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dbt-d-e-s-i-g-n-for-bioe3-challenge-category-1",
+   "title": "D.E.S.I.G.N. for BioE3 Challenge Category 1",
+   "agency_code": "DBT",
+   "agency": "Department of Biotechnology",
+   "agency_group": "Government of India",
+   "scheme_type": "Challenge / prize",
+   "areas": [
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-07-08",
+   "closing_date": "2026-07-31",
+   "deadline_note": "Closing date is the DBT listing's end date; confirm in the call PDF",
+   "url": "https://dbt.gov.in/RFP_Category%201%20of%20D.E.S.I.G.N%20for%20BioE3%20challenge4th%20November%202025.pdf",
+   "source": "scraper:DBT",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dbt-d-e-s-i-g-n-for-bioe3-challenge-category-2",
+   "title": "D.E.S.I.G.N. for BioE3 Challenge: Category 2",
+   "agency_code": "DBT",
+   "agency": "Department of Biotechnology",
+   "agency_group": "Government of India",
+   "scheme_type": "Challenge / prize",
+   "areas": [
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-07-08",
+   "closing_date": "2026-07-31",
+   "deadline_note": "Closing date is the DBT listing's end date; confirm in the call PDF",
+   "url": "https://dbt.gov.in/RFP_Category%202%20Version%2019%20-%2023rd%20October%202025_track%20mode_SK-FINAL.pdf",
+   "source": "scraper:DBT",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dbt-design-for-bioe3-challenge-category-2-may-2026",
+   "title": "DESIGN for BioE3 Challenge Category 2, May 2026",
+   "agency_code": "DBT",
+   "agency": "Department of Biotechnology",
+   "agency_group": "Government of India",
+   "scheme_type": "Challenge / prize",
+   "areas": [
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-07-06",
+   "closing_date": "2026-07-31",
+   "deadline_note": "Closing date is the DBT listing's end date; confirm in the call PDF",
+   "url": "https://dbt.gov.in/storage/media/BZWcTdvvJRcuurmwOMlJTr9B9UGQPhQIPQb2yoJE.pdf",
+   "source": "scraper:DBT",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "anrf-national-science-chair",
+   "title": "National Science Chair",
+   "agency_code": "ANRF",
+   "agency": "Anusandhan National Research Foundation",
+   "agency_group": "Government of India",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2026-07-07",
+   "closing_date": "2026-08-10",
+   "deadline_note": null,
+   "url": "https://anrfonline.in/ANRF/nationalScienceChair?HomePage=New",
+   "source": "scraper:ANRF",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "brns-call-for-coordinated-research-projects-crps-2026",
+   "title": "Call for Coordinated Research Projects (CRPs)-2026",
+   "agency_code": "BRNS",
+   "agency": "DAE Board of Research in Nuclear Sciences (BRNS)",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2026-05-20",
+   "closing_date": "2026-08-31",
+   "deadline_note": null,
+   "url": "https://brns.res.in/content_details.php?content_id=69",
+   "source": "scraper:BRNS",
+   "eligibility": "Indian universities, IITs & recognized R&D institutions",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "hfsp-hfsp-accelerator-grants-2026-cycle-india-target-country",
+   "title": "HFSP Accelerator Grants (2026 Cycle — India Target Country)",
+   "agency_code": "HFSP",
+   "agency": "Human Frontier Science Program (HFSP)",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Life sciences & biotech"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-09-22",
+   "deadline_note": "PIs in India (1 of 7 target member countries) join newly awarded HFSP Research Grant teams starting Year 2",
+   "url": "https://www.hfsp.org/accelerator-grant",
+   "source": "scraper:HFSP",
+   "eligibility": "Explicitly targets PIs in India, Japan, NZ, Norway, Korea, Singapore, South Africa invited to join an awarded HFSP Research Grant team",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "rconsortium-r-consortium-isc-grants-second-grant-cycle-2026",
+   "title": "R Consortium ISC Grants — Second Grant cycle - 2026",
+   "agency_code": "RCONSORTIUM",
+   "agency": "R Consortium (ISC Grants)",
+   "agency_group": "Industry / CSR",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing",
+    "Mathematics"
+   ],
+   "opening_date": "2026-09-01",
+   "closing_date": "2026-10-01",
+   "deadline_note": "Closes 11:59pm US ET; open globally for R infrastructure & statistical packages",
+   "url": "https://r-consortium.org/all-projects/callforproposals.html",
+   "source": "scraper:RCONSORTIUM",
+   "eligibility": "Open globally to individuals/teams advancing R infrastructure",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dbt-call-for-proposals-on-t-cell-based-vaccines-and-biologics-in-in-1268da",
+   "title": "Call for proposals on T Cell based Vaccines and Biologics in Infectious diseases, Cancer and Autoimmune diseases",
+   "agency_code": "DBT",
+   "agency": "Department of Biotechnology",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine",
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-09-07",
+   "closing_date": "2026-10-06",
+   "deadline_note": "Closing date is the DBT listing's end date; confirm in the call PDF",
+   "url": "https://dbt.gov.in/storage/media/kD4sCpy1loK6v13u8bhOdCHaJDCxTn0B1yzs1qRY.pdf",
+   "source": "scraper:DBT",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dbt-call-for-applications-under-biotechnology-career-advancement-an-1b126a",
+   "title": "Call For Applications under BIOTECHNOLOGY CAREER ADVANCEMENT AND RE-ORIENTATION (BioCARe) PROGRAMME FOR WOMEN RESEARCHERS for 2026-27",
+   "agency_code": "DBT",
+   "agency": "Department of Biotechnology",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-08-25",
+   "closing_date": "2026-10-08",
+   "deadline_note": "Closing date is the DBT listing's end date; confirm in the call PDF",
+   "url": "https://dbt.gov.in/",
+   "source": "scraper:DBT",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "anrf-prime-minister-professorship",
+   "title": "Prime Minister Professorship",
+   "agency_code": "ANRF",
+   "agency": "Anusandhan National Research Foundation",
+   "agency_group": "Government of India",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2026-09-01",
+   "closing_date": "2026-10-15",
+   "deadline_note": null,
+   "url": "https://anrfonline.in/ANRF/PMProfessorship_anrf?HomePage=New",
+   "source": "scraper:ANRF",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "birac-birac-invites-applications-for-patent-faciliatation-under-birac-b69337",
+   "title": "BIRAC INVITES APPLICATIONS FOR PATENT FACILIATATION UNDER BIRAC-PATH PATENTING & TECHNOLOGY TRANSFER FOR HARNESSING INNOVATIONS",
+   "agency_code": "BIRAC",
+   "agency": "Biotechnology Industry Research Assistance Council",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Life sciences & biotech",
+    "Entrepreneurship & translation"
+   ],
+   "opening_date": "2026-10-01",
+   "closing_date": "2026-10-21",
+   "deadline_note": null,
+   "url": "https://birac.nic.in/cfp_view.php?id=120&scheme_type=53",
+   "source": "scraper:BIRAC",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dbt-call-for-proposals-for-microbiome-and-their-implications-to-hum-cc47c8",
+   "title": "Call for proposals for Microbiome and Their Implications to Human Health and Disease: Therapeutic Potential and Translational Opportunities. The last date for submission of proposals has been extended by one week, i.e. till 22 October 2026 (up to 11:59 PM)",
+   "agency_code": "DBT",
+   "agency": "Department of Biotechnology",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine",
+    "Life sciences & biotech",
+    "Entrepreneurship & translation"
+   ],
+   "opening_date": "2026-09-16",
+   "closing_date": "2026-10-22",
+   "deadline_note": "Closing date is the DBT listing's end date; confirm in the call PDF",
+   "url": "https://dbt.gov.in/storage/media/Gn8sCFXGM8OHPFXw1xcrAMozOL7IvYNMaxOyisoI.pdf",
+   "source": "scraper:DBT",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "birac-birac-announces-call-for-proposal-under-eyuva-scheme-for-birac--4a41fb",
+   "title": "BIRAC ANNOUNCES CALL FOR PROPOSAL UNDER EYUVA SCHEME FOR BIRAC’S E-YUVA & INNOVATION FELLOWS LAST DATE TO APPLY – 31ST OCT 2026 05:30 PM",
+   "agency_code": "BIRAC",
+   "agency": "Biotechnology Industry Research Assistance Council",
+   "agency_group": "Government of India",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Life sciences & biotech",
+    "Entrepreneurship & translation"
+   ],
+   "opening_date": "2026-10-01",
+   "closing_date": "2026-10-31",
+   "deadline_note": null,
+   "url": "https://birac.nic.in/cfp_view.php?id=119&scheme_type=41",
+   "source": "scraper:BIRAC",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "anrf-inclusivity-research-grant",
+   "title": "Inclusivity Research Grant",
+   "agency_code": "ANRF",
+   "agency": "Anusandhan National Research Foundation",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2026-10-01",
+   "closing_date": "2026-11-03",
+   "deadline_note": null,
+   "url": "https://anrfonline.in/ANRF/inrg_anrf",
+   "source": "scraper:ANRF",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "anrf-anrf-impact-centres-of-excellence-ace",
+   "title": "ANRF Impact Centres of Excellence (ACE)",
+   "agency_code": "ANRF",
+   "agency": "Anusandhan National Research Foundation",
+   "agency_group": "Government of India",
+   "scheme_type": "Centre / large programme",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2026-10-02",
+   "closing_date": "2026-11-05",
+   "deadline_note": null,
+   "url": "https://anrfonline.in/ANRF/ace_anrf?HomePage=New",
+   "source": "scraper:ANRF",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "icmr-call-for-research-proposals-only-for-the-northeastern-region-of-6ff8c9",
+   "title": "Call for Research Proposals (Only for the Northeastern Region of India) under the \"Human Resource Development (HRD- Sub Scheme for Health Research\" of the Department of Health Research (MoHFW)",
+   "agency_code": "ICMR",
+   "agency": "Indian Council of Medical Research",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-11-30",
+   "deadline_note": null,
+   "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1790596857_calln_rdhr.pdf",
+   "source": "scraper:ICMR",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "icssr-extension-of-deadline-for-2nd-call-of-icssr-senior-fellowship-3-02871c",
+   "title": "Extension of Deadline for 2nd Call of ICSSR Senior Fellowship (30.11.2026 | 06:00 PM)",
+   "agency_code": "ICSSR",
+   "agency": "Indian Council of Social Science Research",
+   "agency_group": "Government of India",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Social sciences, policy & humanities"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-11-30",
+   "deadline_note": "Extended",
+   "url": "https://icssr.org/announcements/extension-deadline-2nd-call-icssr-senior-fellowship",
+   "source": "scraper:ICSSR",
+   "eligibility": "Indian academic & research institutions",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
+   "id": "idrc-idrc-invites-applications-for-the-john-g-bene-fellowship-2026",
+   "title": "IDRC invites applications for the John G. Bene Fellowship 2026",
+   "agency_code": "IDRC",
+   "agency": "International Development Research Centre (Canada)",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-11-30",
+   "deadline_note": null,
+   "url": "https://idrc-crdi.ca/en/funding/idrc-invites-applications-john-g-bene-fellowship-2026",
+   "source": "scraper:IDRC",
+   "eligibility": "LMIC / Global South research institutions (verify region per call)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "simons-targeted-grants-to-math-ai-institutes-2027-request-for-applications",
+   "title": "Targeted Grants to Math+AI Institutes – 2027 Request for Applications",
+   "agency_code": "SIMONS",
+   "agency": "Simons Foundation",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing",
+    "Mathematics"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-12-01",
+   "deadline_note": "Confirm LOI/proposal cutoff (US ET) & non-US institutional eligibility on Simons page",
+   "url": "https://www.simonsfoundation.org/funding/targeted-grants-to-mathai-institutes-2027/",
+   "source": "scraper:SIMONS",
+   "eligibility": "Verified non-US / international institutions eligible (excludes US-only Simons RFAs)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
+   "id": "anrf-prime-minister-early-career-research-grant",
+   "title": "Prime Minister Early Career Research Grant",
+   "agency_code": "ANRF",
+   "agency": "Anusandhan National Research Foundation",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2026-11-02",
+   "closing_date": "2026-12-02",
+   "deadline_note": null,
+   "url": "https://anrfonline.in/ANRF/ecrg_anrf?HomePage=New",
+   "source": "scraper:ANRF",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "wellcomeleap-wellcome-leap-autoimmune-in-menopause-and-pregnancy-transitions",
+   "title": "Wellcome Leap: Autoimmune in Menopause and Pregnancy Transitions",
+   "agency_code": "WELLCOMELEAP",
+   "agency": "Wellcome Leap",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-12-02",
+   "deadline_note": "Abstract submission deadline (11:59 PM US ET); confirm full-proposal timeline on Wellcome Leap page",
+   "url": "https://wellcomeleap.org/programs/ampt/",
+   "source": "scraper:WELLCOMELEAP",
+   "eligibility": "Open globally to universities & research institutions worldwide (incl. India under MARFA)",
+   "total_funding": "$50M program budget",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-02"
+  },
+  {
+   "id": "fogarty-emerging-global-leader-award-k43-independent-clinical-trial-not-7e68a3",
+   "title": "Emerging Global Leader Award (K43 Independent Clinical Trial Not Allowed) (PAR-24-296)",
+   "agency_code": "FOGARTY",
+   "agency": "NIH Fogarty International Center",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-12-03",
+   "deadline_note": "Check NIH Guide / Grants.gov notice for foreign/LMIC direct-award eligibility (NOT-OD-25-104)",
+   "url": "https://www.grants.gov/search-results-detail/356723",
+   "source": "scraper:FOGARTY",
+   "eligibility": "LMIC / US-LMIC collaborations (note NIH NOT-OD-25-104 linked foreign award rules)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "id": "fogarty-emerging-global-leader-award-k43-independent-clinical-trial-req-31d929",
+   "title": "Emerging Global Leader Award (K43 Independent Clinical Trial Required) (PAR-24-295)",
+   "agency_code": "FOGARTY",
+   "agency": "NIH Fogarty International Center",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-12-03",
+   "deadline_note": "Check NIH Guide / Grants.gov notice for foreign/LMIC direct-award eligibility (NOT-OD-25-104)",
+   "url": "https://www.grants.gov/search-results-detail/356724",
+   "source": "scraper:FOGARTY",
+   "eligibility": "LMIC / US-LMIC collaborations (note NIH NOT-OD-25-104 linked foreign award rules)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "id": "icmr-invitation-for-eoi-for-auf-1-modulated-intestinal-organoids-for-d2f272",
+   "title": "Invitation for (EoI) for AUF-1–Modulated Intestinal Organoids for Regenerative Restoration of Epithelial Barrier Integrity in Inflammatory Bowel Disease (Therapeutics) By ICMR-Hqrs, New Delhi",
+   "agency_code": "ICMR",
+   "agency": "Indian Council of Medical Research",
+   "agency_group": "Government of India",
+   "scheme_type": "RFP / EoI (commissioned work)",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-12-07",
+   "deadline_note": null,
+   "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1794824350_icmr-eoi-35-pm-tt-im-2026-apr-49.pdf",
+   "source": "scraper:ICMR",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "icmr-invitation-for-expression-of-interest-eoi-for-transfer-of-techn-88b5dc",
+   "title": "Invitation for Expression of Interest (EoI) For Transfer of Technology of Artificial Breathing Capability Device (ABCD) (Medical Device) By ICMR-Hqrs, New Delhi",
+   "agency_code": "ICMR",
+   "agency": "Indian Council of Medical Research",
+   "agency_group": "Government of India",
+   "scheme_type": "RFP / EoI (commissioned work)",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-12-07",
+   "deadline_note": null,
+   "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1794824182_icmr-eoi-36-breathingdevice_2026.pdf",
+   "source": "scraper:ICMR",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "icmr-invitation-for-expression-of-interest-eoi-for-transfer-of-techn-f74695",
+   "title": "Invitation for Expression of Interest (EoI) For Transfer of Technology of Cricoid Pressure Device (Medical Device) By ICMR-Hqrs, New Delhi",
+   "agency_code": "ICMR",
+   "agency": "Indian Council of Medical Research",
+   "agency_group": "Government of India",
+   "scheme_type": "RFP / EoI (commissioned work)",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-12-07",
+   "deadline_note": null,
+   "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1794824236_icmr-eoi-23-cricoidpressuredevice_2026.pdf",
+   "source": "scraper:ICMR",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "icmr-invitation-for-expression-of-interest-eoi-for-transfer-of-techn-a9cd2c",
+   "title": "Invitation for Expression of Interest (EoI) For Transfer of Technology of Fever Tracker App for Surveillance of Health Worker (Application) By ICMR-Hqrs, New Delhi",
+   "agency_code": "ICMR",
+   "agency": "Indian Council of Medical Research",
+   "agency_group": "Government of India",
+   "scheme_type": "RFP / EoI (commissioned work)",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-12-07",
+   "deadline_note": null,
+   "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1794824067_icmr-eoi-27-fevertrackerapp_2026.pdf",
+   "source": "scraper:ICMR",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "icmr-invitation-for-expression-of-interest-eoi-for-transfer-of-techn-eef046",
+   "title": "Invitation for Expression of Interest (EoI) for Transfer of Technology for A lateral flow immunoassay method for detection of factor VIII inhibitors in hemophilia A (Diagnostics) By ICMR-Hqrs, New Delhi",
+   "agency_code": "ICMR",
+   "agency": "Indian Council of Medical Research",
+   "agency_group": "Government of India",
+   "scheme_type": "RFP / EoI (commissioned work)",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-12-07",
+   "deadline_note": null,
+   "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1794824436_icmr-eoi-43-factorviii_lfa_2026.pdf",
+   "source": "scraper:ICMR",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "gcc-nexa-lighthouse-funding-opportunity-asia-and-the-pacific",
+   "title": "Nexa Lighthouse Funding Opportunity: Asia and the Pacific",
+   "agency_code": "GCC",
+   "agency": "Grand Challenges Canada",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-12-08",
+   "deadline_note": "Extended",
+   "url": "https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/",
+   "source": "scraper:GCC",
+   "eligibility": "LMIC / global health innovators & research institutions (check region per RFP)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "brns-co-ordinated-research-projects-crps-2025-phase-iii",
+   "title": "Co-ordinated Research Projects(CRPs)2025 Phase-III",
+   "agency_code": "BRNS",
+   "agency": "DAE Board of Research in Nuclear Sciences (BRNS)",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-12-10",
+   "deadline_note": null,
+   "url": "https://brns.res.in/content_details.php?content_id=90",
+   "source": "scraper:BRNS",
+   "eligibility": "Indian universities, IITs & recognized R&D institutions",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "nih-computational-modeling-and-analysis-of-the-impact-of-genomic-va-4706b8",
+   "title": "Computational Modeling and Analysis of the Impact of Genomic Variation on Function (UM1, Clinical Trial Not Allowed) (RFA-HG-27-010)",
+   "agency_code": "NIH",
+   "agency": "National Institutes of Health (via Grants.gov)",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "RFP / EoI (commissioned work)",
+   "areas": [
+    "AI, data & computing",
+    "Health & medicine",
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-10-09",
+   "closing_date": "2026-12-14",
+   "deadline_note": "Check NIH Guide notice for specific receipt dates (closeDate is closing/expiration date)",
+   "url": "https://www.grants.gov/search-results-detail/359170",
+   "source": "scraper:NIH",
+   "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-02"
+  },
+  {
+   "id": "nih-genomic-variant-interactions-with-other-variants-or-the-environ-e3f914",
+   "title": "Genomic Variant Interactions With Other Variants Or The Environment (UM1 Clinical Trials Not Allowed) (RFA-HG-27-009)",
+   "agency_code": "NIH",
+   "agency": "National Institutes of Health (via Grants.gov)",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "RFP / EoI (commissioned work)",
+   "areas": [
+    "Health & medicine",
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-10-09",
+   "closing_date": "2026-12-14",
+   "deadline_note": "Check NIH Guide notice for specific receipt dates (closeDate is closing/expiration date)",
+   "url": "https://www.grants.gov/search-results-detail/359277",
+   "source": "scraper:NIH",
+   "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "nih-systematic-characterization-of-genomic-variation-to-assess-effe-7c8af1",
+   "title": "Systematic Characterization of Genomic Variation to Assess Effects of Individual Variants on Genome Function and Phenotype (UM1 Clinical Trials Not Allowed) (RFA-HG-27-007)",
+   "agency_code": "NIH",
+   "agency": "National Institutes of Health (via Grants.gov)",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "RFP / EoI (commissioned work)",
+   "areas": [
+    "Health & medicine",
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-10-09",
+   "closing_date": "2026-12-14",
+   "deadline_note": "Check NIH Guide notice for specific receipt dates (closeDate is closing/expiration date)",
+   "url": "https://www.grants.gov/search-results-detail/358854",
+   "source": "scraper:NIH",
+   "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "biswas-biswas-family-foundation-fast-grants-program-ai-health",
+   "title": "Biswas Family Foundation Fast Grants Program (AI & Health)",
+   "agency_code": "BISWAS",
+   "agency": "Biswas Family Foundation",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing",
+    "Health & medicine"
+   ],
+   "opening_date": "2026-11-15",
+   "closing_date": "2026-12-15",
+   "deadline_note": null,
+   "url": "https://www.biswasfamilyfoundation.org/science/fast-grants",
+   "source": "scraper:BISWAS",
+   "eligibility": "Academic researchers worldwide (non-US via ED or US 501(c)(3) fiscal sponsor)",
+   "total_funding": "$25K / $50K / $100K (single payment; indirect costs <= 15%)",
+   "duration": "12 months",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "icmr-invitation-of-eoi-for-integrated-assessment-of-occupational-pes-da50ed",
+   "title": "Invitation of EoI for \"Integrated Assessment of Occupational Pesticide Exposure and Preventive Intervention Strategies Among Agricultural Workers\"",
+   "agency_code": "ICMR",
+   "agency": "Indian Council of Medical Research",
+   "agency_group": "Government of India",
+   "scheme_type": "RFP / EoI (commissioned work)",
+   "areas": [
+    "Health & medicine",
+    "Agriculture & food"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-12-15",
+   "deadline_note": "Extended",
+   "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1793616571_eoi_occupationalpesticideexposureandpreventiveinterventions_icmr-niohr.pdf",
+   "source": "scraper:ICMR",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "anrf-maha-renewable-energy",
+   "title": "MAHA Renewable Energy",
+   "agency_code": "ANRF",
+   "agency": "Anusandhan National Research Foundation",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Energy, climate & environment"
+   ],
+   "opening_date": "2026-11-19",
+   "closing_date": "2026-12-18",
+   "deadline_note": null,
+   "url": "https://anrfonline.in/ANRF/mahaRE_anrf?HomePage=New",
+   "source": "scraper:ANRF",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "anrf-ai-for-science-and-engineering",
+   "title": "AI for Science and Engineering",
+   "agency_code": "ANRF",
+   "agency": "Anusandhan National Research Foundation",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing"
+   ],
+   "opening_date": "2026-11-20",
+   "closing_date": "2026-12-21",
+   "deadline_note": null,
+   "url": "https://anrfonline.in/ANRF/aise_anrf",
+   "source": "scraper:ANRF",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "icmr-invitation-for-expression-of-interest-eoi-for-development-and-m-6c46be",
+   "title": "Invitation for Expression of Interest (EoI) For Development and Manufacturing of Vorinostat Formulation for Duchenne Muscular Dystrophy (DMD) EoI No. INTENT/Vorinostat_DMD/01/2026",
+   "agency_code": "ICMR",
+   "agency": "Indian Council of Medical Research",
+   "agency_group": "Government of India",
+   "scheme_type": "RFP / EoI (commissioned work)",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-12-24",
+   "deadline_note": null,
+   "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1795672113_eoi_companies_vorinostat_26nov.pdf",
+   "source": "scraper:ICMR",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "birac-birac-announces-national-call-for-proposal-under-bionest-scheme-968b95",
+   "title": "BIRAC ANNOUNCES NATIONAL CALL FOR PROPOSAL UNDER BIONEST SCHEME LAST DATE – 31st December, 2026",
+   "agency_code": "BIRAC",
+   "agency": "Biotechnology Industry Research Assistance Council",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-12-01",
+   "closing_date": "2026-12-31",
+   "deadline_note": null,
+   "url": "https://birac.nic.in/cfp_view.php?id=121&scheme_type=9",
+   "source": "scraper:BIRAC",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dst-csri-post-doctoral-fellowship-csri-pdf",
+   "title": "CSRI-Post Doctoral Fellowship (CSRI-PDF)",
+   "agency_code": "DST",
+   "agency": "Department of Science and Technology",
+   "agency_group": "Government of India",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2026-11-27",
+   "closing_date": "2026-12-31",
+   "deadline_note": "Deadline read from the call description; confirm on the call page",
+   "url": "https://www.dst.gov.in/offerings/initiative/details/csri-post-doctoral-fellowship-csri-pdf-UjNxIDNtQWa",
+   "source": "scraper:DST",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "cepi-innovative-analytical-technologies-to-improve-vaccine-manufactu-fcd891",
+   "title": "Innovative analytical technologies to improve vaccine manufacturing speed and equitable access",
+   "agency_code": "CEPI",
+   "agency": "Coalition for Epidemic Preparedness Innovations",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-12-31",
+   "deadline_note": "Rolling review; confirm cutoff on CEPI portal",
+   "url": "https://cepi.net/calls-for-proposals",
+   "source": "scraper:CEPI",
+   "eligibility": "Global research organisations & vaccine/biotech developers (incl. India)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "anrf-ramanujan-fellowship",
+   "title": "Ramanujan Fellowship",
+   "agency_code": "ANRF",
+   "agency": "Anusandhan National Research Foundation",
+   "agency_group": "Government of India",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2026-01-01",
+   "closing_date": "2026-12-31",
+   "deadline_note": null,
+   "url": "https://anrfonline.in/ANRF/Ramanujan_fellowship",
+   "source": "scraper:ANRF",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "catalyst-research-software-in-the-age-of-ai-catalyst-exploratory-fund",
+   "title": "Research Software in the Age of AI — Catalyst Exploratory Fund",
+   "agency_code": "CATALYST",
+   "agency": "Research Software Catalyst Fund (Schmidt Sciences / Fulcrum)",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-12-31",
+   "deadline_note": "Open worldwide; up to 10% indirects allowed (universities, informal teams, or individuals)",
+   "url": "https://researchsoftwarecatalyst.fund/",
+   "source": "scraper:CATALYST",
+   "eligibility": "Individuals, informal teams, universities & non-profits worldwide (incl. India; up to 10% indirects)",
+   "total_funding": "up to $50,000",
+   "duration": "3–6 months",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "nlnet-nlnet-foundation-open-calls",
+   "title": "NLnet Foundation Open Calls",
+   "agency_code": "NLNET",
+   "agency": "NLnet Foundation",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing"
+   ],
+   "opening_date": null,
+   "closing_date": "2027-01-03",
+   "deadline_note": "Active funds: Restack Fund, CodeSupply Fund, Other / open call; 12:00 CET bi-monthly cutoffs; EU dimension required for Horizon-funded streams",
+   "url": "https://nlnet.nl/propose/",
+   "source": "scraper:NLNET",
+   "eligibility": "Open globally, but EU-funded streams require a strong European dimension (best with EU co-maintainers or EU users)",
+   "total_funding": "€5,000–€50,000 (initial grant; scale-up possible)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "gc-keystone-symposia-funding-opportunities-for-2027-conferences",
+   "title": "Keystone Symposia: Funding Opportunities for 2027 Conferences",
+   "agency_code": "GC",
+   "agency": "Global Grand Challenges (Gates Foundation & partners)",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Mobility / travel",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": "2026-08-18",
+   "closing_date": "2027-01-19",
+   "deadline_note": null,
+   "url": "https://www.grandchallenges.org/grant-opportunities",
+   "source": "scraper:GC",
+   "eligibility": "Global / LMIC & Indian institutions explicitly eligible",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "icmr-call-for-investigator-initiated-research-proposals-for-icmr-fol-9f1b69",
+   "title": "Call for Investigator-Initiated Research Proposals for “ICMR Follow-on Intermediate Extramural Grants” (“ICMR Follow-on NISCHAYAK ANVESHAN Extramural Grants”) - 2027",
+   "agency_code": "ICMR",
+   "agency": "Indian Council of Medical Research",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2027-01-20",
+   "deadline_note": null,
+   "url": "https://epms.icmr.org.in",
+   "source": "scraper:ICMR",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "icmr-call-for-investigator-initiated-research-proposals-for-icmr-fol-02a53a",
+   "title": "Call for Investigator-Initiated Research Proposals for “ICMR Follow-on Small Extramural Grants” (“ICMR Follow-on ANVESHAN Extramural Grants”) - 2027",
+   "agency_code": "ICMR",
+   "agency": "Indian Council of Medical Research",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2027-01-20",
+   "deadline_note": null,
+   "url": "https://epms.icmr.org.in",
+   "source": "scraper:ICMR",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "icmr-call-for-investigator-initiated-research-proposals-for-icmr-int-121986",
+   "title": "Call for Investigator-Initiated Research Proposals for “ICMR Intermediate Extramural Grants” (“ICMR NISCHAYAK ANVESHAN Extramural Grants”) 2027",
+   "agency_code": "ICMR",
+   "agency": "Indian Council of Medical Research",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2027-01-20",
+   "deadline_note": null,
+   "url": "https://epms.icmr.org.in",
+   "source": "scraper:ICMR",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "icmr-call-for-investigator-initiated-research-proposals-for-icmr-sma-d61e6e",
+   "title": "Call for Investigator-Initiated Research Proposals for “ICMR Small Extramural Grants” (“ICMR ANVESHAN Extramural Grants”) - 2027",
+   "agency_code": "ICMR",
+   "agency": "Indian Council of Medical Research",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2027-01-20",
+   "deadline_note": null,
+   "url": "https://epms.icmr.org.in",
+   "source": "scraper:ICMR",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "nih-neural-ensembles-used-substances-nexus-collaboratory-building-a-e62cae",
+   "title": "Neural Ensembles & Used Substances (NExUS) Collaboratory: Building a Multimodal Inventory of Cell Ensembles Encoding the Effects of Addictive Substances (U01 Clinical Trial Not Allowed) (RFA-DA-28-013)",
+   "agency_code": "NIH",
+   "agency": "National Institutes of Health (via Grants.gov)",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "RFP / EoI (commissioned work)",
+   "areas": [
+    "Health & medicine",
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-10-09",
+   "closing_date": "2027-02-08",
+   "deadline_note": "Check NIH Guide notice for specific receipt dates (closeDate is closing/expiration date)",
+   "url": "https://www.grants.gov/search-results-detail/360562",
+   "source": "scraper:NIH",
+   "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-addressing-disabilities-through-the-life-course-to-support-inde-cf5e13",
+   "title": "Addressing disabilities through the life course to support independent living and inclusion (HORIZON-HLTH-2027-01-STAYHLTH-01)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": "2026-10-29",
+   "closing_date": "2027-02-17",
+   "deadline_note": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-stayhlth-01",
+   "source": "scraper:HORIZON",
+   "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-clinical-trials-for-advancing-innovative-interventions-for-neur-a14ec7",
+   "title": "Clinical trials for advancing innovative interventions for neurodegenerative diseases (HORIZON-HLTH-2027-02-DISEASE-14-two-stage)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": "2026-10-29",
+   "closing_date": "2027-02-17",
+   "deadline_note": "Two-stage / multiple cut-offs (2027-02-17, 2027-09-16)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-02-disease-14-two-stage",
+   "source": "scraper:HORIZON",
+   "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-development-of-cell-free-protein-synthesis-platforms-for-discov-b5ed88",
+   "title": "Development of cell-free protein synthesis platforms for discovery and/or production of biologicals (HORIZON-HLTH-2027-01-IND-01)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine",
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-10-29",
+   "closing_date": "2027-02-17",
+   "deadline_note": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-ind-01",
+   "source": "scraper:HORIZON",
+   "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-development-of-innovative-antimicrobials-against-pathogens-resi-167c2c",
+   "title": "Development of innovative antimicrobials against pathogens resistant to antimicrobials (HORIZON-HLTH-2027-01-DISEASE-08)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine",
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-10-29",
+   "closing_date": "2027-02-17",
+   "deadline_note": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-disease-08",
+   "source": "scraper:HORIZON",
+   "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-development-of-monoclonal-antibodies-to-prevent-and-treat-infec-4c8f59",
+   "title": "Development of monoclonal antibodies to prevent and treat infections from Filo-, Nairo-, Phenui-, Picorna- and Toga viruses (HORIZON-HLTH-2027-01-DISEASE-07)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": "2026-10-29",
+   "closing_date": "2027-02-17",
+   "deadline_note": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-disease-07",
+   "source": "scraper:HORIZON",
+   "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-development-of-monoclonal-antibodies-to-prevent-and-treat-infec-233b5d",
+   "title": "Development of monoclonal antibodies to prevent and treat infections from Flaviviruses (HORIZON-HLTH-2027-01-DISEASE-06)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": "2026-10-29",
+   "closing_date": "2027-02-17",
+   "deadline_note": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-disease-06",
+   "source": "scraper:HORIZON",
+   "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-development-of-novel-small-molecule-antiviral-therapeutics-for--b8b3fa",
+   "title": "Development of novel small molecule antiviral therapeutics for pathogens with epidemic potential (HORIZON-HLTH-2027-01-DISEASE-05)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": "2026-10-29",
+   "closing_date": "2027-02-17",
+   "deadline_note": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-disease-05",
+   "source": "scraper:HORIZON",
+   "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-development-of-predictive-biomarkers-of-disease-progression-and-273478",
+   "title": "Development of predictive biomarkers of disease progression and treatment response by using AI methodologies for chronic non-communicable diseases (HORIZON-HLTH-2027-02-TOOL-01-two-stage)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing",
+    "Health & medicine"
+   ],
+   "opening_date": "2026-10-29",
+   "closing_date": "2027-02-17",
+   "deadline_note": "Two-stage / multiple cut-offs (2027-02-17, 2027-09-16)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-02-tool-01-two-stage",
+   "source": "scraper:HORIZON",
+   "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-innovative-healthcare-interventions-for-non-communicable-diseas-ef30ad",
+   "title": "Innovative healthcare interventions for non-communicable diseases (HORIZON-HLTH-2027-02-DISEASE-01-two-stage)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": "2026-10-29",
+   "closing_date": "2027-02-17",
+   "deadline_note": "Two-stage / multiple cut-offs (2027-02-17, 2027-09-16)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-02-disease-01-two-stage",
+   "source": "scraper:HORIZON",
+   "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-integrating-climate-related-exposures-into-the-human-exposome-a-55463f",
+   "title": "Integrating climate-related exposures into the human exposome and characterising its changes in response to climate change (HORIZON-HLTH-2027-01-ENVHLTH-02)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine",
+    "Energy, climate & environment"
+   ],
+   "opening_date": "2026-10-29",
+   "closing_date": "2027-02-17",
+   "deadline_note": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-envhlth-02",
+   "source": "scraper:HORIZON",
+   "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-personalised-approaches-to-reduce-risks-from-adverse-drug-react-8c64fe",
+   "title": "Personalised approaches to reduce risks from Adverse Drug Reactions due to administration of multiple medications (HORIZON-HLTH-2027-01-CARE-02)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": "2026-10-29",
+   "closing_date": "2027-02-17",
+   "deadline_note": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-care-02",
+   "source": "scraper:HORIZON",
+   "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-portable-and-versatile-point-of-care-diagnostics-horizon-hlth-2-89fa2e",
+   "title": "Portable and versatile Point-of-care diagnostics (HORIZON-HLTH-2027-02-IND-02-two-stage)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": "2026-10-29",
+   "closing_date": "2027-02-17",
+   "deadline_note": "Two-stage / multiple cut-offs (2027-02-17, 2027-09-16)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-02-ind-02-two-stage",
+   "source": "scraper:HORIZON",
+   "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-prevention-and-management-of-chronic-non-communicable-diseases--e1d60f",
+   "title": "Prevention and management of chronic non-communicable diseases in children and young people (GACD) (HORIZON-HLTH-2027-01-DISEASE-10)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": "2026-10-29",
+   "closing_date": "2027-02-17",
+   "deadline_note": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-disease-10",
+   "source": "scraper:HORIZON",
+   "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-tools-and-technologies-to-support-health-adaptation-to-climate--2500ae",
+   "title": "Tools and technologies to support health adaptation to climate change (HORIZON-HLTH-2027-01-ENVHLTH-MISSCLIMA-03)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine",
+    "Energy, climate & environment"
+   ],
+   "opening_date": "2026-10-29",
+   "closing_date": "2027-02-17",
+   "deadline_note": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-envhlth-missclima-03",
+   "source": "scraper:HORIZON",
+   "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dst-dst-india-and-snsf-switzerland-invite-the-call-for-proposal-und-6aada5",
+   "title": "DST, India and SNSF, Switzerland invite the call for proposal under “Indo- Swiss Research Framework: Explore” during 25-11-2026 to 26-02-2027",
+   "agency_code": "DST",
+   "agency": "Department of Science and Technology",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2026-11-25",
+   "closing_date": "2027-02-26",
+   "deadline_note": null,
+   "url": "https://www.dst.gov.in/offerings/initiative/details/dst-india-and-snsf-switzerland-invite-the-call-for-proposal-under-indo-swiss-research-framework-explore-during-25-11-2026-to-26-02-2027-MDNxIDNtQWa",
+   "source": "scraper:DST",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "nih-accelerating-discovery-through-partnered-research-with-all-of-u-efa647",
+   "title": "Accelerating Discovery through Partnered Research with All of Us to Analyze Participant Biospecimens (X01 Clinical Trial Not Allowed) (PAR-27-069)",
+   "agency_code": "NIH",
+   "agency": "National Institutes of Health (via Grants.gov)",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": "2026-05-19",
+   "closing_date": "2027-03-01",
+   "deadline_note": "Ongoing NIH PAR/PA — standard receipt cycles until expiration date shown; check NIH Guide for next cycle",
+   "url": "https://www.grants.gov/search-results-detail/361104",
+   "source": "scraper:NIH",
+   "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "hfsp-hfsp-research-grants-program-early-career-2028-award-cycle",
+   "title": "HFSP Research Grants — Program & Early Career (2028 Award Cycle)",
+   "agency_code": "HFSP",
+   "agency": "Human Frontier Science Program (HFSP)",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Life sciences & biotech"
+   ],
+   "opening_date": null,
+   "closing_date": "2027-03-16",
+   "deadline_note": "Mandatory LOI initiation deadline 2027-03-16 (9:00 AM US ET); LOI submission deadline 2027-03-24; 2–4 member international teams",
+   "url": "https://www.hfsp.org/funding/hfsp-funding/research-grants",
+   "source": "scraper:HFSP",
+   "eligibility": "India is a full HFSP member country (via DBT); 2–4 member international interdisciplinary teams (PI can lead from India; no preliminary data required)",
+   "duration": "3 years",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-european-partnership-for-pandemic-preparedness-phase-2-horizon--1d70ea",
+   "title": "European Partnership for Pandemic Preparedness (Phase 2) (HORIZON-HLTH-2026-03-DISEASE-13)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": "2027-02-10",
+   "closing_date": "2027-04-13",
+   "deadline_note": "Forthcoming Horizon Europe topic",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2026-03-disease-13",
+   "source": "scraper:HORIZON",
+   "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-msca-staff-exchanges-2027-horizon-msca-2027-se-01-01",
+   "title": "MSCA Staff Exchanges 2027 (HORIZON-MSCA-2027-SE-01-01)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Mobility / travel",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2026-12-15",
+   "closing_date": "2027-04-13",
+   "deadline_note": "Forthcoming Horizon Europe topic",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-msca-2027-se-01-01",
+   "source": "scraper:HORIZON",
+   "eligibility": "MSCA mobility/consortium: requires European host or consortium partners (Indian institutions join as associated partners / non-EU beneficiaries)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "icgeb-icgeb-collaborative-research-programme-crp-grants-2027",
+   "title": "ICGEB Collaborative Research Programme (CRP) Grants (2027)",
+   "agency_code": "ICGEB",
+   "agency": "International Centre for Genetic Engineering and Biotechnology",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Life sciences & biotech"
+   ],
+   "opening_date": null,
+   "closing_date": "2027-04-30",
+   "deadline_note": "Upcoming annual CRP call announced on ICGEB grants page",
+   "url": "https://www.icgeb.org/grants/",
+   "source": "scraper:ICGEB",
+   "eligibility": "ICGEB Member States (India is a host/member state)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "embo-embo-global-investigator-network",
+   "title": "EMBO Global Investigator Network",
+   "agency_code": "EMBO",
+   "agency": "European Molecular Biology Organization (EMBO)",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Life sciences & biotech"
+   ],
+   "opening_date": null,
+   "closing_date": "2027-05-01",
+   "deadline_note": "Annual deadline on page (1 May, 14:00 CEST); confirm active cycle on EMBO page",
+   "url": "https://www.embo.org/funding/fellowships-grants-and-career-support/global-investigator-network/",
+   "source": "scraper:EMBO",
+   "eligibility": "Independent life-science group leaders in India (first 6 years; India is an Associate Member State)",
+   "duration": "4 years",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "hfsp-hfsp-postdoctoral-fellowships-long-term-cross-disciplinary-2028-ffe627",
+   "title": "HFSP Postdoctoral Fellowships — Long-Term & Cross-Disciplinary (2028 Award Cycle)",
+   "agency_code": "HFSP",
+   "agency": "Human Frontier Science Program (HFSP)",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Life sciences & biotech"
+   ],
+   "opening_date": null,
+   "closing_date": "2027-05-04",
+   "deadline_note": "Mandatory LOI initiation deadline 2027-05-04 (9:00 AM US ET); LOI submission deadline 2027-05-11; Cross-Disciplinary track targets math/stats/CS PhDs entering life sciences",
+   "url": "https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships",
+   "source": "scraper:HFSP",
+   "eligibility": "India is a full HFSP member country: Indian PhDs eligible worldwide; international postdocs can be hosted in India",
+   "duration": "3 years",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-msca-postdoctoral-fellowships-2027-horizon-msca-2027-pf-01-01",
+   "title": "MSCA Postdoctoral Fellowships 2027 (HORIZON-MSCA-2027-PF-01-01)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2027-04-07",
+   "closing_date": "2027-09-08",
+   "deadline_note": "Forthcoming Horizon Europe topic",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-msca-2027-pf-01-01",
+   "source": "scraper:HORIZON",
+   "eligibility": "MSCA mobility/consortium: requires European host or consortium partners (Indian institutions join as associated partners / non-EU beneficiaries)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-advancing-bio-printing-of-living-cells-for-regenerative-medicin-40e413",
+   "title": "Advancing bio-printing of living cells for regenerative medicine (HORIZON-HLTH-2027-03-TOOL-02)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine",
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2027-06-03",
+   "closing_date": "2027-09-16",
+   "deadline_note": "Forthcoming Horizon Europe topic",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-03-tool-02",
+   "source": "scraper:HORIZON",
+   "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-towards-the-next-generation-of-frontier-artificial-intelligence-98593e",
+   "title": "Towards the next generation of frontier Artificial Intelligence models for healthcare (HORIZON-HLTH-2027-03-TOOL-08)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing",
+    "Health & medicine"
+   ],
+   "opening_date": "2027-06-03",
+   "closing_date": "2027-09-16",
+   "deadline_note": "Forthcoming Horizon Europe topic",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-03-tool-08",
+   "source": "scraper:HORIZON",
+   "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-virtual-human-twins-vhts-for-integrated-clinical-decision-suppo-8a23eb",
+   "title": "Virtual Human Twins (VHTs) for integrated clinical decision support in prevention and diagnosis (HORIZON-HLTH-2027-03-TOOL-04)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": "2027-06-03",
+   "closing_date": "2027-09-16",
+   "deadline_note": "Forthcoming Horizon Europe topic",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-03-tool-04",
+   "source": "scraper:HORIZON",
+   "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "nih-early-stage-development-of-informatics-technologies-for-cancer--a3175c",
+   "title": "Early-Stage Development of Informatics Technologies for Cancer Research and Management (U01 Clinical Trial Optional) (RFA-CA-27-019)",
+   "agency_code": "NIH",
+   "agency": "National Institutes of Health (via Grants.gov)",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "RFP / EoI (commissioned work)",
+   "areas": [
+    "AI, data & computing",
+    "Health & medicine"
+   ],
+   "opening_date": "2026-05-21",
+   "closing_date": "2027-10-19",
+   "deadline_note": "Check NIH Guide notice for specific receipt dates (closeDate is closing/expiration date)",
+   "url": "https://www.grants.gov/search-results-detail/359892",
+   "source": "scraper:NIH",
+   "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "horizon-msca-doctoral-networks-2027-horizon-msca-2027-dn-01-01",
+   "title": "MSCA Doctoral Networks 2027 (HORIZON-MSCA-2027-DN-01-01)",
+   "agency_code": "HORIZON",
+   "agency": "European Commission — Horizon Europe",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Centre / large programme",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2027-05-26",
+   "closing_date": "2027-11-23",
+   "deadline_note": "Forthcoming Horizon Europe topic",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-msca-2027-dn-01-01",
+   "source": "scraper:HORIZON",
+   "eligibility": "MSCA mobility/consortium: requires European host or consortium partners (Indian institutions join as associated partners / non-EU beneficiaries)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "nih-single-site-investigator-initiated-clinical-trials-r61-r33-clin-03bb2c",
+   "title": "Single-Site Investigator-Initiated Clinical Trials (R61/R33 Clinical Trial Required) (PAR-27-011)",
+   "agency_code": "NIH",
+   "agency": "National Institutes of Health (via Grants.gov)",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": "2026-03-18",
+   "closing_date": "2028-11-02",
+   "deadline_note": "Ongoing NIH PAR/PA — standard receipt cycles until expiration date shown; check NIH Guide for next cycle",
+   "url": "https://www.grants.gov/search-results-detail/358850",
+   "source": "scraper:NIH",
+   "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "nih-the-metastasis-research-network-metnet-metnet-research-projects-9ec1b9",
+   "title": "The Metastasis Research Network (MetNet): MetNet Research Projects (U01 Clinical Trial Not Allowed) (PAR-26-134)",
+   "agency_code": "NIH",
+   "agency": "National Institutes of Health (via Grants.gov)",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Centre / large programme",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": "2026-02-04",
+   "closing_date": "2028-11-22",
+   "deadline_note": "Ongoing NIH PAR/PA — standard receipt cycles until expiration date shown; check NIH Guide for next cycle",
+   "url": "https://www.grants.gov/search-results-detail/359725",
+   "source": "scraper:NIH",
+   "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "nih-advancing-bioinformatics-translational-bioinformatics-and-compu-c530ff",
+   "title": "Advancing Bioinformatics, Translational Bioinformatics and Computational Biology Research (R01 Clinical Trial Optional) (PAR-26-040)",
+   "agency_code": "NIH",
+   "agency": "National Institutes of Health (via Grants.gov)",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing",
+    "Health & medicine",
+    "Life sciences & biotech"
+   ],
+   "opening_date": "2026-02-11",
+   "closing_date": "2029-03-05",
+   "deadline_note": "Ongoing NIH PAR/PA — standard receipt cycles until expiration date shown; check NIH Guide for next cycle",
+   "url": "https://www.grants.gov/search-results-detail/359003",
+   "source": "scraper:NIH",
+   "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "nih-research-grants-in-clinical-informatics-r01-clinical-trial-opti-9c5751",
+   "title": "Research Grants in Clinical Informatics (R01 Clinical Trial Optional) (PAR-26-042)",
+   "agency_code": "NIH",
+   "agency": "National Institutes of Health (via Grants.gov)",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing",
+    "Health & medicine"
+   ],
+   "opening_date": "2026-02-11",
+   "closing_date": "2029-03-05",
+   "deadline_note": "Ongoing NIH PAR/PA — standard receipt cycles until expiration date shown; check NIH Guide for next cycle",
+   "url": "https://www.grants.gov/search-results-detail/359004",
+   "source": "scraper:NIH",
+   "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "nih-bioengineering-research-grants-brg-r01-clinical-trial-optional--fa7f1e",
+   "title": "Bioengineering Research Grants (BRG) (R01 Clinical Trial Optional) (PAR-27-072)",
+   "agency_code": "NIH",
+   "agency": "National Institutes of Health (via Grants.gov)",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": "2026-05-04",
+   "closing_date": "2029-07-05",
+   "deadline_note": "Ongoing NIH PAR/PA — standard receipt cycles until expiration date shown; check NIH Guide for next cycle",
+   "url": "https://www.grants.gov/search-results-detail/360543",
+   "source": "scraper:NIH",
+   "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "icssr-2nd-call-for-applications-for-icssr-senior-fellowship-for-f-y-2-4953bc",
+   "title": "2nd Call for Applications for ICSSR Senior Fellowship for F.Y. 2026-2027",
+   "agency_code": "ICSSR",
+   "agency": "Indian Council of Social Science Research",
+   "agency_group": "Government of India",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Social sciences, policy & humanities"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "No longer listed on agency page",
+   "url": "https://icssr.org/announcements/2nd-call-applications-icssrs-senior-fellowship-2026",
+   "source": "scraper:ICSSR",
+   "eligibility": "Indian academic & research institutions",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
+   "id": "csir-a-special-call-for-research-grants-for-women-scientists-aspire--304c79",
+   "title": "A Special Call for Research Grants for Women Scientists (ASPIRE) under Extramural Research(EMR) Schemes",
+   "agency_code": "CSIR",
+   "agency": "CSIR Human Resource Development Group (CSIR-HRDG)",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Confirm open window on CSIR-HRDG portal",
+   "url": "https://es.csirhrdg.res.in/csir-aspire/",
+   "source": "scraper:CSIR",
+   "eligibility": "Indian academic institutions & researchers",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "amazon-build-on-trainium-accelerating-post-training-call-for-proposals-202c9e",
+   "title": "Build on Trainium: Accelerating Post-Training call for proposals — Spring 2026",
+   "agency_code": "AMAZON",
+   "agency": "Amazon Research Awards",
+   "agency_group": "Industry / CSR",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing"
+   ],
+   "opening_date": "2026-03-25",
+   "closing_date": null,
+   "deadline_note": "Check Amazon Research Awards CFP page for exact submission deadline",
+   "url": "https://www.amazon.science/research-awards/call-for-proposals/build-on-trainium-accelerating-post-training-call-for-proposals-spring-2026",
+   "source": "scraper:AMAZON",
+   "eligibility": "Full-time faculty at accredited universities worldwide (incl. India)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "amazon-build-on-trainium-kernels-for-ml-acceleration-call-for-proposal-bf89a4",
+   "title": "Build on Trainium: Kernels for ML Acceleration call for proposals — Spring 2026",
+   "agency_code": "AMAZON",
+   "agency": "Amazon Research Awards",
+   "agency_group": "Industry / CSR",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing"
+   ],
+   "opening_date": "2026-03-25",
+   "closing_date": null,
+   "deadline_note": "Check Amazon Research Awards CFP page for exact submission deadline",
+   "url": "https://www.amazon.science/research-awards/call-for-proposals/build-on-trainium-kernels-for-ml-acceleration-call-for-proposals-spring-2026",
+   "source": "scraper:AMAZON",
+   "eligibility": "Full-time faculty at accredited universities worldwide (incl. India)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dhr-call-for-applications-for-short-term-and-long-term-fellowship-a-662543",
+   "title": "CALL FOR APPLICATIONS FOR SHORT-TERM AND LONG-TERM FELLOWSHIP ABROAD FOR THE YEAR 2026-27",
+   "agency_code": "DHR",
+   "agency": "Department of Health Research (MoHFW)",
+   "agency_group": "Government of India",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": null,
+   "url": "https://schemes.dhr.gov.in/uploads/advertisement/Advertisement_Call-for-Proposal-STFA-LTFA-SCheme-2026-27.pdf",
+   "source": "scraper:DHR",
+   "eligibility": "Indian academic/medical institutions & researchers",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "onlinedst-dst-dfg-joint-call-on-international-research-training-groups-irtg",
+   "title": "DST DFG joint call on International Research Training Groups (IRTG)",
+   "agency_code": "ONLINEDST",
+   "agency": "Department of Science and Technology (e-PMS)",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Proposals invited throughout the year on DST e-PMS (International Cooperation Division)",
+   "url": "https://onlinedst.gov.in/",
+   "source": "scraper:ONLINEDST",
+   "eligibility": "Indian academic & research institutions",
+   "rolling": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "evindia-emergent-ventures-india-fast-grants-fellowships",
+   "title": "Emergent Ventures India — Fast Grants & Fellowships",
+   "agency_code": "EVINDIA",
+   "agency": "Emergent Ventures India (Mercatus Center)",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Open / any discipline",
+    "Entrepreneurship & translation"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Rolling fast grants (decisions often within ~1 week); select 'India' under Affected Region; <=1,500-word proposal; no AI-written text",
+   "url": "https://mercatus.tfaforms.net/5099527",
+   "source": "scraper:EVINDIA",
+   "eligibility": "Individuals or small teams (age 13+) worldwide with ambitious ideas impacting India (no AI-written applications)",
+   "total_funding": "Flexible (small career-changing grants to larger moonshot grants)",
+   "rolling": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dhr-extension-of-last-date-for-submission-of-applications-under-sho-392d2a",
+   "title": "Extension of Last Date for submission of applications under Short-Term and Long-Term Fellowship Abroad under HRD Scheme (2026–27)",
+   "agency_code": "DHR",
+   "agency": "Department of Health Research (MoHFW)",
+   "agency_group": "Government of India",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Extended",
+   "url": "https://schemes.dhr.gov.in/uploads/advertisement/extension-of-STFA-LTFA-2026.pdf",
+   "source": "scraper:DHR",
+   "eligibility": "Indian academic/medical institutions & researchers",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "flossfund-floss-fund-annual-free-open-source-software-grants",
+   "title": "FLOSS/fund — Annual Free & Open Source Software Grants",
+   "agency_code": "FLOSSFUND",
+   "agency": "FLOSS/fund (Zerodha)",
+   "agency_group": "Industry / CSR",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Rolling submissions via funding.json manifest at dir.floss.fund/submit (India-based Zerodha fund; no FCRA needed)",
+   "url": "https://floss.fund/",
+   "source": "scraper:FLOSSFUND",
+   "eligibility": "Individuals, teams & organisations worldwide (incl. India; no FCRA hurdle; established FLOSS projects via funding.json)",
+   "total_funding": "$10,000–$100,000/yr ($1M/yr total pool)",
+   "rolling": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "fossunited-foss-united-fellowships",
+   "title": "FOSS United Fellowships",
+   "agency_code": "FOSSUNITED",
+   "agency": "FOSS United",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "AI, data & computing"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Rolling stipends for Indian developers/students contributing to FOSS (incl. scientific Python)",
+   "url": "https://fossunited.org/grants/fellowships",
+   "source": "scraper:FOSSUNITED",
+   "eligibility": "Individuals, students, maintainers & organisations in India building FOSS (INR grants; no FCRA needed)",
+   "rolling": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "fossunited-foss-united-project-grants",
+   "title": "FOSS United Project Grants",
+   "agency_code": "FOSSUNITED",
+   "agency": "FOSS United",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Rolling applications for Indian FOSS software & scientific computing projects (INR grants)",
+   "url": "https://fossunited.org/grants/projects",
+   "source": "scraper:FOSSUNITED",
+   "eligibility": "Individuals, students, maintainers & organisations in India building FOSS (INR grants; no FCRA needed)",
+   "rolling": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "curioss-github-secure-open-source-fund",
+   "title": "GitHub Secure Open Source Fund",
+   "agency_code": "CURIOSS",
+   "agency": "CURIOSS Academic Open Source Funding Directory",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Rolling; applications are considered for all program sessions",
+   "url": "https://github.com/open-source/github-secure-open-source-fund",
+   "source": "scraper:CURIOSS",
+   "eligibility": "Global (GitHub Sponsors-supported regions) — Open source project maintainers (individuals or teams of up to 2) aged 18+, with an active GitHub profile, located in a GitHub Sponsors-supported region, not a current GitHub…",
+   "total_funding": "$10,000 per project, paid in tranches ($6,000 during the 3-week program, $2,000 at the 6-month check-in, $2,000 at the 12-month check-in)…",
+   "rolling": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "google-google-ara-2026-early-fault-tolerant-quantum-algorithms-applications",
+   "title": "Google ARA 2026: Early Fault-Tolerant Quantum Algorithms & Applications",
+   "agency_code": "GOOGLE",
+   "agency": "Google Academic Research Awards",
+   "agency_group": "Industry / CSR",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Open Google ARA RFP page for exact deadline & scope",
+   "url": "https://research.google/programs-and-events/early-fault-tolerant-quantum-algorithms-applications/",
+   "source": "scraper:GOOGLE",
+   "eligibility": "Full-time professors at degree-granting universities worldwide (incl. India)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "google-google-ara-2026-quantum-computing-security",
+   "title": "Google ARA 2026: Quantum Computing Security",
+   "agency_code": "GOOGLE",
+   "agency": "Google Academic Research Awards",
+   "agency_group": "Industry / CSR",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Open Google ARA RFP page for exact deadline & scope",
+   "url": "https://research.google/programs-and-events/quantum-computing-security/",
+   "source": "scraper:GOOGLE",
+   "eligibility": "Full-time professors at degree-granting universities worldwide (incl. India)",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "icssr-icssr-adbi-call-for-collaborative-research-on-india-s-and-asia--dcc789",
+   "title": "ICSSR-ADBI Call for Collaborative Research on India’s and Asia’s Future Prosperity: Viksit Bharat 2047 and Asia’s Quality Growth",
+   "agency_code": "ICSSR",
+   "agency": "Indian Council of Social Science Research",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Social sciences, policy & humanities"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Confirm deadline on ICSSR announcement page",
+   "url": "https://icssr.org/announcements/icssr-adbi-call-collaborative-research-indias-and-asias-future-prosperity-viksit",
+   "source": "scraper:ICSSR",
+   "eligibility": "Indian academic & research institutions",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "ia-india-alliance-phase-iii-early-career-intermediate-fellowship-c-7a3335",
+   "title": "India Alliance Phase III: Early Career & Intermediate Fellowship - Clinical/Public Health",
+   "agency_code": "IA",
+   "agency": "DBT/Wellcome Trust India Alliance",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Phase III scheme — periodic annual rounds; confirm next launch date on India Alliance portal",
+   "url": "https://www.indiaalliance.org/phase-iii/competitions",
+   "source": "scraper:IA",
+   "eligibility": "Researchers hosted at eligible non-profit institutions in India",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "ia-india-alliance-phase-iii-early-career-fellowship-basic",
+   "title": "India Alliance Phase III: Early Career Fellowship - Basic",
+   "agency_code": "IA",
+   "agency": "DBT/Wellcome Trust India Alliance",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Phase III scheme — periodic annual rounds; confirm next launch date on India Alliance portal",
+   "url": "https://www.indiaalliance.org/phase-iii/competitions",
+   "source": "scraper:IA",
+   "eligibility": "Researchers hosted at eligible non-profit institutions in India",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "ia-india-alliance-phase-iii-intermediate-fellowship-basic",
+   "title": "India Alliance Phase III: Intermediate Fellowship - Basic",
+   "agency_code": "IA",
+   "agency": "DBT/Wellcome Trust India Alliance",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Fellowship",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Phase III scheme — periodic annual rounds; confirm next launch date on India Alliance portal",
+   "url": "https://www.indiaalliance.org/phase-iii/competitions",
+   "source": "scraper:IA",
+   "eligibility": "Researchers hosted at eligible non-profit institutions in India",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "ia-india-alliance-phase-iii-research-management-programme",
+   "title": "India Alliance Phase III: Research Management Programme",
+   "agency_code": "IA",
+   "agency": "DBT/Wellcome Trust India Alliance",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Phase III scheme — periodic annual rounds; confirm next launch date on India Alliance portal",
+   "url": "https://www.indiaalliance.org/phase-iii/competitions",
+   "source": "scraper:IA",
+   "eligibility": "Researchers hosted at eligible non-profit institutions in India",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "coeff-navigating-transformative-ai-fund-funding-for-capacity-building-b558fc",
+   "title": "Navigating Transformative AI Fund: Funding for capacity-building on risks from transformative AI",
+   "agency_code": "COEFF",
+   "agency": "Coefficient Giving (formerly Open Philanthropy)",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Rolling / open call on Coefficient Giving; confirm deadline on page",
+   "url": "https://coefficientgiving.org/funds/navigating-transformative-ai/funding-for-work-that-builds-capacity-to-address-risks-from-transformative-ai/",
+   "source": "scraper:COEFF",
+   "eligibility": "Global researchers & organisations (LMIC/global health & AI safety)",
+   "rolling": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "coeff-navigating-transformative-ai-fund-project-tailwind-a-call-for-a-046255",
+   "title": "Navigating Transformative AI Fund: Project Tailwind: a call for ambitious AI safety initiatives",
+   "agency_code": "COEFF",
+   "agency": "Coefficient Giving (formerly Open Philanthropy)",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Rolling / open call on Coefficient Giving; confirm deadline on page",
+   "url": "https://coefficientgiving.org/tailwind/",
+   "source": "scraper:COEFF",
+   "eligibility": "Global researchers & organisations (LMIC/global health & AI safety)",
+   "rolling": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "simons-new-ideas-request-for-applications",
+   "title": "New Ideas – Request for Applications",
+   "agency_code": "SIMONS",
+   "agency": "Simons Foundation",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Rolling LOI open on Simons Award Manager (SAM)",
+   "url": "https://www.simonsfoundation.org/funding/new-ideas-request-for-applications/",
+   "source": "scraper:SIMONS",
+   "eligibility": "Verified non-US / international institutions eligible (excludes US-only Simons RFAs)",
+   "total_funding": "$600,000 USD",
+   "rolling": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "ihf-nexa-lighthouse-climate-x-health-innovation-asia-and-the-pacific",
+   "title": "Nexa Lighthouse: Climate x Health Innovation - Asia and the Pacific",
+   "agency_code": "IHF",
+   "agency": "India Health Fund (Tata Trusts & Global Fund)",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine",
+    "Energy, climate & environment"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Listed as open on India Health Fund RFP page; check PDF for deadline",
+   "url": "https://www.indiahealthfund.org/wp-content/uploads/2026/10/EN_Nexa-Lighthouse-RFP_Oct-2026.pdf",
+   "source": "scraper:IHF",
+   "eligibility": "Researchers, innovators & organisations working in India / APAC",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "dst-online-webinar-on-the-upcoming-call-for-proposals-on-establishm-173a0d",
+   "title": "Online Webinar on the Upcoming Call for Proposals on Establishment of Centres Policy Research",
+   "agency_code": "DST",
+   "agency": "Department of Science and Technology",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Social sciences, policy & humanities"
+   ],
+   "opening_date": "2026-12-04",
+   "closing_date": null,
+   "deadline_note": "No deadline found on the DST listing; open the call page",
+   "url": "https://www.dst.gov.in/offerings/initiative/details/webinar-on-the-upcoming-call-for-proposals-advancing-sti-policy-research-in-india-YTOyIDNtQWa",
+   "source": "scraper:DST",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "bfi-rfp-interconnect-innovation-catalyst-program",
+   "title": "RFP | Interconnect Innovation Catalyst Program",
+   "agency_code": "BFI",
+   "agency": "Blockchain For Impact (BFI-BIOME)",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "RFP / EoI (commissioned work)",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": "2026-09-24",
+   "closing_date": null,
+   "deadline_note": "Open current call on BFI-BIOME portal; confirm closing date in RFP PDF",
+   "url": "https://cdn.prod.website-files.com/66475371db66a8037635ff2e/6ab4999acd1726dc3b7bcc43_Interconnect%20Innovation%20Catalyst%20Program.pdf",
+   "source": "scraper:BFI",
+   "eligibility": "Indian biomedical/health researchers & partner institutes",
+   "rolling": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "catalyst-research-software-in-the-age-of-ai-catalyst-impact-fund",
+   "title": "Research Software in the Age of AI — Catalyst Impact Fund",
+   "agency_code": "CATALYST",
+   "agency": "Research Software Catalyst Fund (Schmidt Sciences / Fulcrum)",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Planned (opens 2027); monitor page for RFA launch",
+   "url": "https://researchsoftwarecatalyst.fund/",
+   "source": "scraper:CATALYST",
+   "eligibility": "Individuals, informal teams, universities & non-profits worldwide (incl. India; up to 10% indirects)",
+   "total_funding": "up to $200k",
+   "duration": "9–12 months",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "coeff-science-and-global-health-r-d-fund-funding-for-increasing-vacci-10f271",
+   "title": "Science and Global Health R&D Fund: Funding for increasing vaccine impact",
+   "agency_code": "COEFF",
+   "agency": "Coefficient Giving (formerly Open Philanthropy)",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Rolling / open call on Coefficient Giving; confirm deadline on page",
+   "url": "https://coefficientgiving.org/funds/science-and-global-health-rd/rfp-on-vaccine-impact-optimization/",
+   "source": "scraper:COEFF",
+   "eligibility": "Global researchers & organisations (LMIC/global health & AI safety)",
+   "rolling": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "coeff-science-and-global-health-r-d-fund-unsolicited-proposals",
+   "title": "Science and Global Health R&D Fund: Unsolicited Proposals",
+   "agency_code": "COEFF",
+   "agency": "Coefficient Giving (formerly Open Philanthropy)",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Rolling / open call on Coefficient Giving; confirm deadline on page",
+   "url": "https://airtable.com/appgLrnL135veFz6X/pagcl1BTKVrJz0QCN/form",
+   "source": "scraper:COEFF",
+   "eligibility": "Global researchers & organisations (LMIC/global health & AI safety)",
+   "rolling": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "sovereigntech-sovereign-tech-fund-open-digital-base-infrastructure-grants",
+   "title": "Sovereign Tech Fund — Open Digital Base Infrastructure Grants",
+   "agency_code": "SOVEREIGNTECH",
+   "agency": "Sovereign Tech Agency (Sovereign Tech Fund)",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Research grant",
+   "areas": [
+    "AI, data & computing"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Ongoing submissions via apply.sovereign.tech (up to 10-week review); no hard deadline",
+   "url": "https://www.sovereign.tech/programs/fund",
+   "source": "scraper:SOVEREIGNTECH",
+   "eligibility": "Maintainers & organisations worldwide (incl. India) for mature foundational open-source infrastructure (>€50K; no prototypes)",
+   "total_funding": ">€50,000 (minimum project size)",
+   "rolling": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "coeff-strep-a-vaccine-fund-open-call",
+   "title": "Strep A Vaccine Fund: Open Call",
+   "agency_code": "COEFF",
+   "agency": "Coefficient Giving (formerly Open Philanthropy)",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Rolling / open RFP on Coefficient Giving",
+   "url": "https://coefficientgiving.org/funds/strep-a-vaccine-fund/open-call/",
+   "source": "scraper:COEFF",
+   "eligibility": "Global researchers & organisations (LMIC/global health & AI safety)",
+   "rolling": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "simons-targeted-grants-in-mps",
+   "title": "Targeted Grants in MPS",
+   "agency_code": "SIMONS",
+   "agency": "Simons Foundation",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Rolling LOI open on Simons Award Manager (SAM)",
+   "url": "https://www.simonsfoundation.org/funding/targeted-grants-in-mps/",
+   "source": "scraper:SIMONS",
+   "eligibility": "Verified non-US / international institutions eligible (excludes US-only Simons RFAs)",
+   "rolling": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "wellcome-wellcome-career-development-awards",
+   "title": "Wellcome Career Development Awards",
+   "agency_code": "WELLCOME",
+   "agency": "Wellcome Trust",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Applications are accepted year-round",
+   "url": "https://wellcome.org/research-funding/schemes/wellcome-career-development-awards",
+   "source": "scraper:WELLCOME",
+   "eligibility": "UK; Low- or middle-income country in Africa, South Asia or South-East Asia (apart from mainland China) (note: check India Alliance routing for India-based leads)",
+   "total_funding": "You should ask for the resources you need for your research programme – see the 'Research costs we'll cover' section on this page. You will need to work with your organisation to j",
+   "duration": "Usually 8 years, but may be less for some disciplines and may only be longer if held on a part-time basis.",
+   "rolling": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "wellcome-wellcome-discovery-awards",
+   "title": "Wellcome Discovery Awards",
+   "agency_code": "WELLCOME",
+   "agency": "Wellcome Trust",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": null,
+   "deadline_note": "Applications are accepted year-round",
+   "url": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
+   "source": "scraper:WELLCOME",
+   "eligibility": "UK; Low- or middle-income country in Africa, South Asia or South-East Asia (apart from mainland China) (note: check India Alliance routing for India-based leads)",
+   "total_funding": "You should ask for the resources you need for your research programme – see the 'Research costs we'll cover' section on this page. You will need to justify this in your application",
+   "duration": "Awards can be up to 8 years, but may be less for some disciplines, and may be longer if held on a part-time basis. The a",
+   "rolling": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "wellcome-wellcome-early-career-awards",
+   "title": "Wellcome Early-Career Awards",
+   "agency_code": "WELLCOME",
+   "agency": "Wellcome Trust",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Health & medicine"
+   ],
+   "opening_date": "2024-10-16",
+   "closing_date": null,
+   "deadline_note": "Applications are accepted year-round",
+   "url": "https://wellcome.org/research-funding/schemes/wellcome-early-career-awards",
+   "source": "scraper:WELLCOME",
+   "eligibility": "UK; Low- or middle-income country in Africa, South Asia or South-East Asia (apart from mainland China) (note: check India Alliance routing for India-based leads)",
+   "total_funding": "Your salary and up to £400,000 for research expenses. Certain costs do not count towards the £400,000 research expenses limit. Check 'Research costs we'll cover' for more informati",
+   "duration": "Usually 5 years, but may be less for some disciplines, and may only be longer if held on a part-time basis.",
+   "rolling": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07"
+  }
+ ]
+}

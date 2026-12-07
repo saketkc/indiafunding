@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Funding Calls</title>
+<link rel="icon" href="data:,">
+<link rel="alternate" type="application/rss+xml" title="Funding calls" href="feed.xml">
+<style>
+:root {
+  color-scheme: light dark;
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  --blue: #007aff; --green: #248a3d; --orange: #b25000; --red: #d70015; --gray: #6e6e73;
+  --label: #000; --label2: rgba(60,60,67,.72); --label3: rgba(60,60,67,.45);
+  --bg: #f2f2f7; --surface: #fff; --fill: rgba(120,120,128,.12); --sep: rgba(60,60,67,.18);
+  --tint-green: rgba(52,199,89,.16); --tint-orange: rgba(255,149,0,.18); --tint-red: rgba(255,59,48,.14); --tint-gray: rgba(120,120,128,.14);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --blue: #0a84ff; --green: #30d158; --orange: #ff9f0a; --red: #ff453a; --gray: #98989d;
+    --label: #fff; --label2: rgba(235,235,245,.7); --label3: rgba(235,235,245,.4);
+    --bg: #000; --surface: #1c1c1e; --fill: rgba(120,120,128,.24); --sep: rgba(84,84,88,.6);
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 15px/1.4 var(--font); color: var(--label); background: var(--bg); }
+header { padding: 28px 24px 12px; max-width: 1600px; margin: 0 auto; }
+h1 { font-size: 34px; line-height: 1.1; font-weight: 700; letter-spacing: -.02em; margin: 0 0 4px; }
+.sub { color: var(--label2); font-size: 15px; margin: 0; }
+.bar { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: .5px solid var(--sep); }
+.bar-in { max-width: 1600px; margin: 0 auto; padding: 10px 24px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.seg { display: inline-flex; background: var(--fill); border-radius: 9px; padding: 2px; }
+.seg button, .seg a { font: 500 13px var(--font); color: var(--label); border-radius: 7px; padding: 6px 14px; min-height: 32px; }
+.seg button { background: none; border: 0; cursor: pointer; }
+.seg a { text-decoration: none; display: inline-flex; align-items: center; }
+.seg [aria-pressed="true"], .seg [aria-current] { background: var(--surface); box-shadow: 0 1px 3px rgba(0,0,0,.14); font-weight: 600; }
+.views { margin-bottom: 16px; }
+.seg .n { color: var(--label2); font-weight: 400; margin-left: 4px; font-variant-numeric: tabular-nums; }
+input, select { font: 13px var(--font); color: var(--label); background: var(--fill); border: 0; border-radius: 8px; padding: 6px 8px; min-height: 30px; width: 100%; min-width: 0; }
+input::placeholder { color: var(--label3); }
+:focus-visible { outline: 3px solid color-mix(in srgb, var(--blue) 55%, transparent); outline-offset: 1px; }
+#q { flex: 1 1 240px; max-width: 420px; font-size: 15px; min-height: 36px; padding: 6px 12px; border-radius: 10px; }
+.btn { text-decoration: none; display: inline-flex; align-items: center; font: 500 13px var(--font); color: var(--blue); background: none; border: 0; border-radius: 8px; padding: 6px 10px; min-height: 32px; cursor: pointer; }
+.btn:hover { background: var(--fill); }
+#count { color: var(--label2); font-size: 13px; margin-left: auto; font-variant-numeric: tabular-nums; }
+main { max-width: 1600px; margin: 0 auto; padding: 16px 24px 48px; }
+.card { background: var(--surface); border-radius: 12px; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: .5px solid var(--sep); }
+thead th { font-weight: 600; font-size: 12px; color: var(--label2); white-space: nowrap; padding-bottom: 6px; border-bottom: 0; }
+thead th button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+thead th[aria-sort] button { color: var(--blue); }
+thead tr.f th { padding-top: 0; padding-bottom: 10px; border-bottom: .5px solid var(--sep); font-weight: 400; }
+tbody tr { cursor: pointer; }
+tbody tr:hover { background: var(--fill); }
+tbody tr:last-child td { border-bottom: 0; }
+td.t { min-width: 240px; max-width: 340px; }
+td.t small, td.t b, td.w > span { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; -webkit-line-clamp: 4; }
+td.t small { -webkit-line-clamp: 2; }
+td.t b { font-weight: 600; font-size: 14px; }
+td.t .go { display: inline-block; font-size: 13px; font-weight: 500; margin: 2px 0; text-decoration: none; }
+td.t a.go:hover { text-decoration: underline; }
+td.t small, .muted { color: var(--label2); font-size: 12px; }
+td.w { max-width: 190px; overflow: hidden; }
+td.d { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.pill { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.s-ok { color: var(--green); background: var(--tint-green); }
+.s-soon { color: var(--orange); background: var(--tint-orange); }
+.s-now { color: var(--red); background: var(--tint-red); }
+.s-off, .s-na { color: var(--gray); background: var(--tint-gray); }
+.tag { display: inline-block; font-size: 12px; padding: 1px 7px; border-radius: 6px; background: var(--fill); margin: 0 4px 3px 0; white-space: nowrap; }
+.ag { font-weight: 600; }
+.empty { padding: 48px 16px; text-align: center; color: var(--label2); }
+footer { max-width: 1600px; margin: 0 auto; padding: 0 24px 40px; color: var(--label2); font-size: 12px; }
+footer p { margin: 4px 0; }
+.bad { color: var(--red); }
+dialog { border: 0; border-radius: 14px; padding: 0; width: min(680px, calc(100vw - 24px)); max-height: calc(100vh - 48px); background: var(--surface); color: var(--label); box-shadow: 0 20px 60px rgba(0,0,0,.3); }
+dialog::backdrop { background: rgba(0,0,0,.4); }
+.dh { display: flex; gap: 12px; align-items: flex-start; padding: 18px 20px 12px; border-bottom: .5px solid var(--sep); position: sticky; top: 0; background: var(--surface); }
+.dh h2 { font-size: 20px; line-height: 1.25; margin: 0; flex: 1; }
+.db { padding: 6px 20px 20px; }
+dl { margin: 0; }
+dl div { display: grid; grid-template-columns: 140px 1fr; gap: 12px; padding: 10px 0; border-bottom: .5px solid var(--sep); }
+dl div:last-child { border-bottom: 0; }
+dt { color: var(--label2); font-size: 13px; }
+dd { margin: 0; font-size: 15px; overflow-wrap: anywhere; }
+a { color: var(--blue); }
+.cta { display: inline-block; margin-top: 14px; background: var(--blue); color: #fff; text-decoration: none; font-weight: 600; padding: 10px 20px; border-radius: 999px; min-height: 44px; line-height: 24px; }
+.calnav { display: flex; align-items: center; gap: 4px; margin-bottom: 10px; }
+.calnav h2 { font-size: 20px; margin: 0 8px 0 0; }
+.calnav .n { color: var(--label2); font-weight: 400; font-size: 13px; margin-left: 8px; }
+.cal { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 1px; background: var(--sep); border-radius: 12px; overflow: hidden; }
+.dow { background: var(--surface); font-size: 12px; font-weight: 600; color: var(--label2); padding: 6px 8px; }
+.day { background: var(--surface); min-height: 104px; padding: 4px; display: flex; flex-direction: column; gap: 3px; }
+.day.out { background: var(--bg); }
+.dn { font-size: 12px; color: var(--label2); padding: 2px 6px; align-self: flex-start; font-variant-numeric: tabular-nums; }
+.day.now .dn { background: var(--red); color: #fff; border-radius: 999px; font-weight: 600; }
+.wd { display: none; }
+.ev { font: 12px/1.3 var(--font); text-align: left; border: 0; border-radius: 6px; padding: 3px 6px; cursor: pointer; }
+.ev span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+@media (max-width: 760px) {
+  .cal { grid-template-columns: 1fr; }
+  .dow, .day.out, .day.none { display: none; }
+  .day { min-height: 0; padding: 8px 10px; }
+  .wd { display: inline; }
+  .ev span { -webkit-line-clamp: 4; }
+  header, .bar-in, main, footer { padding-left: 14px; padding-right: 14px; }
+  h1 { font-size: 28px; }
+  thead tr.h { display: none; }
+  thead tr.f { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 10px; }
+  thead tr.f th { padding: 0; border: 0; }
+  thead tr.f th:empty { display: none; }
+  thead tr.f th[data-l]::before { content: attr(data-l); display: block; font-size: 11px; color: var(--label2); margin: 0 0 2px 2px; }
+  tbody td.w:has(span:empty) { display: none; }
+  tbody tr { display: block; padding: 12px; border-bottom: .5px solid var(--sep); }
+  tbody td { display: block; border: 0; padding: 2px 0; max-width: none !important; min-width: 0 !important; }
+  tbody td:empty { display: none; }
+  tbody td[data-l]:not(:empty)::before { content: attr(data-l) ": "; color: var(--label2); font-size: 12px; }
+  dl div { grid-template-columns: 1fr; gap: 2px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1 id="h1"></h1>
+  <p class="sub"><span id="lead"></span> <span id="upd"></span></p>
+</header>
+
+<div class="bar"><div class="bar-in">
+  <div class="seg" role="group" aria-label="Deadline status" id="seg"></div>
+  <div class="seg" role="group" aria-label="Layout" id="mode"><button type="button" data-m="table">Table</button><button type="button" data-m="cal">Calendar</button></div>
+  <input id="q" type="search" placeholder="Search all columns" aria-label="Search all columns">
+  <button class="btn" id="reset" type="button">Clear filters</button>
+  <button class="btn" id="csv" type="button">Download CSV</button>
+  <a class="btn" href="feed.xml">RSS feed</a>
+  <span id="count" role="status"></span>
+</div></div>
+
+<main>
+  <div id="cal" hidden>
+    <div class="calnav"><h2 id="month"></h2><button class="btn" id="prev" type="button" aria-label="Previous month">‹</button><button class="btn" id="tod" type="button">Today</button><button class="btn" id="next" type="button" aria-label="Next month">›</button></div>
+    <div class="cal" id="grid"></div>
+    <div class="empty" id="calempty" hidden>No deadlines in this month match these filters.</div>
+  </div>
+  <div class="card" id="tbl">
+    <table>
+      <thead><tr class="h" id="head"></tr><tr class="f" id="filters"></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <div class="empty" id="empty" hidden></div>
+  </div>
+</main>
+
+<footer>
+  <p><strong>Always confirm dates and terms at the source before you plan around them.</strong> A dash means the source did not state that detail; nothing here is guessed.</p>
+  <p>“Active” means a closing date that is today or later, or an open rolling programme with no closing date. Entries with no stated date are under “No date”.</p>
+  <div id="src"></div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dt"><div class="dh"><h2 id="dt"></h2><button class="btn" id="close" type="button">Done</button></div><div class="db" id="dbody"></div></dialog>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const today = new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+const DF = new Intl.DateTimeFormat("en-GB", {day: "numeric", month: "short", year: "numeric"});
+const COLL = new Intl.Collator(undefined, {numeric: true});
+const fmt = d => d ? DF.format(new Date(d + "T00:00:00")) : "";
+const days = d => Math.round((new Date(d) - new Date(today)) / 864e5);
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "";
+
+const V = {h1: "Funding Calls", lead: "Research funding calls collected daily from Indian & international agency, philanthropy and open-source funder websites.",
+           files: ["data/scraped.json"], go: "Open call / apply", cta: "Open call page", noun: "calls", csv: "funding-calls",
+           l: {closing_date: "Closes", title: "Call", agency_code: "Agency", scheme_type: "Type", total_funding: "Total funding", proposal_format: "Proposal format", agency_group: "Funder type", agency: "Funding agency", eligibility: "Eligibility"}};
+const L = {status: "Status", areas: "Area", opening_date: "Opens", source_label: "Source", ...V.l};
+document.title = V.h1; $("h1").textContent = V.h1; $("lead").textContent = V.lead;
+// f: filter kind (text | select | after)
+const COLS = [["status", "none"], ["closing_date", "after"], ["title", "text"], ["agency_code", "select"], ["areas", "select"], ["scheme_type", "select"],
+              ["total_funding", "text"], ["proposal_format", "text"], ["opening_date", "after"], ["agency_group", "select"], ["source_label", "select"]]
+  .map(([k, f]) => ({k, f, l: L[k]}));
+let calls = [], state = {status: "active", q: "", f: {}, sort: "closing_date", dir: 1, mode: location.hash === "#calendar" ? "cal" : "table"};
+let month = today.slice(0, 7);
+const MF = new Intl.DateTimeFormat("en-GB", {month: "long", year: "numeric", timeZone: "UTC"});
+
+function due(c) { return c.closing_date || null; }
+// The one place a call's state is decided: closing_date wins; without one, a call the agency delisted is closed, a rolling one open.
+function status(c) { const d = due(c); return d ? (d >= today ? "active" : "closed") : c.delisted ? "closed" : c.rolling ? "active" : "undated"; }
+function pill(c) {
+  const d = due(c), s = status(c);
+  if (s === "undated") return `<span class="pill s-na">No date</span>`;
+  if (s === "closed") return `<span class="pill s-off">${!d && c.delisted ? "Delisted" : "Closed"}</span>`;
+  if (!d && c.rolling) return `<span class="pill s-ok">Rolling</span>`;
+  const n = days(d), cls = n <= 7 ? "s-now" : n <= 30 ? "s-soon" : "s-ok";
+  return `<span class="pill ${cls}">${n === 0 ? "Closes today" : n === 1 ? "1 day left" : n + " days left"}</span>`;
+}
+const val = (c, k) => k === "areas" ? (c.areas || []) : k === "status" ? status(c) : c[k];
+
+function visible() {
+  const q = state.q.toLowerCase();
+  return calls.filter(c => {
+    if (state.status !== "all" && status(c) !== state.status) return false;
+    if (q && !c._text.includes(q)) return false;
+    for (const col of COLS) {
+      const want = state.f[col.k]; if (!want) continue;
+      const v = val(c, col.k);
+      if (col.f === "select" && !(Array.isArray(v) ? v.includes(want) : v === want)) return false;
+      if (col.f === "text" && !String(v || "").toLowerCase().includes(want.toLowerCase())) return false;
+      if (col.f === "after" && !(v && v >= want)) return false;
+    }
+    return true;
+  }).sort((a, b) => {
+    let x = val(a, state.sort), y = val(b, state.sort);
+    if (state.sort === "closing_date") { x = due(a); y = due(b); }
+    if (Array.isArray(x)) x = x[0]; if (Array.isArray(y)) y = y[0];
+    if (!x && !y) return 0; if (!x) return 1; if (!y) return -1;  // blanks last in both directions
+    return COLL.compare(String(x), String(y)) * state.dir;
+  });
+}
+
+// Month grid of whatever the filters leave, placed on the closing date; undated and rolling calls have no day to sit on.
+function renderCal(rows) {
+  const [y, m] = month.split("-").map(Number), by = {};
+  rows.forEach(c => { const d = due(c); if (d && d.startsWith(month)) (by[d] ||= []).push(c); });
+  const first = new Date(Date.UTC(y, m - 1, 1)), n = new Date(Date.UTC(y, m, 0)).getUTCDate(), lead = (first.getUTCDay() + 6) % 7;  // weeks start on Monday
+  const DOW = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], out = k => `<div class="day out"></div>`.repeat(k);
+  const count = Object.values(by).reduce((a, l) => a + l.length, 0);
+  $("month").innerHTML = `${MF.format(first)}<span class="n">${count} closing</span>`;
+  let h = DOW.map(d => `<div class="dow">${d}</div>`).join("") + out(lead);
+  for (let d = 1; d <= n; d++) {
+    const iso = `${month}-${String(d).padStart(2, "0")}`, list = by[iso] || [], left = days(iso);
+    const cls = left < 0 ? "s-off" : left <= 7 ? "s-now" : left <= 30 ? "s-soon" : "s-ok";
+    h += `<div class="day${iso === today ? " now" : ""}${list.length ? "" : " none"}"><span class="dn">${d}<span class="wd"> ${DOW[(lead + d - 1) % 7]}</span></span>${list.map(c =>
+      `<button type="button" class="ev ${cls}" data-id="${esc(c.id)}" title="${esc(c.title)}"><span><b>${esc(c.agency_code)}</b> ${esc(c.title)}</span></button>`).join("")}</div>`;
+  }
+  $("grid").innerHTML = h + out((7 - (lead + n) % 7) % 7);
+  $("calempty").hidden = count > 0;
+}
+
+function render() {
+  const rows = visible(), cal = state.mode === "cal";
+  $("cal").hidden = !cal; $("tbl").hidden = cal;
+  document.querySelectorAll("#mode button").forEach(b => b.setAttribute("aria-pressed", b.dataset.m === state.mode));
+  if (cal) renderCal(rows);
+  $("rows").innerHTML = rows.map(c => `<tr tabindex="0" data-id="${esc(c.id)}">
+    <td>${pill(c)}</td>
+    <td data-l="${L.closing_date}" class="d">${fmt(c.closing_date) || (c.rolling ? `<span class="muted">Rolling</span>` : "")}</td>
+    <td class="t"><b>${esc(c.title)}</b>${c._url ? `<a class="go" href="${esc(c._url)}" target="_blank" rel="noopener noreferrer">${c.source === "bulletin" ? "Bulletin portal" : V.go} ↗</a>` : `<span class="go muted">No link in source</span>`}${c.area_detail ? `<small>${esc(c.area_detail)}</small>` : ""}</td>
+    <td data-l="${L.agency_code}"><span class="ag">${esc(c.agency_code)}</span></td>
+    <td>${(c.areas || []).map(a => `<span class="tag">${esc(a)}</span>`).join("")}</td>
+    <td data-l="${L.scheme_type}">${esc(c.scheme_type || "")}</td>
+    <td data-l="${L.total_funding}" class="w"><span>${esc(c.total_funding || "")}</span></td>
+    <td data-l="${L.proposal_format}" class="w"><span>${esc(c.proposal_format || "")}</span></td>
+    <td data-l="${L.opening_date}" class="d">${fmt(c.opening_date)}</td>
+    <td data-l="${L.agency_group}" class="muted">${esc(c.agency_group)}</td>
+    <td data-l="${L.source_label}" class="muted">${esc(c.source_label)}</td></tr>`).join("");
+  $("empty").hidden = rows.length > 0;
+  $("empty").textContent = "Nothing matches these filters. Clear a filter or switch the status above.";
+  $("count").textContent = `${rows.length} of ${calls.length} ${V.noun}`;
+  document.querySelectorAll("#seg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.s === state.status));
+  document.querySelectorAll("#head th").forEach(th => {
+    th.dataset.k === state.sort ? th.setAttribute("aria-sort", state.dir > 0 ? "ascending" : "descending") : th.removeAttribute("aria-sort");
+  });
+}
+
+function build() {
+  const n = {active: 0, undated: 0, closed: 0, all: calls.length}; calls.forEach(c => n[status(c)]++);
+  $("seg").innerHTML = [["active", "Active"], ["undated", "No date"], ["closed", "Closed"], ["all", "All"]].map(([k, l]) =>
+    `<button type="button" data-s="${k}">${l}<span class="n">${n[k]}</span></button>`).join("");
+  $("head").innerHTML = COLS.map(c => `<th data-k="${c.k}" scope="col"><button type="button">${c.l}</button></th>`).join("");
+  $("filters").innerHTML = COLS.map(c => {
+    if (c.f === "none") return "<th></th>";
+    const lab = ` data-l="${c.l}${c.f === "after" ? " on or after" : ""}"`;
+    if (c.f === "select") {
+      const opts = [...new Set(calls.flatMap(x => val(x, c.k) || []))].sort((a, b) => a.localeCompare(b));
+      return `<th${lab}><select data-k="${c.k}" aria-label="Filter ${c.l}"><option value="">Any</option>${opts.map(o => `<option>${esc(o)}</option>`).join("")}</select></th>`;
+    }
+    if (c.f === "after") return `<th${lab}><input type="date" data-k="${c.k}" aria-label="${c.l} on or after" title="${c.l} on or after"></th>`;
+    return `<th${lab}><input type="search" data-k="${c.k}" placeholder="Filter" aria-label="Filter ${c.l}"></th>`;
+  }).join("");
+}
+
+function detail(c) {
+  $("dt").textContent = c.title;
+  const row = (l, v) => v ? `<div><dt>${l}</dt><dd>${v}</dd></div>` : "";
+  const u = c._url;
+  $("dbody").innerHTML = `<dl>
+    ${row("Status", pill(c))}
+    ${row(L.agency, esc(c.agency) + (c.agency_code && c.agency_code !== c.agency ? ` (${esc(c.agency_code)})` : "") + (c.co_funders?.length ? `<br><span class="muted">with ${esc(c.co_funders.join(", "))}</span>` : ""))}
+    ${row(L.agency_group, esc(c.agency_group))}
+    ${row("Country", esc(c.country))}
+    ${row("Area", (c.areas || []).map(esc).join(", ") + (c.area_detail ? `<br><span class="muted">${esc(c.area_detail)}</span>` : ""))}
+    ${row(L.scheme_type, esc(c.scheme_type))}
+    ${row(L.total_funding, esc(c.total_funding))}
+    ${row("Duration", esc(c.duration))}
+    ${row(L.proposal_format, esc(c.proposal_format))}
+    ${row(L.eligibility, esc(c.eligibility))}
+    ${row("Opens", fmt(c.opening_date))}
+    ${row(L.closing_date, fmt(c.closing_date) || (c.rolling ? "Rolling / open-ended" : ""))}
+    ${row("Deadline note", esc(c.deadline_note))}
+    ${row("No longer listed", c.delisted ? `Since ${fmt(c.delisted)}` : "")}
+    ${row("Notes", esc(c.notes))}
+    ${row("Source", esc(c.source_label) + (c.announced ? `, first seen ${fmt(c.announced)}` : ""))}
+  </dl>${u ? `<a class="cta" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${V.cta}</a>` : ""}`;
+  $("dlg").showModal();
+}
+
+$("seg").onclick = e => { const b = e.target.closest("button"); if (b) { state.status = b.dataset.s; render(); } };
+$("q").oninput = e => { state.q = e.target.value; render(); };
+$("filters").oninput = e => { state.f[e.target.dataset.k] = e.target.value; render(); };
+$("head").onclick = e => { const th = e.target.closest("th"); if (!th) return; state.dir = state.sort === th.dataset.k ? -state.dir : 1; state.sort = th.dataset.k; render(); };
+$("reset").onclick = () => { state.q = ""; state.f = {}; $("q").value = ""; document.querySelectorAll("#filters input, #filters select").forEach(i => i.value = ""); render(); };
+$("rows").onclick = e => { if (e.target.closest("a")) return; const tr = e.target.closest("tr"); if (tr) detail(calls.find(c => c.id === tr.dataset.id)); };
+$("rows").onkeydown = e => { if (e.key === "Enter") e.target.click(); };
+$("mode").onclick = e => { const b = e.target.closest("button"); if (!b) return; state.mode = b.dataset.m; history.replaceState(null, "", state.mode === "cal" ? "#calendar" : location.pathname + location.search); render(); };
+const shift = k => { const [y, m] = month.split("-").map(Number); month = new Date(Date.UTC(y, m - 1 + k, 1)).toISOString().slice(0, 7); render(); };
+$("prev").onclick = () => shift(-1); $("next").onclick = () => shift(1); $("tod").onclick = () => { month = today.slice(0, 7); render(); };
+$("grid").onclick = e => { const b = e.target.closest(".ev"); if (b) detail(calls.find(c => c.id === b.dataset.id)); };
+$("close").onclick = () => $("dlg").close();
+$("dlg").onclick = e => { if (e.target === $("dlg")) $("dlg").close(); };
+$("csv").onclick = () => {
+  const keys = ["title", "agency", "agency_code", "agency_group", "areas", "scheme_type", "total_funding", "proposal_format", "opening_date", "closing_date", "deadline_note", "url", "source_label"];
+  const cell = v => `"${String(Array.isArray(v) ? v.join("; ") : v ?? "").replace(/"/g, '""')}"`;
+  const csv = [keys.join(","), ...visible().map(c => keys.map(k => cell(c[k])).join(","))].join("\n");
+  const a = Object.assign(document.createElement("a"), {href: URL.createObjectURL(new Blob(["﻿" + csv], {type: "text/csv"})), download: `${V.csv}-${today}.csv`});
+  a.click(); URL.revokeObjectURL(a.href);
+};
+
+const load = f => fetch(f, {cache: "no-cache"}).then(r => r.ok ? r.json() : Promise.reject(f + ": " + r.status));
+Promise.allSettled(V.files.map(load)).then(([web]) => {
+  const w = web?.value || {calls: [], sources: {}};
+  const webRaw = (w.calls || []).map(c => ({...c, source_label: c.source_label || "Agency website", announced: c.first_seen}));
+  calls = webRaw;
+  calls.forEach((c, i) => { c.id = c.id || "c" + i;
+    c._text = JSON.stringify(c).toLowerCase(); c._url = safeUrl(c.url); });
+  $("upd").textContent = `Today is ${fmt(today)}.`;
+  if (!calls.length) { $("empty").hidden = false; $("empty").textContent = web.status === "rejected" ? "Could not load the data files. If you opened this file directly, serve the folder instead: python3 -m http.server" : "Nothing here yet."; return; }
+  const entries = Object.entries(w.sources || {});
+  const okN = entries.filter(([, s]) => s.ok).length;
+  const bad = entries.filter(([, s]) => !s.ok).map(([k, s]) => `<span class="bad">${esc(k)} failed (last good: ${esc((s.last_ok || "never").slice(0, 10))})</span>`);
+  const detailList = entries.map(([k, s]) => s.ok ? `${esc(k)} ${s.count}` : `<span class="bad">${esc(k)} failed</span>`).join(" · ");
+  const webSummary = web && web.status === "fulfilled" ? `<details><summary>Agency websites last checked ${esc((w.updated || "never").slice(0, 10))}: ${okN}/${entries.length} sources ok${bad.length ? " — " + bad.join(" · ") : ""}.</summary><p>${detailList || "none"}</p></details>` : "";
+  $("src").innerHTML = webSummary;
+  build(); render();
+});
+</script>
+</body>
+</html>
