@@ -26,7 +26,12 @@ TRACKING_PARAMS = {
     "mc_cid",
     "mc_eid",
 }
-LEGACY_TLS_HOSTS = (".gov.in", ".nic.in", ".res.in")
+LEGACY_TLS_HOSTS = (
+    ".gov.in",
+    ".nic.in",
+    ".res.in",
+    ".igstc.org",
+)  # igstc: missing intermediate cert
 
 
 def _legacy_ssl_context():
@@ -526,6 +531,30 @@ AGENCY = {
         "AI, data & computing",
         "Industry / CSR",
         "Full-time professors at degree-granting universities worldwide (incl. India)",
+    ),
+    "IGSTC": (
+        "Indo-German Science & Technology Centre (IGSTC)",
+        "Open / any discipline",
+        "Bilateral / international government",
+        "Indian + German partners from academia/research labs and industry (paired applications)",
+    ),
+    "IBRO": (
+        "International Brain Research Organization (IBRO)",
+        "Life sciences & biotech",
+        "Foundation / philanthropy",
+        "Neuroscientists worldwide; check region per call",
+    ),
+    "BMF": (
+        "Biocodex Microbiota Foundation",
+        "Life sciences & biotech",
+        "Industry / CSR",
+        "MDs, PhDs & PharmDs in any country through a university, hospital or research institution",
+    ),
+    "TBD": (
+        "Tiny Blue Dot Foundation",
+        "Life sciences & biotech",
+        "Foundation / philanthropy",
+        "Universities & non-profit research institutions in any country (except sanctioned ones); PI with MD/PhD",
     ),
 }
 
@@ -3224,6 +3253,204 @@ def parse_simons(raw):
     return out
 
 
+IGSTC_BASE = "https://www.igstc.org/home/"
+IGSTC_PAGES = {
+    "workshop": ("IGSTC Indo-German Bilateral Workshops", "open_call", None),
+    "projects": (
+        "IGSTC 2+2 Projects (Research + Industry)",
+        "projects_call_text",
+        r"Deadline for submitting First Stage Proposals|no later than",
+    ),
+    "pecfar": (
+        "IGSTC PECFAR Paired Early Career Fellowship in Applied Research",
+        "pecfar_current_call",
+        r"deadline|last date|no later than",
+    ),
+    "wiser": (
+        "IGSTC WISER Women Involvement in Science and Engineering Research",
+        "wiser_current_call",
+        r"deadline|last date|no later than",
+    ),
+    "sing": ("IGSTC SING Small Industry Networking Grant", "sing", None),
+}
+
+
+def fetch_igstc(url):
+    def one(k):
+        return k, get(IGSTC_BASE + IGSTC_PAGES[k][1], timeout=25)
+
+    with concurrent.futures.ThreadPoolExecutor(5) as ex:
+        return json.dumps(dict(ex.map(one, IGSTC_PAGES)))
+
+
+def parse_igstc(raw):
+    pages = json.loads(raw)
+    out = []
+    for key, page in pages.items():
+        title, path, label = IGSTC_PAGES[key]
+        url = IGSTC_BASE + path
+        # body starts after the header address
+        p = text(page).split("Gurgaon - 122003, India", 1)[-1]
+        if key == "workshop":
+            if not re.search(r"31st January and 31st July", p):
+                raise ValueError("IGSTC workshop deadlines changed")
+            today = datetime.date.today()
+            closing = min(
+                next_annual_date(31, 1, today), next_annual_date(31, 7, today)
+            )
+            out.append(
+                call(
+                    "IGSTC",
+                    title,
+                    url,
+                    None,
+                    closing,
+                    "Twice-yearly deadlines (31 Jan, 31 Jul); joint Indian + German coordinators",
+                    total_funding="≈ €30,000 / ₹25 lakh per workshop",
+                    stype="Mobility / travel",
+                )
+            )
+        elif key == "sing":
+            # ponytail: pause notice is the only open/closed signal
+            if p and not re.search(r"restructuring|not accepting|closed", p, re.I):
+                out.append(
+                    call("IGSTC", title, url, None, None, "Rolling", rolling=True)
+                )
+        else:
+            closing = _first_labeled_date(p, label)
+            if closing:
+                out.append(
+                    call("IGSTC", f"{title} ({closing[:4]})", url, None, closing)
+                )
+    if not out:
+        raise ValueError("IGSTC parsed 0 calls")
+    return out
+
+
+IBRO_SKIP = re.compile(
+    r"travel|training|undergraduate|stipend|exchange fellowship|brain awareness", re.I
+)
+IBRO_REGION_OK = re.compile(r"international|asia|global|low.? and middle|lmic", re.I)
+
+
+def parse_ibro(page):
+    if "clickable-tile" not in page:
+        raise ValueError("IBRO open-calls layout changed")
+    out = []
+    for href, tile in re.findall(
+        r'<a class="clickable-tile" href="([^"]+)">(.*?)</a>', page, re.S
+    ):
+        title = text((re.search(r"<h3[^>]*>(.*?)</h3>", tile, re.S) or [None, ""])[1])
+        p = text(tile)
+
+        def field(name):
+            m = re.search(
+                rf"{name}:\s*(.*?)(?=\s+(?:Grant aim|Grant type|Open to|Application start date|Application deadline|Status):|$)",
+                p,
+            )
+            return m.group(1).strip() if m else ""
+
+        if not title or IBRO_SKIP.search(title) or "Open" not in field("Status"):
+            continue
+        if not IBRO_REGION_OK.search(field("Open to")):
+            continue
+        closing = parse_date(field("Application deadline"))
+        if not closing:
+            continue
+        out.append(
+            call(
+                "IBRO",
+                title,
+                href,
+                parse_date(field("Application start date")),
+                closing,
+                eligibility=f"Open to: {field('Open to')}",
+            )
+        )
+    return out
+
+
+BMF_BASE = "https://www.biocodexmicrobiotafoundation.com/"
+BMF_PAGES = {  # national grants are country-restricted
+    "Gut Microbiota International Call for Projects": "international-research-grant/international-call-projects",
+    "Microbiota & Women's Health International Call for Projects": "women-health-award/microbiota-womens-health-international-call-projects",
+}
+
+
+def fetch_bmf(url):
+    with concurrent.futures.ThreadPoolExecutor(2) as ex:
+        return json.dumps(
+            dict(
+                zip(
+                    BMF_PAGES,
+                    ex.map(lambda p: get(BMF_BASE + p, timeout=25), BMF_PAGES.values()),
+                )
+            )
+        )
+
+
+def parse_bmf(raw):
+    out = []
+    for title, page in json.loads(raw).items():
+        p = text(page)
+        # site writes "January15 th , 2027"
+        p = re.sub(
+            r"(\d)\s+(st|nd|rd|th)\b", r"\1\2", re.sub(r"([a-z])(\d)", r"\1 \2", p)
+        )
+        closing = _first_labeled_date(p, r"submission deadline")
+        if not closing:
+            continue
+        theme = re.search(r"Call for Projects\s+(.{10,160}?)\s+Rules Apply", p)
+        out.append(
+            call(
+                "BMF",
+                f"{title} {int(closing[:4]) + (closing[5:7] > '06')}",
+                BMF_BASE + BMF_PAGES[title],
+                None,
+                closing,
+                theme.group(1) if theme else None,
+                areas=["Life sciences & biotech", "Health & medicine"],
+            )
+        )
+    if not out:
+        raise ValueError("Biocodex Microbiota Foundation: no submission deadline found")
+    return out
+
+
+def parse_tbd(page):
+    p = text(page)
+    if "Perception Box" not in p:
+        raise ValueError("Tiny Blue Dot RFP layout changed")
+    m = re.search(
+        rf"({MONTH_PAT}\.?\s+\d{{1,2}}(?:st|nd|rd|th)?,?\s+20\d\d)\s*(?:\([^)]*\))?\s*:\s*LOI closes",
+        p,
+        re.I,
+    )
+    if not m:
+        return []
+    closing = parse_date(m.group(1))
+    full = re.search(
+        rf"({MONTH_PAT}\.?\s+\d{{1,2}},?\s+20\d\d)\s*(?:\([^)]*\))?\s*:\s*Deadline for submitting Full Proposals",
+        p,
+        re.I,
+    )
+    note = "Anonymized LOI deadline (23:59 PDT)" + (
+        f"; invited full proposals due {parse_date(full.group(1))}" if full else ""
+    )
+    return [
+        call(
+            "TBD",
+            f"Tiny Blue Dot Foundation Perception Box Research Grants ({closing[:4]} RFP)",
+            SOURCES["TBD"]["url"],
+            None,
+            closing,
+            note,
+            total_funding="Up to US$900,000 over 3 years (incl. ≤15% overhead)",
+            duration="Up to 3 years",
+        )
+    ]
+
+
 SOURCES = {
     # Indian public agencies
     "ANRF": {
@@ -3459,6 +3686,26 @@ SOURCES = {
     "GOOGLE": {
         "url": "https://research.google/programs-and-events/google-academic-research-awards/",
         "parse": parse_google_ara,
+        "allow_empty": True,
+    },
+    "IGSTC": {
+        "url": IGSTC_BASE + "open_call",
+        "fetch": fetch_igstc,
+        "parse": parse_igstc,
+    },
+    "IBRO": {
+        "url": "https://ibro.org/grants/?tab=open-calls",
+        "parse": parse_ibro,
+        "allow_empty": True,
+    },
+    "BMF": {
+        "url": BMF_BASE + "international-research-grant",
+        "fetch": fetch_bmf,
+        "parse": parse_bmf,
+    },
+    "TBD": {
+        "url": "https://www.tinybluedotfoundation.org/research/rfp",
+        "parse": parse_tbd,
         "allow_empty": True,
     },
 }
@@ -4446,6 +4693,70 @@ def selftest():
         len(nl) == 1
         and nl[0]["closing_date"] == "2027-01-03"
         and "Restack Fund" in nl[0]["deadline_note"]
+    )
+    hdr = "<p>Gurgaon - 122003, India</p>"
+    ig = parse_igstc(
+        json.dumps(
+            {
+                "workshop": hdr
+                + "Deadlines for application twice a year: 31st January and 31st July",
+                "projects": hdr
+                + "Deadline for submitting First Stage Proposals: 20 May 2027",
+                "pecfar": hdr,
+                "sing": hdr
+                + "the SING programme is currently undergoing restructuring.",
+            }
+        )
+    )
+    assert (
+        [c["title"] for c in ig]
+        == [
+            "IGSTC Indo-German Bilateral Workshops",
+            "IGSTC 2+2 Projects (Research + Industry) (2027)",
+        ]
+        and ig[1]["closing_date"] == "2027-05-20"
+        and ig[0]["closing_date"][5:] in ("01-31", "07-31")
+    )
+
+    def tile(t, to, dl):
+        return (
+            f'<a class="clickable-tile" href="https://ibro.org/grant/{t[:5]}/"><h3>{t}</h3>'
+            f"<b>Open to:</b> {to}<br/><b>Application start date:</b> 1 December 2026<br/>"
+            f"<b>Application deadline:</b> {dl}<br/><b>Status: Open</b></a>"
+        )
+
+    ib = parse_ibro(
+        tile("Rising Stars Awards", "International", "1 March 2027")
+        + tile("FENS/IBRO-PERC Exchange Fellowships", "Pan-Europe", "15 April 2027")
+        + tile("Collaborative Research Grants", "US/Canada", "1 March 2027")
+        + tile("Travel Grants", "International", "Event dependent")
+    )
+    assert (
+        len(ib) == 1
+        and ib[0]["closing_date"] == "2027-03-01"
+        and ib[0]["opening_date"] == "2026-12-01"
+    )
+    bmf = parse_bmf(
+        json.dumps(
+            {
+                "Gut Microbiota International Call for Projects": "Call for Projects Diet and immunity Rules Apply "
+                "Please note the submission deadline: 30 November 2026 (24:CET).",
+                "Microbiota & Women's Health International Call for Projects": "the submission deadline: January15 th , 2027 (24:CET)",
+            }
+        )
+    )
+    assert [(c["title"][-4:], c["closing_date"]) for c in bmf] == [
+        ("2027", "2026-11-30"),
+        ("2027", "2027-01-15"),
+    ]
+    assert bmf[0]["deadline_note"] == "Diet and immunity"
+    tbd = parse_tbd(
+        "Perception Box Timeline: Oct 5, 2026 (2359 PDT): LOI closes. "
+        "Feb 25, 2027 (2359 PST): Deadline for submitting Full Proposals."
+    )
+    assert (
+        tbd[0]["closing_date"] == "2026-10-05"
+        and "2027-02-25" in tbd[0]["deadline_note"]
     )
     print("selftest ok")
 
