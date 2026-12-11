@@ -1,276 +1,299 @@
 {
- "updated": "2026-12-10T15:56:16Z",
+ "updated": "2026-12-11T17:02:00Z",
  "sources": {
   "ANRF": {
    "ok": true,
    "count": 19,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://anrfonline.in/ANRF/resources/app_srv/serb/gl/jssrc/schemeinterval.js"
   },
   "ICMR": {
    "ok": true,
    "count": 9,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://www.icmr.gov.in/call-for-proposals"
   },
   "DBT": {
    "ok": true,
    "count": 15,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://dbt.gov.in/data-view?name=whats-new"
   },
   "DST": {
    "ok": true,
-   "count": 3,
-   "checked": "2026-12-10T15:56:16Z",
+   "count": 4,
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://www.dst.gov.in/cms/wp-json/post-page/initiatives?limit=100&page=1&order=&search="
   },
   "BIRAC": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://birac.nic.in/cfp.php"
   },
   "DHR": {
    "ok": true,
    "count": 5,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://schemes.dhr.gov.in/"
   },
   "CSIR": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://csirhrdg.res.in/Home/Index"
   },
   "IA": {
    "ok": true,
    "count": 7,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://api.indiaalliance.org/web/Fetch_All_Phase3"
   },
   "BFI": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://blockchainforimpact.in/open-call"
   },
   "IHF": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://www.indiahealthfund.org/request-for-proposals/"
   },
   "CZI": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://chanzuckerberg.com/wp-json/wp/v2/czi_rfa?per_page=25&orderby=date&order=desc"
   },
   "BIOHUB": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://biohub.org/funding/"
   },
   "BISWAS": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://www.biswasfamilyfoundation.org/science/fast-grants"
   },
   "WELLCOME": {
    "ok": true,
    "count": 4,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://wellcome.org/research-funding/schemes"
   },
   "COEFF": {
    "ok": true,
    "count": 4,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://coefficientgiving.org/apply-for-funding/"
   },
   "GC": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://www.grandchallenges.org/grant-opportunities"
   },
   "GCC": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://www.grandchallenges.ca/apply-for-funding/"
   },
   "CEPI": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://cepi.net/calls-for-proposals"
   },
   "IDRC": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://idrc-crdi.ca/en/funding"
   },
   "ICGEB": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://www.icgeb.org/grants/"
   },
   "EMBO": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://www.embo.org/funding/fellowships-grants-and-career-support/global-investigator-network/"
   },
   "FOGARTY": {
-   "ok": false,
-   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-   "checked": "2026-12-10T15:56:16Z",
-   "url": "https://www.fic.nih.gov/Funding/Pages/Fogarty-Funding-Opps.aspx",
-   "last_ok": "2026-12-09T13:29:35Z"
+   "ok": true,
+   "count": 0,
+   "checked": "2026-12-11T17:02:00Z",
+   "url": "https://www.fic.nih.gov/Funding/Pages/Fogarty-Funding-Opps.aspx"
   },
   "HORIZON": {
    "ok": true,
    "count": 21,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://api.tech.ec.europa.eu/search-api/prod/rest/search"
   },
   "RCONSORTIUM": {
    "ok": true,
    "count": 2,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://r-consortium.org/all-projects/callforproposals.html"
   },
   "AMAZON": {
    "ok": true,
    "count": 2,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://www.amazon.science/research-awards/call-for-proposals.rss"
   },
   "GOOGLE": {
    "ok": true,
    "count": 2,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://research.google/programs-and-events/google-academic-research-awards/"
   },
   "ICSSR": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://icssr.org/"
   },
   "NUMFOCUS": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://numfocus.org/programs/small-development-grants"
   },
   "ONLINEDST": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://onlinedst.gov.in/"
   },
   "BRNS": {
    "ok": true,
    "count": 2,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://brns.res.in/"
   },
   "SPARC": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://sparc.iitkgp.ac.in/"
   },
   "SLOAN": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://sloan.org/grants/open-calls"
   },
   "CEFIPRA": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://www.cefipra.org/"
   },
   "NIH": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://api.grants.gov/v1/api/search2"
   },
   "WELLCOMELEAP": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://wellcomeleap.org/wp-json/wp/v2/pages?per_page=100&orderby=modified&order=desc&_fields=slug,link,title,modified"
   },
   "SIMONS": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://www.simonsfoundation.org/funding-opportunities/?status=Open"
   },
   "HFSP": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://www.hfsp.org/funding/hfsp-funding/research-grants"
   },
   "EVINDIA": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://mercatus.tfaforms.net/5099527"
   },
   "OS4SCIENCE": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://os4science.org/wp-json/wp/v2/funding_opportunity?per_page=50&orderby=date&order=desc"
   },
   "CATALYST": {
    "ok": true,
    "count": 2,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://researchsoftwarecatalyst.fund/"
   },
   "CURIOSS": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://curioss.org/resources/funding-opportunities"
   },
   "FLOSSFUND": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://floss.fund/"
   },
   "FOSSUNITED": {
    "ok": true,
    "count": 2,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://fossunited.org/grants"
   },
   "SOVEREIGNTECH": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://www.sovereign.tech/programs/fund"
   },
   "NLNET": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T15:56:16Z",
+   "checked": "2026-12-11T17:02:00Z",
    "url": "https://nlnet.nl/propose/"
+  },
+  "IGSTC": {
+   "ok": true,
+   "count": 1,
+   "checked": "2026-12-11T17:02:00Z",
+   "url": "https://www.igstc.org/home/open_call"
+  },
+  "IBRO": {
+   "ok": true,
+   "count": 0,
+   "checked": "2026-12-11T17:02:00Z",
+   "url": "https://ibro.org/grants/?tab=open-calls"
+  },
+  "BMF": {
+   "ok": true,
+   "count": 2,
+   "checked": "2026-12-11T17:02:00Z",
+   "url": "https://www.biocodexmicrobiotafoundation.com/international-research-grant"
+  },
+  "TBD": {
+   "ok": true,
+   "count": 1,
+   "checked": "2026-12-11T17:02:00Z",
+   "url": "https://www.tinybluedotfoundation.org/research/rfp"
   }
  },
  "calls": [
@@ -290,7 +313,7 @@
    "url": "https://birac.nic.in/cfp_view.php?id=112&scheme_type=41",
    "source": "scraper:BIRAC",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "birac-accelerating-innovation-in-vaginal-formulations-in-support-of-w-cc7109",
@@ -309,7 +332,7 @@
    "url": "https://birac.nic.in/cfp_view.php?id=113&scheme_type=6",
    "source": "scraper:BIRAC",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "anrf-centre-of-excellence-for-sti-indicators-and-analytics-coe-stiia",
@@ -327,7 +350,7 @@
    "url": "https://anrfonline.in/ANRF/coe_stiia",
    "source": "scraper:ANRF",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "birac-gci-announces-call-for-women-s-leadership-in-stem-entrepreneurship",
@@ -346,7 +369,7 @@
    "url": "https://birac.nic.in/cfp_view.php?id=115&scheme_type=6",
    "source": "scraper:BIRAC",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "birac-birac-announces-call-for-proposal-under-the-national-green-hydr-d79860",
@@ -365,7 +388,7 @@
    "url": "https://birac.nic.in/cfp_view.php?id=116&scheme_type=52",
    "source": "scraper:BIRAC",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "anrf-jc-bose-grant",
@@ -383,7 +406,7 @@
    "url": "https://anrfonline.in/ANRF/jcbose_anrf",
    "source": "scraper:ANRF",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "anrf-national-post-doctoral-fellowship-n-pdf",
@@ -401,7 +424,7 @@
    "url": "https://anrfonline.in/ANRF/npdf?HomePage=New",
    "source": "scraper:ANRF",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "anrf-maha-critical-raw-material-research",
@@ -419,7 +442,7 @@
    "url": "https://anrfonline.in/ANRF/crm_anrf",
    "source": "scraper:ANRF",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "idrc-call-for-proposals-for-research-teams-human-developmental-biolo-884132",
@@ -439,7 +462,7 @@
    "source": "scraper:IDRC",
    "eligibility": "LMIC / Global South research institutions (verify region per call)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dbt-call-for-proposals-for-establishment-of-bioinformatics-computat-887e35",
@@ -458,7 +481,7 @@
    "url": "https://dbt.gov.in/storage/media/buUI6VtcAi0U9t4tbvGc6R6vIfU8DL3GCypUFFBw.pdf",
    "source": "scraper:DBT",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "idrc-2026-international-joint-initiative-for-research-harnessing-dis-6830b6",
@@ -477,7 +500,7 @@
    "source": "scraper:IDRC",
    "eligibility": "LMIC / Global South research institutions (verify region per call)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "anrf-anrf-translational-research-and-innovation-atri",
@@ -495,7 +518,7 @@
    "url": "https://anrfonline.in/ANRF/atri_anrf?HomePage=New",
    "source": "scraper:ANRF",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wellcomeleap-wellcome-leap-visible",
@@ -515,7 +538,7 @@
    "eligibility": "Open globally to universities & research institutions worldwide (incl. India under MARFA)",
    "total_funding": "$55M program budget",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "birac-birac-announces-call-for-under-proposal-product-commercializati-e5cad9",
@@ -534,7 +557,7 @@
    "url": "https://birac.nic.in/cfp_view.php?id=117&scheme_type=29",
    "source": "scraper:BIRAC",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dbt-hfsp-research-grants-application-guidelines-award-year-2027",
@@ -552,7 +575,7 @@
    "url": "https://dbt.gov.in/storage/media/3qr07GDm5tLZHRzgRyNVTdspYk1cWrJSKcBY0nFE.pdf",
    "source": "scraper:DBT",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dbt-call-for-proposals-for-biotech-hubs-in-the-north-eastern-region",
@@ -570,7 +593,7 @@
    "url": "https://dbt.gov.in/storage/media/KybJUCogkwLtrmi4UtfesyllYzkTL67eJYjOcndA.pdf",
    "source": "scraper:DBT",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wellcome-climate-impacts-awards-unlocking-urgent-climate-action-by-makin-c95317",
@@ -592,7 +615,7 @@
    "total_funding": "Up to £2.5 million per award",
    "duration": "Up to 3 years",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "simons-simons-collaborations-in-ecology-and-evolution-2027-request-for-4af49f",
@@ -611,7 +634,7 @@
    "source": "scraper:SIMONS",
    "eligibility": "Verified non-US / international institutions eligible (excludes US-only Simons RFAs)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dbt-call-for-proposal-for-dbt-biotech-kisan",
@@ -630,7 +653,7 @@
    "url": "https://dbt.gov.in/storage/media/I8pNq26krs2nCpgBhid1oErDDrmt4uDrZTRTiv9p.pdf",
    "source": "scraper:DBT",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "rconsortium-r-consortium-isc-grants-first-grant-cycle-2026",
@@ -650,7 +673,7 @@
    "source": "scraper:RCONSORTIUM",
    "eligibility": "Open globally to individuals/teams advancing R infrastructure",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dbt-dbt-icmr-snsf-joint-research-projects-call-for-proposals-2026",
@@ -668,7 +691,7 @@
    "url": "https://dbt.gov.in/storage/media/vCPcNmW5zt96ZeHhqXX3VdHWpkB4kI0oXprtNzDR.pdf",
    "source": "scraper:DBT",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "anrf-anrf-catalytic-partnership-program",
@@ -686,7 +709,7 @@
    "url": "https://anrfonline.in/ANRF/cpp_anrf?HomePage=New",
    "source": "scraper:ANRF",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dbt-pre-announcement-dbt-research-associateship-programme",
@@ -704,7 +727,7 @@
    "url": "https://dbt.gov.in/storage/media/QGA5MkMg62yGrjgSERarvi8j6FyjYJmgaNQvOFeQ.pdf",
    "source": "scraper:DBT",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dbt-call-for-proposals-development-of-next-generation-vaccines-diag-d5cbe8",
@@ -724,7 +747,7 @@
    "url": "https://dbt.gov.in/storage/media/3evyiwTCG0lXpC85dyTMzFv6Kup10H6S1qwLtLvW.pdf",
    "source": "scraper:DBT",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ia-india-alliance-phase-iii-multi-institutional-collaborative-grants",
@@ -743,7 +766,7 @@
    "source": "scraper:IA",
    "eligibility": "Researchers hosted at eligible non-profit institutions in India",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wellcomeleap-wellcome-leap-focused-antibiotics",
@@ -763,7 +786,7 @@
    "eligibility": "Open globally to universities & research institutions worldwide (incl. India under MARFA)",
    "total_funding": "$50M program budget",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ia-india-alliance-phase-iii-career-development-grants",
@@ -782,7 +805,7 @@
    "source": "scraper:IA",
    "eligibility": "Researchers hosted at eligible non-profit institutions in India",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ia-india-alliance-phase-iii-catalytic-collaborative-grants",
@@ -801,7 +824,7 @@
    "source": "scraper:IA",
    "eligibility": "Researchers hosted at eligible non-profit institutions in India",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dbt-call-for-applications-under-dbt-research-associateship-dbt-ra-i-a4f002",
@@ -819,7 +842,7 @@
    "url": "https://dbt.gov.in/",
    "source": "scraper:DBT",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dhr-call-for-the-research-proposals-for-the-year-2026-2027-for-fell-9c9f3d",
@@ -838,7 +861,7 @@
    "source": "scraper:DHR",
    "eligibility": "Indian academic/medical institutions & researchers",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "anrf-maha-leapfrog-demonstrators",
@@ -856,7 +879,7 @@
    "url": "https://anrfonline.in/ANRF/mld_anrf?HomePage=New",
    "source": "scraper:ANRF",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "anrf-anrf-maha-drones-components-sub-assemblies-research-innovation-program",
@@ -874,7 +897,7 @@
    "url": "https://anrfonline.in/ANRF/drone_anrf?HomePage=New",
    "source": "scraper:ANRF",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "os4science-os4science-open-source-for-the-life-sciences",
@@ -896,7 +919,7 @@
    "total_funding": "Up to $250,000 / Up to $1,000,000",
    "duration": "2 years",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "anrf-arg-matrics",
@@ -914,7 +937,7 @@
    "url": "https://anrfonline.in/ANRF/arg4_anrf",
    "source": "scraper:ANRF",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "anrf-advanced-research-grant",
@@ -932,7 +955,7 @@
    "url": "https://anrfonline.in/ANRF/arg_anrf",
    "source": "scraper:ANRF",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dhr-extension-of-last-date-for-call-sts-and-md-thesis",
@@ -951,7 +974,7 @@
    "source": "scraper:DHR",
    "eligibility": "Indian academic/medical institutions & researchers",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dhr-extension-of-last-date-for-call-for-research-proposals-for-the--24ea03",
@@ -970,7 +993,7 @@
    "source": "scraper:DHR",
    "eligibility": "Indian academic/medical institutions & researchers",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "birac-dbt-birac-joint-call-for-proposals-on-bio-ai-for-fostering-high-bad52d",
@@ -990,7 +1013,7 @@
    "url": "https://birac.nic.in/cfp_view.php?id=114&scheme_type=46",
    "source": "scraper:BIRAC",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "birac-grand-challenges-india-gci-announces-open-call-for-proposals-on-a162be",
@@ -1009,7 +1032,7 @@
    "url": "https://birac.nic.in/cfp_view.php?id=118&scheme_type=6",
    "source": "scraper:BIRAC",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "biohub-accelerating-cryo-et-through-improved-vitrification-and-monitoring-rfa",
@@ -1028,7 +1051,7 @@
    "source": "scraper:BIOHUB",
    "eligibility": "Global / non-US non-profit & academic institutions (check per RFA; FCRA/ED)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "anrf-maha-water-program",
@@ -1046,7 +1069,7 @@
    "url": "https://anrfonline.in/ANRF/mahawp_anrf?HomePage=New",
    "source": "scraper:ANRF",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wellcomeleap-wellcome-leap-resistance-networks",
@@ -1066,7 +1089,7 @@
    "eligibility": "Open globally to universities & research institutions worldwide (incl. India under MARFA)",
    "total_funding": "$50M program budget",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dbt-call-for-proposals-for-establishment-of-dbt-nidan-national-inhe-91fb00",
@@ -1085,7 +1108,7 @@
    "url": "https://dbt.gov.in/storage/media/oFKFQXKwweT89eeyuExsPthNpNwXt0o9Sh2rDOcp.pdf",
    "source": "scraper:DBT",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dbt-d-e-s-i-g-n-for-bioe3-challenge-category-1",
@@ -1103,7 +1126,7 @@
    "url": "https://dbt.gov.in/RFP_Category%201%20of%20D.E.S.I.G.N%20for%20BioE3%20challenge4th%20November%202025.pdf",
    "source": "scraper:DBT",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dbt-d-e-s-i-g-n-for-bioe3-challenge-category-2",
@@ -1121,7 +1144,7 @@
    "url": "https://dbt.gov.in/RFP_Category%202%20Version%2019%20-%2023rd%20October%202025_track%20mode_SK-FINAL.pdf",
    "source": "scraper:DBT",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dbt-design-for-bioe3-challenge-category-2-may-2026",
@@ -1139,7 +1162,7 @@
    "url": "https://dbt.gov.in/storage/media/BZWcTdvvJRcuurmwOMlJTr9B9UGQPhQIPQb2yoJE.pdf",
    "source": "scraper:DBT",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "anrf-national-science-chair",
@@ -1157,7 +1180,7 @@
    "url": "https://anrfonline.in/ANRF/nationalScienceChair?HomePage=New",
    "source": "scraper:ANRF",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "brns-call-for-coordinated-research-projects-crps-2026",
@@ -1176,7 +1199,7 @@
    "source": "scraper:BRNS",
    "eligibility": "Indian universities, IITs & recognized R&D institutions",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "hfsp-hfsp-accelerator-grants-2026-cycle-india-target-country",
@@ -1195,7 +1218,7 @@
    "source": "scraper:HFSP",
    "eligibility": "Explicitly targets PIs in India, Japan, NZ, Norway, Korea, Singapore, South Africa invited to join an awarded HFSP Research Grant team",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "rconsortium-r-consortium-isc-grants-second-grant-cycle-2026",
@@ -1215,7 +1238,28 @@
    "source": "scraper:RCONSORTIUM",
    "eligibility": "Open globally to individuals/teams advancing R infrastructure",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "tbd-tiny-blue-dot-foundation-perception-box-research-grants-2026-rfp",
+   "title": "Tiny Blue Dot Foundation Perception Box Research Grants (2026 RFP)",
+   "agency_code": "TBD",
+   "agency": "Tiny Blue Dot Foundation",
+   "agency_group": "Foundation / philanthropy",
+   "scheme_type": "RFP / EoI (commissioned work)",
+   "areas": [
+    "Life sciences & biotech"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-10-05",
+   "deadline_note": "Anonymized LOI deadline (23:59 PDT); invited full proposals due 2027-02-25",
+   "url": "https://www.tinybluedotfoundation.org/research/rfp",
+   "source": "scraper:TBD",
+   "eligibility": "Universities & non-profit research institutions in any country (except sanctioned ones); PI with MD/PhD",
+   "total_funding": "Up to US$900,000 over 3 years (incl. ≤15% overhead)",
+   "duration": "Up to 3 years",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dbt-call-for-proposals-on-t-cell-based-vaccines-and-biologics-in-in-1268da",
@@ -1234,7 +1278,7 @@
    "url": "https://dbt.gov.in/storage/media/kD4sCpy1loK6v13u8bhOdCHaJDCxTn0B1yzs1qRY.pdf",
    "source": "scraper:DBT",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dbt-call-for-applications-under-biotechnology-career-advancement-an-1b126a",
@@ -1252,7 +1296,7 @@
    "url": "https://dbt.gov.in/",
    "source": "scraper:DBT",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "anrf-prime-minister-professorship",
@@ -1270,7 +1314,7 @@
    "url": "https://anrfonline.in/ANRF/PMProfessorship_anrf?HomePage=New",
    "source": "scraper:ANRF",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "birac-birac-invites-applications-for-patent-faciliatation-under-birac-b69337",
@@ -1289,7 +1333,7 @@
    "url": "https://birac.nic.in/cfp_view.php?id=120&scheme_type=53",
    "source": "scraper:BIRAC",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dbt-call-for-proposals-for-microbiome-and-their-implications-to-hum-cc47c8",
@@ -1309,7 +1353,7 @@
    "url": "https://dbt.gov.in/storage/media/Gn8sCFXGM8OHPFXw1xcrAMozOL7IvYNMaxOyisoI.pdf",
    "source": "scraper:DBT",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "birac-birac-announces-call-for-proposal-under-eyuva-scheme-for-birac--4a41fb",
@@ -1328,7 +1372,7 @@
    "url": "https://birac.nic.in/cfp_view.php?id=119&scheme_type=41",
    "source": "scraper:BIRAC",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "anrf-inclusivity-research-grant",
@@ -1346,7 +1390,7 @@
    "url": "https://anrfonline.in/ANRF/inrg_anrf",
    "source": "scraper:ANRF",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "anrf-anrf-impact-centres-of-excellence-ace",
@@ -1364,7 +1408,7 @@
    "url": "https://anrfonline.in/ANRF/ace_anrf?HomePage=New",
    "source": "scraper:ANRF",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "icmr-call-for-research-proposals-only-for-the-northeastern-region-of-6ff8c9",
@@ -1382,7 +1426,7 @@
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1790596857_calln_rdhr.pdf",
    "source": "scraper:ICMR",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "icssr-extension-of-deadline-for-2nd-call-of-icssr-senior-fellowship-3-02871c",
@@ -1405,6 +1449,26 @@
    "delisted": "2026-12-09"
   },
   {
+   "id": "bmf-gut-microbiota-international-call-for-projects-2027",
+   "title": "Gut Microbiota International Call for Projects 2027",
+   "agency_code": "BMF",
+   "agency": "Biocodex Microbiota Foundation",
+   "agency_group": "Industry / CSR",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Life sciences & biotech",
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2026-11-30",
+   "deadline_note": "Diet-Microbiome Interactions Shaping Immune Function in the Treatment of Human Disease.",
+   "url": "https://www.biocodexmicrobiotafoundation.com/international-research-grant/international-call-projects",
+   "source": "scraper:BMF",
+   "eligibility": "MDs, PhDs & PharmDs in any country through a university, hospital or research institution",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
    "id": "idrc-idrc-invites-applications-for-the-john-g-bene-fellowship-2026",
    "title": "IDRC invites applications for the John G. Bene Fellowship 2026",
    "agency_code": "IDRC",
@@ -1421,7 +1485,7 @@
    "source": "scraper:IDRC",
    "eligibility": "LMIC / Global South research institutions (verify region per call)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "simons-targeted-grants-to-math-ai-institutes-2027-request-for-applications",
@@ -1460,7 +1524,7 @@
    "url": "https://anrfonline.in/ANRF/ecrg_anrf?HomePage=New",
    "source": "scraper:ANRF",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wellcomeleap-wellcome-leap-autoimmune-in-menopause-and-pregnancy-transitions",
@@ -1655,7 +1719,7 @@
    "source": "scraper:BRNS",
    "eligibility": "Indian universities, IITs & recognized R&D institutions",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "icmr-call-for-proposals-mission-sehat-under-icmr-intramural-research-d573e0",
@@ -1673,7 +1737,7 @@
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1796880433_callforproposalsmissionsehatundericmrintramuralgrants2026.pdf",
    "source": "scraper:ICMR",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "nih-computational-modeling-and-analysis-of-the-impact-of-genomic-va-4706b8",
@@ -1715,7 +1779,7 @@
    "source": "scraper:NIH",
    "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "nih-systematic-characterization-of-genomic-variation-to-assess-effe-7c8af1",
@@ -1735,7 +1799,7 @@
    "source": "scraper:NIH",
    "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "biswas-biswas-family-foundation-fast-grants-program-ai-health",
@@ -1757,7 +1821,7 @@
    "total_funding": "$25K / $50K / $100K (single payment; indirect costs <= 15%)",
    "duration": "12 months",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "icmr-invitation-of-eoi-for-integrated-assessment-of-occupational-pes-da50ed",
@@ -1776,7 +1840,7 @@
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1793616571_eoi_occupationalpesticideexposureandpreventiveinterventions_icmr-niohr.pdf",
    "source": "scraper:ICMR",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "anrf-maha-renewable-energy",
@@ -1794,7 +1858,7 @@
    "url": "https://anrfonline.in/ANRF/mahaRE_anrf?HomePage=New",
    "source": "scraper:ANRF",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "anrf-ai-for-science-and-engineering",
@@ -1812,7 +1876,7 @@
    "url": "https://anrfonline.in/ANRF/aise_anrf",
    "source": "scraper:ANRF",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "icmr-invitation-for-expression-of-interest-eoi-for-development-and-m-6c46be",
@@ -1830,7 +1894,7 @@
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1795672113_eoi_companies_vorinostat_26nov.pdf",
    "source": "scraper:ICMR",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "birac-birac-announces-national-call-for-proposal-under-bionest-scheme-968b95",
@@ -1848,7 +1912,7 @@
    "url": "https://birac.nic.in/cfp_view.php?id=121&scheme_type=9",
    "source": "scraper:BIRAC",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dst-csri-post-doctoral-fellowship-csri-pdf",
@@ -1866,7 +1930,7 @@
    "url": "https://www.dst.gov.in/offerings/initiative/details/csri-post-doctoral-fellowship-csri-pdf-UjNxIDNtQWa",
    "source": "scraper:DST",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "icmr-call-for-expression-of-interest-eoi-under-icmr-intramural-centr-7a8753",
@@ -1884,7 +1948,7 @@
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1796888859_ccr_2026_callfinaladvt_v1_10122026.pdf",
    "source": "scraper:ICMR",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "cepi-innovative-analytical-technologies-to-improve-vaccine-manufactu-fcd891",
@@ -1903,7 +1967,7 @@
    "source": "scraper:CEPI",
    "eligibility": "Global research organisations & vaccine/biotech developers (incl. India)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "anrf-ramanujan-fellowship",
@@ -1921,7 +1985,7 @@
    "url": "https://anrfonline.in/ANRF/Ramanujan_fellowship",
    "source": "scraper:ANRF",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "catalyst-research-software-in-the-age-of-ai-catalyst-exploratory-fund",
@@ -1942,7 +2006,7 @@
    "total_funding": "up to $50,000",
    "duration": "3–6 months",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "nlnet-nlnet-foundation-open-calls",
@@ -1962,7 +2026,63 @@
    "eligibility": "Open globally, but EU-funded streams require a strong European dimension (best with EU co-maintainers or EU users)",
    "total_funding": "€5,000–€50,000 (initial grant; scale-up possible)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "dst-development-of-indigenous-advanced-implantable-cardiac-assist-d-1ba69e",
+   "title": "Development of Indigenous Advanced Implantable Cardiac Assist Devices and Artificial Heart Technologies, under “MedTech Programme”",
+   "agency_code": "DST",
+   "agency": "Department of Science and Technology",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": "2026-12-11",
+   "closing_date": "2027-01-11",
+   "deadline_note": "Deadline read from the call description; confirm on the call page",
+   "url": "https://www.dst.gov.in/offerings/initiative/details/development-of-indigenous-advanced-implantable-cardiac-assist-devices-and-artificial-heart-technologies-medical-devices-and-technology-cell-dst-under-medtech-programme-QjNzMDNtQWa",
+   "source": "scraper:DST",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "dst-upcoming-call-for-proposals-on-establishment-of-centres-policy--2291e3",
+   "title": "Upcoming Call for Proposals on Establishment of Centres Policy Research",
+   "agency_code": "DST",
+   "agency": "Department of Science and Technology",
+   "agency_group": "Government of India",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Social sciences, policy & humanities"
+   ],
+   "opening_date": "2026-12-04",
+   "closing_date": "2027-01-11",
+   "deadline_note": "Deadline read from the call description; confirm on the call page",
+   "url": "https://www.dst.gov.in/offerings/initiative/details/webinar-on-the-upcoming-call-for-proposals-advancing-sti-policy-research-in-india-YTOyIDNtQWa",
+   "source": "scraper:DST",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "bmf-microbiota-women-s-health-international-call-for-projects-2027",
+   "title": "Microbiota & Women's Health International Call for Projects 2027",
+   "agency_code": "BMF",
+   "agency": "Biocodex Microbiota Foundation",
+   "agency_group": "Industry / CSR",
+   "scheme_type": "Research grant",
+   "areas": [
+    "Life sciences & biotech",
+    "Health & medicine"
+   ],
+   "opening_date": null,
+   "closing_date": "2027-01-15",
+   "deadline_note": "Unraveling male-female genital microbiome interactions: mechanisms, transmission, and impact on vaginal dysbiosis",
+   "url": "https://www.biocodexmicrobiotafoundation.com/women-health-award/microbiota-womens-health-international-call-projects",
+   "source": "scraper:BMF",
+   "eligibility": "MDs, PhDs & PharmDs in any country through a university, hospital or research institution",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gc-keystone-symposia-funding-opportunities-for-2027-conferences",
@@ -1981,7 +2101,7 @@
    "source": "scraper:GC",
    "eligibility": "Global / LMIC & Indian institutions explicitly eligible",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "icmr-call-for-investigator-initiated-research-proposals-for-icmr-fol-9f1b69",
@@ -1999,7 +2119,7 @@
    "url": "https://epms.icmr.org.in",
    "source": "scraper:ICMR",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "icmr-call-for-investigator-initiated-research-proposals-for-icmr-fol-02a53a",
@@ -2017,7 +2137,7 @@
    "url": "https://epms.icmr.org.in",
    "source": "scraper:ICMR",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "icmr-call-for-investigator-initiated-research-proposals-for-icmr-int-121986",
@@ -2035,7 +2155,7 @@
    "url": "https://epms.icmr.org.in",
    "source": "scraper:ICMR",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "icmr-call-for-investigator-initiated-research-proposals-for-icmr-sma-d61e6e",
@@ -2053,7 +2173,27 @@
    "url": "https://epms.icmr.org.in",
    "source": "scraper:ICMR",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "igstc-igstc-indo-german-bilateral-workshops",
+   "title": "IGSTC Indo-German Bilateral Workshops",
+   "agency_code": "IGSTC",
+   "agency": "Indo-German Science & Technology Centre (IGSTC)",
+   "agency_group": "Bilateral / international government",
+   "scheme_type": "Mobility / travel",
+   "areas": [
+    "Open / any discipline"
+   ],
+   "opening_date": null,
+   "closing_date": "2027-01-31",
+   "deadline_note": "Twice-yearly deadlines (31 Jan, 31 Jul); joint Indian + German coordinators",
+   "url": "https://www.igstc.org/home/open_call",
+   "source": "scraper:IGSTC",
+   "eligibility": "Indian + German partners from academia/research labs and industry (paired applications)",
+   "total_funding": "≈ €30,000 / ₹25 lakh per workshop",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
   },
   {
    "id": "nih-neural-ensembles-used-substances-nexus-collaboratory-building-a-e62cae",
@@ -2073,7 +2213,7 @@
    "source": "scraper:NIH",
    "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-addressing-disabilities-through-the-life-course-to-support-inde-cf5e13",
@@ -2092,7 +2232,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-clinical-trials-for-advancing-innovative-interventions-for-neur-a14ec7",
@@ -2111,7 +2251,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-development-of-cell-free-protein-synthesis-platforms-for-discov-b5ed88",
@@ -2131,7 +2271,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-development-of-innovative-antimicrobials-against-pathogens-resi-167c2c",
@@ -2151,7 +2291,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-development-of-monoclonal-antibodies-to-prevent-and-treat-infec-4c8f59",
@@ -2170,7 +2310,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-development-of-monoclonal-antibodies-to-prevent-and-treat-infec-233b5d",
@@ -2189,7 +2329,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-development-of-novel-small-molecule-antiviral-therapeutics-for--b8b3fa",
@@ -2208,7 +2348,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-development-of-predictive-biomarkers-of-disease-progression-and-273478",
@@ -2228,7 +2368,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-innovative-healthcare-interventions-for-non-communicable-diseas-ef30ad",
@@ -2247,7 +2387,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-integrating-climate-related-exposures-into-the-human-exposome-a-55463f",
@@ -2267,7 +2407,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-personalised-approaches-to-reduce-risks-from-adverse-drug-react-8c64fe",
@@ -2286,7 +2426,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-portable-and-versatile-point-of-care-diagnostics-horizon-hlth-2-89fa2e",
@@ -2305,7 +2445,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-prevention-and-management-of-chronic-non-communicable-diseases--e1d60f",
@@ -2324,7 +2464,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-tools-and-technologies-to-support-health-adaptation-to-climate--2500ae",
@@ -2344,7 +2484,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dst-dst-india-and-snsf-switzerland-invite-the-call-for-proposal-und-6aada5",
@@ -2362,7 +2502,7 @@
    "url": "https://www.dst.gov.in/offerings/initiative/details/dst-india-and-snsf-switzerland-invite-the-call-for-proposal-under-indo-swiss-research-framework-explore-during-25-11-2026-to-26-02-2027-MDNxIDNtQWa",
    "source": "scraper:DST",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "nih-accelerating-discovery-through-partnered-research-with-all-of-u-efa647",
@@ -2381,7 +2521,7 @@
    "source": "scraper:NIH",
    "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "hfsp-hfsp-research-grants-program-early-career-2028-award-cycle",
@@ -2401,7 +2541,7 @@
    "eligibility": "India is a full HFSP member country (via DBT); 2–4 member international interdisciplinary teams (PI can lead from India; no preliminary data required)",
    "duration": "3 years",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-european-partnership-for-pandemic-preparedness-phase-2-horizon--1d70ea",
@@ -2420,7 +2560,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-msca-staff-exchanges-2027-horizon-msca-2027-se-01-01",
@@ -2439,7 +2579,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "MSCA mobility/consortium: requires European host or consortium partners (Indian institutions join as associated partners / non-EU beneficiaries)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "icgeb-icgeb-collaborative-research-programme-crp-grants-2027",
@@ -2458,7 +2598,7 @@
    "source": "scraper:ICGEB",
    "eligibility": "ICGEB Member States (India is a host/member state)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "embo-embo-global-investigator-network",
@@ -2478,7 +2618,7 @@
    "eligibility": "Independent life-science group leaders in India (first 6 years; India is an Associate Member State)",
    "duration": "4 years",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "hfsp-hfsp-postdoctoral-fellowships-long-term-cross-disciplinary-2028-ffe627",
@@ -2498,7 +2638,7 @@
    "eligibility": "India is a full HFSP member country: Indian PhDs eligible worldwide; international postdocs can be hosted in India",
    "duration": "3 years",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-msca-postdoctoral-fellowships-2027-horizon-msca-2027-pf-01-01",
@@ -2517,7 +2657,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "MSCA mobility/consortium: requires European host or consortium partners (Indian institutions join as associated partners / non-EU beneficiaries)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-advancing-bio-printing-of-living-cells-for-regenerative-medicin-40e413",
@@ -2537,7 +2677,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-towards-the-next-generation-of-frontier-artificial-intelligence-98593e",
@@ -2557,7 +2697,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-virtual-human-twins-vhts-for-integrated-clinical-decision-suppo-8a23eb",
@@ -2576,7 +2716,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "nih-early-stage-development-of-informatics-technologies-for-cancer--a3175c",
@@ -2596,7 +2736,7 @@
    "source": "scraper:NIH",
    "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "horizon-msca-doctoral-networks-2027-horizon-msca-2027-dn-01-01",
@@ -2615,7 +2755,7 @@
    "source": "scraper:HORIZON",
    "eligibility": "MSCA mobility/consortium: requires European host or consortium partners (Indian institutions join as associated partners / non-EU beneficiaries)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "nih-single-site-investigator-initiated-clinical-trials-r61-r33-clin-03bb2c",
@@ -2634,7 +2774,7 @@
    "source": "scraper:NIH",
    "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "nih-the-metastasis-research-network-metnet-metnet-research-projects-9ec1b9",
@@ -2653,7 +2793,7 @@
    "source": "scraper:NIH",
    "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "nih-advancing-bioinformatics-translational-bioinformatics-and-compu-c530ff",
@@ -2674,7 +2814,7 @@
    "source": "scraper:NIH",
    "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "nih-research-grants-in-clinical-informatics-r01-clinical-trial-opti-9c5751",
@@ -2694,7 +2834,7 @@
    "source": "scraper:NIH",
    "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "nih-bioengineering-research-grants-brg-r01-clinical-trial-optional--fa7f1e",
@@ -2713,7 +2853,7 @@
    "source": "scraper:NIH",
    "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "icssr-2nd-call-for-applications-for-icssr-senior-fellowship-for-f-y-2-4953bc",
@@ -2751,7 +2891,7 @@
    "source": "scraper:CSIR",
    "eligibility": "Indian academic institutions & researchers",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "amazon-build-on-trainium-accelerating-post-training-call-for-proposals-202c9e",
@@ -2770,7 +2910,7 @@
    "source": "scraper:AMAZON",
    "eligibility": "Full-time faculty at accredited universities worldwide (incl. India)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "amazon-build-on-trainium-kernels-for-ml-acceleration-call-for-proposal-bf89a4",
@@ -2789,7 +2929,7 @@
    "source": "scraper:AMAZON",
    "eligibility": "Full-time faculty at accredited universities worldwide (incl. India)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dhr-call-for-applications-for-short-term-and-long-term-fellowship-a-662543",
@@ -2808,7 +2948,7 @@
    "source": "scraper:DHR",
    "eligibility": "Indian academic/medical institutions & researchers",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "onlinedst-dst-dfg-joint-call-on-international-research-training-groups-irtg",
@@ -2828,7 +2968,7 @@
    "eligibility": "Indian academic & research institutions",
    "rolling": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "evindia-emergent-ventures-india-fast-grants-fellowships",
@@ -2850,7 +2990,7 @@
    "total_funding": "Flexible (small career-changing grants to larger moonshot grants)",
    "rolling": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dhr-extension-of-last-date-for-submission-of-applications-under-sho-392d2a",
@@ -2869,7 +3009,7 @@
    "source": "scraper:DHR",
    "eligibility": "Indian academic/medical institutions & researchers",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "flossfund-floss-fund-annual-free-open-source-software-grants",
@@ -2890,7 +3030,7 @@
    "total_funding": "$10,000–$100,000/yr ($1M/yr total pool)",
    "rolling": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fossunited-foss-united-fellowships",
@@ -2910,7 +3050,7 @@
    "eligibility": "Individuals, students, maintainers & organisations in India building FOSS (INR grants; no FCRA needed)",
    "rolling": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fossunited-foss-united-project-grants",
@@ -2930,7 +3070,7 @@
    "eligibility": "Individuals, students, maintainers & organisations in India building FOSS (INR grants; no FCRA needed)",
    "rolling": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "curioss-github-secure-open-source-fund",
@@ -2951,7 +3091,7 @@
    "total_funding": "$10,000 per project, paid in tranches ($6,000 during the 3-week program, $2,000 at the 6-month check-in, $2,000 at the 12-month check-in)…",
    "rolling": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "google-google-ara-2026-early-fault-tolerant-quantum-algorithms-applications",
@@ -2970,7 +3110,7 @@
    "source": "scraper:GOOGLE",
    "eligibility": "Full-time professors at degree-granting universities worldwide (incl. India)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "google-google-ara-2026-quantum-computing-security",
@@ -2989,7 +3129,7 @@
    "source": "scraper:GOOGLE",
    "eligibility": "Full-time professors at degree-granting universities worldwide (incl. India)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "icssr-icssr-adbi-call-for-collaborative-research-on-india-s-and-asia--dcc789",
@@ -3008,7 +3148,7 @@
    "source": "scraper:ICSSR",
    "eligibility": "Indian academic & research institutions",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ia-india-alliance-phase-iii-early-career-intermediate-fellowship-c-7a3335",
@@ -3027,7 +3167,7 @@
    "source": "scraper:IA",
    "eligibility": "Researchers hosted at eligible non-profit institutions in India",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ia-india-alliance-phase-iii-early-career-fellowship-basic",
@@ -3046,7 +3186,7 @@
    "source": "scraper:IA",
    "eligibility": "Researchers hosted at eligible non-profit institutions in India",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ia-india-alliance-phase-iii-intermediate-fellowship-basic",
@@ -3065,7 +3205,7 @@
    "source": "scraper:IA",
    "eligibility": "Researchers hosted at eligible non-profit institutions in India",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ia-india-alliance-phase-iii-research-management-programme",
@@ -3084,7 +3224,7 @@
    "source": "scraper:IA",
    "eligibility": "Researchers hosted at eligible non-profit institutions in India",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "coeff-navigating-transformative-ai-fund-funding-for-capacity-building-b558fc",
@@ -3104,7 +3244,7 @@
    "eligibility": "Global researchers & organisations (LMIC/global health & AI safety)",
    "rolling": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "coeff-navigating-transformative-ai-fund-project-tailwind-a-call-for-a-046255",
@@ -3146,7 +3286,7 @@
    "total_funding": "$600,000 USD",
    "rolling": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ihf-nexa-lighthouse-climate-x-health-innovation-asia-and-the-pacific",
@@ -3166,7 +3306,7 @@
    "source": "scraper:IHF",
    "eligibility": "Researchers, innovators & organisations working in India / APAC",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "dst-online-webinar-on-the-upcoming-call-for-proposals-on-establishm-173a0d",
@@ -3184,7 +3324,8 @@
    "url": "https://www.dst.gov.in/offerings/initiative/details/webinar-on-the-upcoming-call-for-proposals-advancing-sti-policy-research-in-india-YTOyIDNtQWa",
    "source": "scraper:DST",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-10",
+   "delisted": "2026-12-11"
   },
   {
    "id": "bfi-rfp-interconnect-innovation-catalyst-program",
@@ -3204,7 +3345,7 @@
    "eligibility": "Indian biomedical/health researchers & partner institutes",
    "rolling": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "catalyst-research-software-in-the-age-of-ai-catalyst-impact-fund",
@@ -3225,7 +3366,7 @@
    "total_funding": "up to $200k",
    "duration": "9–12 months",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "coeff-science-and-global-health-r-d-fund-funding-for-increasing-vacci-10f271",
@@ -3245,7 +3386,7 @@
    "eligibility": "Global researchers & organisations (LMIC/global health & AI safety)",
    "rolling": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "coeff-science-and-global-health-r-d-fund-unsolicited-proposals",
@@ -3265,7 +3406,7 @@
    "eligibility": "Global researchers & organisations (LMIC/global health & AI safety)",
    "rolling": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "sovereigntech-sovereign-tech-fund-open-digital-base-infrastructure-grants",
@@ -3286,7 +3427,7 @@
    "total_funding": ">€50,000 (minimum project size)",
    "rolling": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "coeff-strep-a-vaccine-fund-open-call",
@@ -3306,7 +3447,7 @@
    "eligibility": "Global researchers & organisations (LMIC/global health & AI safety)",
    "rolling": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "simons-targeted-grants-in-mps",
@@ -3326,7 +3467,7 @@
    "eligibility": "Verified non-US / international institutions eligible (excludes US-only Simons RFAs)",
    "rolling": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wellcome-wellcome-career-development-awards",
@@ -3348,7 +3489,7 @@
    "duration": "Usually 8 years, but may be less for some disciplines and may only be longer if held on a part-time basis.",
    "rolling": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wellcome-wellcome-discovery-awards",
@@ -3370,7 +3511,7 @@
    "duration": "Awards can be up to 8 years, but may be less for some disciplines, and may be longer if held on a part-time basis. The a",
    "rolling": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wellcome-wellcome-early-career-awards",
@@ -3392,7 +3533,7 @@
    "duration": "Usually 5 years, but may be less for some disciplines, and may only be longer if held on a part-time basis.",
    "rolling": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   }
  ]
 }
