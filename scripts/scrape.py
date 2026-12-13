@@ -464,7 +464,7 @@ AGENCY = {
         "European Commission — Horizon Europe",
         "Health & medicine",
         "Bilateral / international government",
-        "International consortia; Indian entities eligible to participate (co-funding via DBT/DST/ANRF where applicable)",
+        "Requires 3-country consortium with ≥1 EU Member State; Indian entities participate via Indian co-funding (DBT/DST/ANRF) unless covered by ratified association or topic-level EU funding",
     ),
     "RCONSORTIUM": (
         "R Consortium (ISC Grants)",
@@ -555,6 +555,156 @@ AGENCY = {
         "Life sciences & biotech",
         "Foundation / philanthropy",
         "Universities & non-profit research institutions in any country (except sanctioned ones); PI with MD/PhD",
+    ),
+    "DOP": (
+        "Department of Pharmaceuticals (MoCF)",
+        "Health & medicine",
+        "Government of India",
+        "For-profit Indian pharma/MedTech companies, startups & MSMEs (Section 8 non-profits excluded; academia eligible as collaborators only)",
+    ),
+    "UNITAID": (
+        "Unitaid",
+        "Health & medicine",
+        "Bilateral / international government",
+        "Global South lead implementers (incl. India) for large-scale implementation consortia (~$12.5M; clinical trials & small pilots out of scope)",
+    ),
+    "GACD": (
+        "Global Alliance for Chronic Diseases (GACD)",
+        "Health & medicine",
+        "Bilateral / international government",
+        "Implementation science teams in LMICs; ICMR requires mandatory joint co-funding with at least one other GACD funding agency",
+    ),
+    "CUREPSP": (
+        "CurePSP",
+        "Health & medicine",
+        "Foundation / philanthropy",
+        "Academic & biotech investigators worldwide (full-time faculty / employees; non-US eligible)",
+    ),
+    "RUNX1": (
+        "RUNX1 Research Program (with ALSF)",
+        "Health & medicine",
+        "Foundation / philanthropy",
+        "Early-career scientists at non-profit institutions worldwide (incl. non-US / India; within 5 yrs of first faculty appointment)",
+    ),
+    "RAINWATER": (
+        "Rainwater Charitable Foundation",
+        "Health & medicine",
+        "Foundation / philanthropy",
+        "Academic, non-profit & biotech PIs worldwide working on primary tauopathies (non-US entities execute IRS Expenditure Responsibility)",
+    ),
+    "TARGETALS": (
+        "Target ALS",
+        "Health & medicine",
+        "Foundation / philanthropy",
+        "Academic & industry investigators working worldwide in collaborative ALS consortia (verify industry-lead requirement per call)",
+    ),
+    "FFB": (
+        "Foundation Fighting Blindness",
+        "Health & medicine",
+        "Foundation / philanthropy",
+        "Researchers & clinician-scientists worldwide (non-US / India verified in FY27 guidelines; CDA requires M.D./D.O./O.D. or foreign equiv.)",
+    ),
+    "CUREALZ": (
+        "Cure Alzheimer's Fund",
+        "Health & medicine",
+        "Foundation / philanthropy",
+        "Not-for-profit academic & research institutions worldwide (incl. India) studying Alzheimer's disease",
+    ),
+    "AOS": (
+        "American Ornithological Society (AOS)",
+        "Life sciences & biotech",
+        "Foundation / philanthropy",
+        "Early-career ornithologists worldwide (PhD ≤10 yrs; Indian citizens exempt from AOS membership — local society suffices; tenure-track faculty at Ph.D.-granting institutions NOT eligible)",
+    ),
+    "MBZFUND": (
+        "Mohamed bin Zayed Species Conservation Fund",
+        "Life sciences & biotech",
+        "Foundation / philanthropy",
+        "Conservation researchers & practitioners worldwide (in situ plant, animal & fungi conservation, incl. India)",
+    ),
+    "ISNEPH": (
+        "International Society of Nephrology (ISN)",
+        "Health & medicine",
+        "Foundation / philanthropy",
+        "ISN full members based in World Bank LIC/LMIC/UMIC countries (incl. India)",
+    ),
+    "PANTHERA": (
+        "Panthera",
+        "Life sciences & biotech",
+        "Foundation / philanthropy",
+        "Conservation researchers worldwide studying wild small cat species (incl. 5 Indian priority species)",
+    ),
+    "MARKFOUNDATION": (
+        "The Mark Foundation for Cancer Research",
+        "Health & medicine",
+        "Foundation / philanthropy",
+        "Non-profit academic & research institutions worldwide (U.S. and non-U.S. / India explicitly eligible)",
+    ),
+    "OCRA": (
+        "Ovarian Cancer Research Alliance (OCRA)",
+        "Health & medicine",
+        "Foundation / philanthropy",
+        "Researchers at educational & non-profit institutions worldwide (incl. India) studying ovarian & gynecologic cancers",
+    ),
+    "WCR": (
+        "Worldwide Cancer Research",
+        "Health & medicine",
+        "Foundation / philanthropy",
+        "Independent researchers at non-profit research institutions worldwide (incl. India)",
+    ),
+    "WCRF": (
+        "World Cancer Research Fund International (WCRF)",
+        "Health & medicine",
+        "Foundation / philanthropy",
+        "Researchers at universities & non-profit research institutions anywhere in the world (incl. India)",
+    ),
+    "CGC": (
+        "Cancer Grand Challenges",
+        "Health & medicine",
+        "Foundation / philanthropy",
+        "Global interdisciplinary cancer research teams (≤70% activity/funding in any single country; India can lead or co-lead)",
+    ),
+    "ASH": (
+        "American Society of Hematology (ASH)",
+        "Health & medicine",
+        "Foundation / philanthropy",
+        "Early-career hematologists outside US/Canada (incl. India; requires local + global mentor & ASH membership; LMICs eligible for membership grant & $20k Explorer Pathway)",
+    ),
+    "LEDUCQ": (
+        "Leducq Foundation",
+        "Health & medicine",
+        "Foundation / philanthropy",
+        "International networks worldwide (≥3 institutions & 2 Network Coordinators on different continents, incl. India)",
+    ),
+    "ASF": (
+        "Autism Science Foundation (ASF)",
+        "Health & medicine",
+        "Foundation / philanthropy",
+        "Researchers at US & non-US universities/non-profits worldwide (incl. India) studying autism",
+    ),
+    "ESCMID": (
+        "European Society of Clinical Microbiology and Infectious Diseases (ESCMID)",
+        "Health & medicine",
+        "Foundation / philanthropy",
+        "Early-career researchers worldwide (≤8 yrs post-PhD / ≤5 yrs post-specialty; ESCMID LMIC membership €7/yr for India)",
+    ),
+    "GFI": (
+        "The Good Food Institute (GFI)",
+        "Agriculture & food",
+        "Foundation / philanthropy",
+        "Academic, non-profit & industry researchers worldwide (incl. India) advancing open-access alternative protein research",
+    ),
+    "IMPETUS": (
+        "Impetus Grants (Norn Group)",
+        "Life sciences & biotech",
+        "Foundation / philanthropy",
+        "Academic, non-profit & unaffiliated researchers worldwide (except US-sanctioned countries; incl. India) working on aging & longevity",
+    ),
+    "BGCI": (
+        "Botanic Gardens Conservation International (BGCI)",
+        "Life sciences & biotech",
+        "Foundation / philanthropy",
+        "Botanic gardens, arboreta & seed banks worldwide (incl. India; BGCI membership required before disbursement)",
     ),
 }
 
@@ -655,7 +805,7 @@ DBT_CALL = re.compile(
     re.I,
 )
 DBT_NOT = re.compile(
-    r"result|shortlist|recruit|advertisement|advt|vacancy|\bpost\b|position|winner|cut-off|order no|rti|manual|guidelines for engagement|nomenclature|list of|training programme|selected|corrigendum to the result",
+    r"result|shortlist|recruit|(?<!rolling\s)advertisement|advt|vacancy|\bpost\b|position|winner|cut-off|order no|\brti\b|manual|guidelines for engagement|nomenclature|list of|training programme|selected|corrigendum to the result",
     re.I,
 )
 
@@ -2056,33 +2206,36 @@ def fetch_horizon(url):
     combined = []
     for text_q, prefix in (
         ("HORIZON-HLTH", "HORIZON-HLTH"),
+        ("HORIZON-CL6", "HORIZON-CL6"),
         ("HORIZON-MSCA", "HORIZON-MSCA"),
         ("ERC%20Synergy", "ERC-"),
     ):
-        raw = get(
-            f"{url}?apiKey=SEDIA&text={text_q}&pageSize=50&pageNumber=1",
-            data=body,
-            headers={
-                "Content-Type": f"multipart/form-data; boundary={boundary}",
-                "Accept": "application/json",
-            },
-        )
-        data = json.loads(raw)
-        if not isinstance(data.get("results"), list):
-            raise ValueError(f"EU SEDIA API schema changed for {text_q}")
-        for r in data["results"]:
-            md = r.get("metadata") or {}
-            ident = (md.get("identifier") or [""])[0]
-            if prefix == "ERC-":
+        for page in range(1, 10):
+            raw = get(
+                f"{url}?apiKey=SEDIA&text={text_q}&pageSize=50&pageNumber={page}",
+                data=body,
+                headers={
+                    "Content-Type": f"multipart/form-data; boundary={boundary}",
+                    "Accept": "application/json",
+                },
+            )
+            data = json.loads(raw)
+            results = data.get("results")
+            if not isinstance(results, list):
+                raise ValueError(f"EU SEDIA API schema changed for {text_q}")
+            before = len(combined)
+            for r in results:
+                ident = ((r.get("metadata") or {}).get("identifier") or [""])[0]
                 # Only ERC Synergy Grants allow 1 PI based outside EU/Associated countries (e.g. India)
-                if ident.startswith("ERC-") and "-SYG" in ident.upper():
+                if ident.startswith(prefix) and (prefix != "ERC-" or "-SYG" in ident.upper()):
                     combined.append(r)
-            elif ident.startswith(prefix):
-                combined.append(r)
+            if len(results) < 50 or len(combined) == before:
+                break
     return json.dumps({"results": combined})
 
 
 HORIZON_SKIP = re.compile(r"^HORIZON-MSCA-\d{4}-(?:COFUND|CITIZENS)-", re.I)
+HORIZON_SKIP_ACTION = re.compile(r"Cofund|Pre-commercial Procurement", re.I)
 
 
 def parse_horizon(raw):
@@ -2096,7 +2249,14 @@ def parse_horizon(raw):
         md = r.get("metadata") or {}
         ident = (md.get("identifier") or [""])[0].strip()
         title = (md.get("title") or [""])[0].strip()
-        if not ident or not title or ident in seen or HORIZON_SKIP.search(ident):
+        actions = " ".join(md.get("typesOfAction") or ())
+        if (
+            not ident
+            or not title
+            or ident in seen
+            or HORIZON_SKIP.search(ident)
+            or HORIZON_SKIP_ACTION.search(actions)
+        ):
             continue
         if ident.startswith("ERC-") and "-SYG" not in ident.upper():
             continue
@@ -2116,9 +2276,12 @@ def parse_horizon(raw):
             note = f"Two-stage / multiple cut-offs ({', '.join(deadlines)})"
         url = f"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/{ident.lower()}"
         is_msca = ident.startswith("HORIZON-MSCA")
+        is_cl6 = ident.startswith("HORIZON-CL6")
         is_erc_syg = ident.startswith("ERC-") and "-SYG" in ident.upper()
         default_area = (
-            "Open / any discipline" if (is_msca or is_erc_syg) else "Health & medicine"
+            "Open / any discipline"
+            if (is_msca or is_erc_syg)
+            else ("Agriculture & food" if is_cl6 else "Health & medicine")
         )
         if is_erc_syg:
             elig = "ERC Synergy Grant (2–4 PIs, up to €10M–€14M, 6 yrs): 1 PI may be hosted in India alongside European co-PIs"
@@ -2894,14 +3057,27 @@ HFSP_URLS = {
 }
 
 
-def fetch_hfsp(url):
-    def one(item):
-        k, u = item
-        return k, get(u, timeout=25)
+def fetch_pages(urls):
+    """Any failed page fails the source."""
+    with concurrent.futures.ThreadPoolExecutor(max(len(urls), 1)) as ex:
+        return dict(zip(urls, ex.map(lambda u: get(u, timeout=25), urls.values())))
 
-    with concurrent.futures.ThreadPoolExecutor(3) as ex:
-        pages = dict(ex.map(one, HFSP_URLS.items()))
-    return json.dumps(pages)
+
+def fetch_details(urls, workers=4, timeout=25):
+    """A failed detail page maps to "" and the source continues."""
+
+    def one(u):
+        try:
+            return u, get(u, timeout=timeout)
+        except Exception:
+            return u, ""
+
+    with concurrent.futures.ThreadPoolExecutor(workers) as ex:
+        return dict(ex.map(one, urls))
+
+
+def fetch_hfsp(url):
+    return json.dumps(fetch_pages(HFSP_URLS))
 
 
 def _first_labeled_date(plain, label_pat, window=70):
@@ -2964,16 +3140,18 @@ def parse_hfsp(raw):
             raise ValueError("HFSP Accelerator Grant page layout changed")
         p = text(acc)
         closing = _first_labeled_date(p, r"Submission deadline|deadline for submitting")
+        cyc_m = re.search(r"Accelerator Grants?\s+(20\d\d)", p, re.I)
+        cyc = cyc_m.group(1) if cyc_m else (closing[:4] if closing else "")
         if closing:
             out.append(
                 call(
                     "HFSP",
-                    f"HFSP Accelerator Grants ({closing[:4]} Cycle — India Target Country)",
+                    f"HFSP Accelerator Grants ({cyc} Cycle — India Target Country)",
                     HFSP_URLS["accelerator"],
                     None,
                     closing,
-                    "PIs in India (1 of 7 target member countries) join newly awarded HFSP Research Grant teams starting Year 2",
-                    eligibility="Explicitly targets PIs in India, Japan, NZ, Norway, Korea, Singapore, South Africa invited to join an awarded HFSP Research Grant team",
+                    "Invite-only add-on submitted by an already-awarded HFSP Research Grant team PI to add a member in India",
+                    eligibility="Submitted by awarded HFSP Research Grant team PI (cannot apply independently from India); India is 1 of 7 target countries",
                     areas=["Life sciences & biotech"],
                     stype="Research grant",
                 )
@@ -3451,6 +3629,1086 @@ def parse_tbd(page):
     ]
 
 
+# ---------------------------------------------------------------------------
+# India-direct life-science, biomedical, ecology & innovation funders
+# ---------------------------------------------------------------------------
+
+
+def _pair_open_year(open_md, closing_iso):
+    """Resolve an opening 'Day Month' or 'Month Day' without a year against closing_iso."""
+    if not open_md or not closing_iso:
+        return None
+    yr = int(closing_iso[:4])
+    d = parse_date(f"{open_md} {yr}")
+    if d and d > closing_iso:
+        d = parse_date(f"{open_md} {yr - 1}")
+    return d
+
+
+def parse_dop(page):
+    if "Promotion of Research and Innovation" not in page and "PRIP" not in page:
+        raise ValueError("DoP schemes page layout changed")
+    m = re.search(
+        r"Promotion of Research and Innovation in Pharma MedTech Sector\s*\(PRIP\).{0,2500}?</tr>",
+        page,
+        re.S | re.I,
+    )
+    if not m:
+        return []
+    row = m.group(0)
+    gm = re.search(r'href="([^"]*Scheme_Guidelines[^"]*\.pdf)"', row, re.I)
+    url = (
+        urllib.parse.urljoin(SOURCES["DOP"]["url"], html.unescape(gm.group(1)))
+        if gm
+        else SOURCES["DOP"]["url"]
+    )
+    p = text(row)
+    today = datetime.date.today().isoformat()
+    closing = None
+    for dm in DEADLINE.finditer(p):
+        d = parse_date(dm.group(0))
+        if d and d >= today:
+            closing = d
+            break
+    return [
+        call(
+            "DOP",
+            "PRIP — Promotion of Research & Innovation in Pharma MedTech Sector",
+            url,
+            None,
+            closing,
+            "Active national R&D scheme (industry/startup lead; academia collaborator-only); check PRIP Portal (prip.pharma-dept.gov.in) for call windows",
+            total_funding="₹5,000 Cr outlay (up to ₹5 Cr early-stage / ₹100 Cr later-stage R&D)",
+            areas=[
+                "Health & medicine",
+                "Life sciences & biotech",
+                "Entrepreneurship & translation",
+            ],
+        )
+    ]
+
+
+def _unitaid_section(page):
+    start = page.find("open-proposal-list")
+    if start < 0:
+        return ""
+    end = page.find("Previous funding opportunities", start)
+    return page[start : end if end > start else start + 40000]
+
+
+def fetch_unitaid(url):
+    index = get(url, timeout=25)
+    links = sorted(
+        {
+            html.unescape(m.group(1))
+            for m in re.finditer(
+                r'href="(https://unitaid\.org/call-for-proposal/[^"]+)"', _unitaid_section(index), re.I
+            )
+        }
+    )
+    return json.dumps({"index": index, "details": fetch_details(links[:10], timeout=20)})
+
+
+def parse_unitaid(raw):
+    if raw.lstrip().startswith("{"):
+        doc = json.loads(raw)
+        page, details = doc.get("index") or "", doc.get("details") or {}
+    else:
+        page, details = raw, {}
+    if "open-proposal-list" not in page and "Calls for proposals" not in page:
+        raise ValueError("Unitaid calls-for-proposals page layout changed")
+    sec = _unitaid_section(page)
+    if not sec:
+        return []
+    out = []
+    seen = set()
+    for blk in re.split(r'<div class="item(?:\s|")', sec)[1:]:
+        tm = re.search(r"<h4[^>]*>(.*?)</h4>", blk, re.S | re.I)
+        lm = re.search(r'href="(https://unitaid\.org/call-for-proposal/[^"]+)"', blk, re.I)
+        if not tm or not lm:
+            continue
+        url = html.unescape(lm.group(1))
+        det_m = re.search(
+            r'<h[12][^>]*proposals-post-title[^>]*>(.*?)</h[12]>',
+            details.get(url) or "",
+            re.S | re.I,
+        )
+        title = (
+            text(det_m.group(1))
+            if det_m
+            else re.sub(r"(?:\.{3}|…)\s*$", "", text(tm.group(1))).strip()
+        )
+        if not title or url in seen:
+            continue
+        seen.add(url)
+        dm = re.search(r"<h5[^>]*>\s*Deadline\s*</h5>\s*<p[^>]*>(.*?)</p>", blk, re.S | re.I)
+        closing = parse_date(text(dm.group(1))) if dm else None
+        out.append(
+            call(
+                "UNITAID",
+                title,
+                url,
+                None,
+                closing,
+                "12:00 CET deadline; focus on LMICs including India",
+                areas=["Health & medicine"],
+                stype="RFP / EoI (commissioned work)",
+            )
+        )
+    return out
+
+
+def parse_gacd(page):
+    if "GACD" not in page or "Active calls" not in page:
+        raise ValueError("GACD current-funding-calls page layout changed")
+    links = re.findall(r'href="(/funding/current-funding-calls/[^"]+)"', page, re.I)
+    p = text(page)
+    sec = p.split("Active calls", 1)[-1]
+    sec = sec.split("Would this content be useful", 1)[0]
+    out = []
+    for m in re.finditer(
+        r"The\s+(\d+(?:st|nd|rd|th))\s+GACD\s+Call\s+([^:.]{6,120}?)(?::|\s+remains|\s+submissions)(.*?)(?=The\s+\d+(?:st|nd|rd|th)\s+GACD\s+Call|$)",
+        sec,
+        re.I,
+    ):
+        ord_n, topic, body = m.group(1), m.group(2).strip(), m.group(3)
+        jm = re.search(
+            r"joint process call will open on\s+([^.]{6,40}?)\s+and close on\s+([^.]{6,40}?)(?:\.|$)",
+            body,
+            re.I,
+        )
+        pm = re.search(
+            r"opened on\s+([^.]{6,40}?)\s+and will close on\s+([^.]{6,40}?)(?:\.|$)",
+            body,
+            re.I,
+        )
+        m = jm or pm
+        opening, closing = (parse_date(m.group(1)), parse_date(m.group(2))) if m else (None, None)
+        if not closing:
+            continue
+        par_close = parse_date(pm.group(2)) if (jm and pm) else None
+        note = "Joint process call (ICMR, India participating)"
+        if par_close:
+            note += f"; parallel Horizon Europe track closes {par_close}"
+        num = re.match(r"\d+", ord_n).group(0)
+        slug_link = next((l for l in links if f"/{num}" in l), None)
+        url = (
+            urllib.parse.urljoin("https://www.gacd.org", slug_link)
+            if slug_link
+            else SOURCES["GACD"]["url"]
+        )
+        out.append(
+            call(
+                "GACD",
+                f"GACD {ord_n} Call: {topic}",
+                url,
+                opening,
+                closing,
+                note,
+                areas=["Health & medicine"],
+            )
+        )
+    return out
+
+
+CUREPSP_URLS = {
+    "biomarker": "https://www.psp.org/biomarker-accelerator-application",
+    "researchers": "https://www.psp.org/for-researchers",
+}
+
+
+def fetch_curepsp(url):
+    return json.dumps(fetch_pages(CUREPSP_URLS))
+
+
+def parse_curepsp(raw):
+    pages = json.loads(raw)
+    if not isinstance(pages, dict) or not pages:
+        raise ValueError("CurePSP payload invalid")
+    out = []
+    bio = pages.get("biomarker") or ""
+    if bio:
+        if "Biomarker Accelerator" not in bio:
+            raise ValueError("CurePSP Biomarker Accelerator page layout changed")
+        p = text(bio)
+        closing = _first_labeled_date(p, r"Due|Deadline|Letters of Intent\s*\|\s*Due", window=60)
+        if closing:
+            out.append(
+                call(
+                    "CUREPSP",
+                    "CurePSP Biomarker Accelerator Program",
+                    CUREPSP_URLS["biomarker"],
+                    None,
+                    closing,
+                    "Letter of Intent (LOI) deadline; full-time faculty & employees worldwide eligible",
+                    total_funding="Up to $500,000",
+                    areas=["Health & medicine", "Life sciences & biotech"],
+                )
+            )
+    res = pages.get("researchers") or ""
+    if res and "New Investigator Award" in res:
+        p = text(res)
+        idx = p.find("New Investigator Award")
+        sec = p[idx : idx + 600]
+        closing = _first_labeled_date(sec, r"Apply on ProposalCentral by|deadline|due", window=60)
+        if closing:
+            out.append(
+                call(
+                    "CUREPSP",
+                    "CurePSP New Investigator Award",
+                    CUREPSP_URLS["researchers"],
+                    None,
+                    closing,
+                    "5:00 PM US ET via ProposalCentral",
+                    eligibility="Early-career investigators (incl. postdocs & fellows transitioning to independence) at academic & non-profit institutions worldwide (for-profit biotech ineligible)",
+                    total_funding="Up to $100,000",
+                    duration="1–2 years",
+                    areas=["Health & medicine", "Life sciences & biotech"],
+                )
+            )
+    return out
+
+
+def parse_runx1(page):
+    if "RUNX1" not in page:
+        raise ValueError("RUNX1 researchers page layout changed")
+    p = text(page)
+    # skip RRP-Blood Cancer UK; UK-lead-only
+    idx = p.find("RRP-ALSF Early Career Investigator")
+    if idx < 0:
+        return []
+    sec = p[idx : idx + 1200]
+    uk = sec.find("RRP-Blood Cancer UK")
+    if uk > 0:
+        sec = sec[:uk]
+    closing = _first_labeled_date(sec, r"Application Deadline|Deadline|closes?", window=60)
+    if not closing:
+        return []
+    return [
+        call(
+            "RUNX1",
+            "RRP–ALSF RUNX1 Early Career Investigator (ECI) Grant",
+            SOURCES["RUNX1"]["url"],
+            None,
+            closing,
+            "Submitted via ProposalCentral (Alex's Lemonade Stand Foundation); open globally",
+            total_funding="Up to $180,000 over 3 years",
+            duration="3 years",
+            areas=["Health & medicine", "Life sciences & biotech"],
+        )
+    ]
+
+
+def parse_rainwater(page):
+    if "Sprint to Lead" not in page and "Rainwater" not in page:
+        raise ValueError("Rainwater S2L page layout changed")
+    p = text(page)
+    m = re.search(
+        r"Letter of Intent Submission Dates\s+([A-Za-z]+\s+\d{1,2},?\s+20\d\d)\s*[–—-]\s*([A-Za-z]+\s+\d{1,2},?\s+20\d\d)",
+        p,
+        re.I,
+    )
+    opening = parse_date(m.group(1)) if m else None
+    closing = parse_date(m.group(2)) if m else _first_labeled_date(p, r"Letter of Intent.*?Deadline|LOI.*?Due", window=60)
+    if not closing:
+        return []
+    fm = re.search(r"up to\s+(\$[\d,]+)\s+in direct costs", p, re.I)
+    funding = f"Up to {fm.group(1)} direct costs (1 year)" if fm else "Up to $400,000 direct costs (1 year)"
+    return [
+        call(
+            "RAINWATER",
+            "Rainwater Tauopathy Sprint-to-Lead (S2L) Drug Discovery Grant",
+            SOURCES["RAINWATER"]["url"],
+            opening,
+            closing,
+            "LOI deadline; global academic, non-profit & biotech PIs eligible",
+            total_funding=funding,
+            duration="1 year",
+            areas=["Health & medicine", "Life sciences & biotech"],
+        )
+    ]
+
+
+def fetch_targetals(url):
+    index = get(url, timeout=25)
+    if "Target ALS" not in index:
+        raise ValueError("Target ALS grants page layout changed")
+    start = index.find("Open Funding Opportunities")
+    end = index.find("Recently Closed Funding Opportunities", start) if start >= 0 else -1
+    sec = index[start : end if end > start else start + 25000] if start >= 0 else ""
+    links = sorted(
+        {
+            m.group(1)
+            for m in re.finditer(r'href="(https://targetals\.org/grants/[^"/]+/)"', sec, re.I)
+        }
+    )
+    details = {}
+    if links:
+        with concurrent.futures.ThreadPoolExecutor(4) as ex:
+            for u, body in zip(links[:10], ex.map(lambda l: get(l, timeout=25), links[:10])):
+                details[u] = body
+    return json.dumps({"index": index, "details": details})
+
+
+def parse_targetals(raw):
+    doc = json.loads(raw)
+    index = doc.get("index") or ""
+    details = doc.get("details") or {}
+    if "Target ALS" not in index:
+        raise ValueError("Target ALS payload invalid")
+    idx_plain = text(index)
+    out = []
+    for url, page in details.items():
+        hm = re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S | re.I)
+        title = text(hm.group(1)) if hm else ""
+        if not title:
+            continue
+        p = text(page)
+        if re.search(r"this is an in-kind grant|no funding will be provided directly", p, re.I):
+            continue
+        loi_m = re.search(
+            rf"({MONTH_PAT}\.?\s+\d{{1,2}},?\s+20\d\d)\s+Letter of Intent\s*\(LOI\)\s*Submission Deadline",
+            p,
+            re.I,
+        )
+        closing = parse_date(loi_m.group(1)) if loi_m else _first_labeled_date(p, r"LOI.*?Deadline|Submission Deadline", window=60)
+        if not closing:
+            continue
+        full_m = re.search(
+            rf"({MONTH_PAT}\.?\s+\d{{1,2}},?\s+20\d\d)\s+Full Proposal Submission Deadline",
+            p,
+            re.I,
+        )
+        open_m = re.search(
+            rf"{re.escape(title)}\s+OPEN\s+({MONTH_PAT}\.?\s+\d{{1,2}},?\s+20\d\d)",
+            idx_plain,
+            re.I,
+        )
+        opening = parse_date(open_m.group(1)) if open_m else None
+        full_d = parse_date(full_m.group(1)) if full_m else None
+        note = "LOI submission deadline; open to investigators worldwide"
+        if full_d:
+            note = f"LOI due {closing}; invited full proposals due {full_d}"
+        industry = "industry-led" in title.lower()
+        fm = re.search(r"up to\s+(\$[\d,]+(?:\s*/\s*year|\s+per\s+year)?)", p, re.I)
+        funding = f"Up to {fm.group(1)}" if fm else ("Up to $400,000/year (consortia)" if industry else None)
+        elig = (
+            "Worldwide eligible, but requires a 3–4 lab consortium led by a biotech/pharma industry Project Leader (academic labs join as collaborators)"
+            if industry
+            else None
+        )
+        out.append(
+            call(
+                "TARGETALS",
+                f"Target ALS — {title}",
+                url,
+                opening,
+                closing,
+                note,
+                eligibility=elig,
+                total_funding=funding,
+                areas=["Health & medicine", "Life sciences & biotech"],
+            )
+        )
+    return out
+
+
+FFB_FUNDING = {
+    "career development": ("$75,000/year for 5 years ($375,000)", "5 years"),
+    "individual investigator": ("~$100,000/year for up to 3 years ($300,000)", "Up to 3 years"),
+    "translational research": ("Up to $1,000,000 over 3 years", "Up to 3 years"),
+}
+
+
+def parse_ffb(page):
+    if "Foundation Fighting Blindness" not in page or "Timetable of Application Deadlines" not in page:
+        raise ValueError("FFB grants-and-award-programs page layout changed")
+    idx = page.find("Timetable of Application Deadlines")
+    tm = re.search(r"<table.*?</table>", page[idx : idx + 8000], re.S | re.I)
+    if not tm:
+        return []
+    out = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", tm.group(0), re.S | re.I):
+        cells = re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, re.S | re.I)
+        if len(cells) < 3:
+            continue
+        title = text(cells[0])
+        if not title or title.lower() == "award" or re.search(r"fellowship", title, re.I):
+            continue
+        lm = re.search(r'href="([^"]+)"', cells[0], re.I)
+        url = (
+            urllib.parse.urljoin(SOURCES["FFB"]["url"], html.unescape(lm.group(1)))
+            if lm
+            else SOURCES["FFB"]["url"]
+        )
+        loi_d = parse_mdy_date(text(cells[1]))
+        app_d = parse_mdy_date(text(cells[2]))
+        closing = loi_d or app_d
+        if not closing:
+            continue
+        note = (
+            f"LOI deadline {loi_d}; invited full application due {app_d}"
+            if loi_d and app_d and loi_d != app_d
+            else "No LOI required; direct full application"
+        )
+        funding, dur = next(
+            (v for k, v in FFB_FUNDING.items() if k in title.lower()),
+            (None, None),
+        )
+        out.append(
+            call(
+                "FFB",
+                f"FFB {title}",
+                url,
+                None,
+                closing,
+                note,
+                total_funding=funding,
+                duration=dur,
+                areas=["Health & medicine", "Life sciences & biotech"],
+                stype="Research grant",
+            )
+        )
+    return out
+
+
+def parse_curealz(page):
+    if "CureAlz" not in page and "Cure Alzheimer" not in page:
+        raise ValueError("Cure Alzheimer's Fund grant-process page layout changed")
+    p = text(page)
+    if re.search(r"not\s+(?:currently\s+)?accepting|applications\s+are\s+closed", p, re.I):
+        return []
+    if not re.search(r"rolling basis", p, re.I):
+        return []
+    return [
+        call(
+            "CUREALZ",
+            "Cure Alzheimer's Fund Research Grants",
+            SOURCES["CUREALZ"]["url"],
+            None,
+            None,
+            "Rolling 1–2 page Letter of Inquiry (LOI); not-for-profit institutions worldwide eligible",
+            total_funding="~$200,000/year average (flexible budget)",
+            rolling=True,
+            areas=["Health & medicine", "Life sciences & biotech"],
+        )
+    ]
+
+
+def parse_aos(page):
+    if "Kessel Fellowship" not in page:
+        raise ValueError("AOS Kessel Fellowships page layout changed")
+    p = text(page)
+    m = re.search(
+        rf"open on\s+(?P<open>\d{{1,2}}\s+{MONTH_PAT})\s+and\s+close on\s+(?P<close>\d{{1,2}}\s+{MONTH_PAT}\s+20\d\d)",
+        p,
+        re.I,
+    )
+    closing = parse_date(m.group("close")) if m else _first_labeled_date(p, r"close on|deadline", window=60)
+    if not closing:
+        return []
+    opening = _pair_open_year(m.group("open"), closing) if m else None
+    return [
+        call(
+            "AOS",
+            "AOS Kessel Fellowships for Ornithological Research",
+            SOURCES["AOS"]["url"],
+            opening,
+            closing,
+            "11:59 PM US ET via AOS Member Portal; Indian citizens exempt from AOS membership (tenure-track Ph.D.-granting faculty ineligible)",
+            total_funding="$15,000 ($30,000 for Arctic research)",
+            duration="2 years",
+            areas=["Life sciences & biotech", "Energy, climate & environment"],
+            stype="Research grant",
+        )
+    ]
+
+
+def _parse_dmy_short(s):
+    m = re.fullmatch(r"(\d{1,2})/(\d{1,2})/(\d{2,4})", (s or "").strip())
+    if not m:
+        return None
+    d, mo, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
+    if y < 100:
+        y += 2000
+    try:
+        return datetime.date(y, mo, d).isoformat()
+    except ValueError:
+        return None
+
+
+def parse_mbzfund(page):
+    if "Mohamed bin Zayed" not in page and "Species Conservation Fund" not in page:
+        raise ValueError("MBZ Species Conservation Fund page layout changed")
+    p = text(page)
+    out = []
+    for m in re.finditer(
+        r"([A-Za-z]+)\s+Window\s+Opens?\s+(\d{1,2}/\d{1,2}/\d{2,4})\s+Closes\s+(\d{1,2}/\d{1,2}/\d{2,4})",
+        p,
+        re.I,
+    ):
+        mon, o_raw, c_raw = m.group(1), m.group(2), m.group(3)
+        opening = _parse_dmy_short(o_raw)
+        closing = _parse_dmy_short(c_raw)
+        if not closing:
+            continue
+        out.append(
+            call(
+                "MBZFUND",
+                f"MBZ Species Conservation Fund — {mon} {closing[:4]} Window",
+                SOURCES["MBZFUND"]["url"],
+                opening,
+                closing,
+                "GMT deadline; global plant, animal & fungi conservation projects",
+                total_funding="Up to $25,000",
+                areas=["Life sciences & biotech", "Energy, climate & environment"],
+            )
+        )
+    return out
+
+
+def parse_isneph(page):
+    if "ISN Clinical Research" not in page:
+        raise ValueError("ISN Clinical Research Program page layout changed")
+    p = text(page)
+    if not (re.search(r"\bMarch 1\b", p, re.I) and re.search(r"\bMay 1\b", p, re.I)):
+        raise ValueError("ISN Clinical Research annual dates changed")
+    today = datetime.date.today()
+    closing = next_annual_date(1, 3, today)
+    full = next_annual_date(1, 5, datetime.date.fromisoformat(closing))
+    return [
+        call(
+            "ISNEPH",
+            "ISN Clinical Research Program",
+            SOURCES["ISNEPH"]["url"],
+            None,
+            closing,
+            f"Mandatory abstract to Regional Coordinator by {closing}; full application due {full} (annual)",
+            total_funding="Up to $30,000",
+            duration="12–36 months",
+            areas=["Health & medicine"],
+        )
+    ]
+
+
+def parse_panthera(page):
+    if "Small Cat Action Fund" not in page:
+        raise ValueError("Panthera Small Cat Action Fund page layout changed")
+    p = text(page)
+    m = re.search(
+        rf"round for (?P<yr>20\d\d) will be open from (?P<open>{MONTH_PAT}\s+\d{{1,2}})\s+through\s+(?P<close>{MONTH_PAT}\s+\d{{1,2}},?\s+20\d\d)",
+        p,
+        re.I,
+    )
+    if not m:
+        return []
+    yr = m.group("yr")
+    opening = parse_date(f"{m.group('open')} {yr}")
+    closing = parse_date(m.group("close"))
+    if not closing:
+        return []
+    return [
+        call(
+            "PANTHERA",
+            f"Panthera Small Cat Action Fund ({yr})",
+            SOURCES["PANTHERA"]["url"],
+            opening,
+            closing,
+            "LOI window; in situ wild small cat conservation & research worldwide (incl. Indian species)",
+            total_funding="Up to $15,000/year",
+            areas=["Life sciences & biotech", "Energy, climate & environment"],
+        )
+    ]
+
+
+MARK_URLS = {
+    "endeavor": "https://themarkfoundation.org/endeavor/",
+    "emerging": "https://themarkfoundation.org/emerging-leader-award-2/",
+    "aspire": "https://themarkfoundation.org/aspire/",
+}
+
+
+def fetch_markfoundation(url):
+    pages = fetch_pages(MARK_URLS)
+    asp = pages.pop("aspire")
+    rfp_urls = sorted(
+        {
+            html.unescape(u)
+            for u in re.findall(
+                r'href="(https://themarkfoundation\.org/[^"]*(?:request-for-proposals|rfp)[^"]*)"',
+                asp,
+                re.I,
+            )
+        }
+    )
+    pages["aspire_rfps"] = {u: b for u, b in fetch_details(rfp_urls[:6]).items() if b}
+    return json.dumps(pages)
+
+
+def parse_markfoundation(raw):
+    pages = json.loads(raw)
+    if not isinstance(pages, dict) or not pages:
+        raise ValueError("Mark Foundation payload invalid")
+    out = []
+    end_p = text(pages.get("endeavor") or "")
+    if "Endeavor" in end_p:
+        closing = _first_labeled_date(end_p, r"Letters? of Intent.*?(?:due|deadline|no later than)", window=70)
+        nxt = re.search(r"will next open in\s+([^.]{4,45}?20\d\d)", end_p, re.I)
+        if closing or nxt:
+            out.append(
+                call(
+                    "MARKFOUNDATION",
+                    "Mark Foundation Endeavor Award",
+                    MARK_URLS["endeavor"],
+                    None,
+                    closing,
+                    f"LOI portal opens {nxt.group(1)} (≥2 institutions; ≤75% budget at host)"
+                    if not closing and nxt
+                    else "LOI deadline; collaborative multi-PI cancer teams (≥2 institutions; ≤75% budget at host)",
+                    total_funding="$4,000,000 over 3 years",
+                    duration="3 years",
+                    areas=["Health & medicine", "Life sciences & biotech"],
+                )
+            )
+    ela_p = text(pages.get("emerging") or "")
+    if "Emerging Leader" in ela_p:
+        closing = _first_labeled_date(ela_p, r"Letters? of Intent must be submitted.*?on|LOI.*?(?:due|deadline)", window=90)
+        if closing:
+            out.append(
+                call(
+                    "MARKFOUNDATION",
+                    "Mark Foundation Emerging Leader Award",
+                    MARK_URLS["emerging"],
+                    None,
+                    closing,
+                    "5:00 PM US ET LOI deadline; globally open (3–8 yrs since independent lab start)",
+                    total_funding="$1,000,000 over 4 years",
+                    duration="4 years",
+                    areas=["Health & medicine", "Life sciences & biotech"],
+                )
+            )
+    for rfp_url, rfp_html in (pages.get("aspire_rfps") or {}).items():
+        hm = re.search(r"<h1[^>]*>(.*?)</h1>", rfp_html, re.S | re.I)
+        title = re.sub(r":\s*Request for Proposals$", "", text(hm.group(1)), flags=re.I) if hm else "ASPIRE Award RFP"
+        rp = text(rfp_html)
+        op_m = re.search(rf"({MONTH_PAT}\s+\d{{1,2}},?\s+20\d\d):\s*Applicant portal opens", rp, re.I)
+        cl_m = re.search(
+            rf"({MONTH_PAT}\s+\d{{1,2}},?\s+20\d\d):\s*(?:Concept letters|Letters? of intent|Applications)\s+due",
+            rp,
+            re.I,
+        )
+        closing = parse_date(cl_m.group(1)) if cl_m else None
+        if closing:
+            out.append(
+                call(
+                    "MARKFOUNDATION",
+                    f"Mark Foundation — {title}",
+                    rfp_url,
+                    parse_date(op_m.group(1)) if op_m else None,
+                    closing,
+                    "Concept letter / LOI due 5:00 PM US ET; US & non-US institutions eligible",
+                    total_funding="Up to $500,000 (24 months)",
+                    duration="Up to 24 months",
+                    areas=["Health & medicine", "Life sciences & biotech"],
+                )
+            )
+    return out
+
+
+def parse_ocra(page):
+    if "Ovarian Cancer Research Alliance" not in page and "OCRA" not in page:
+        raise ValueError("OCRA apply-for-a-grant page layout changed")
+    p = text(page)
+    # main grant cycle table; excludes the AI Accelerator Grant
+    m = re.search(
+        r"OCRA.?s\s+(20\d\d)\s+Grant Cycle.{0,700}?Letter of Intent\s*\(LOI\)\s*Opens\s+[A-Za-z]+,?\s+([A-Za-z]+\s+\d{1,2},?\s+20\d\d).{0,120}?Letter of Intent\s*\(LOI\)\s*Due\s+[A-Za-z]+,?\s+([A-Za-z]+\s+\d{1,2},?\s+20\d\d)",
+        p,
+        re.I,
+    )
+    if not m:
+        return []
+    yr, op_s, cl_s = m.group(1), m.group(2), m.group(3)
+    opening, closing = parse_date(op_s), parse_date(cl_s)
+    if not closing:
+        return []
+    return [
+        call(
+            "OCRA",
+            f"OCRA Research Grants ({yr} Cycle — CRDG, ECIG, Health Equity & Rivkin Pilot)",
+            SOURCES["OCRA"]["url"],
+            opening,
+            closing,
+            "Annual Q1 LOI cycle (open worldwide); includes CRDG ($900k), ECIG ($450k), Health Equity ($200k) & Rivkin Pilot ($100k)",
+            total_funding="$100,000–$900,000 (by track)",
+            areas=["Health & medicine", "Life sciences & biotech"],
+        )
+    ]
+
+
+def parse_wcr(page):
+    if "Worldwide Cancer Research" not in page:
+        raise ValueError("Worldwide Cancer Research page layout changed")
+    p = text(page)
+    today = datetime.date.today().isoformat()
+    closing = None
+    for m in DEADLINE.finditer(p):
+        d = parse_date(m.group(0))
+        if d and d >= today:
+            closing = d
+            break
+    nxt = re.search(
+        r"Our\s+(20\d\d)\s+Grant Round will open\s+((?:early|mid|late|spring|summer|autumn|fall|winter|in)\s+(?:next year|20\d\d|[A-Za-z]+\s+20\d\d))",
+        p,
+        re.I,
+    )
+    if not closing and not nxt:
+        return []
+    yr = nxt.group(1) if nxt else closing[:4]
+    note = (
+        f"{yr} Grant Round opening {nxt.group(2).strip()} (discovery cancer research worldwide)"
+        if not closing and nxt
+        else "Project grant application deadline; non-profit institutions worldwide"
+    )
+    return [
+        call(
+            "WCR",
+            f"Worldwide Cancer Research — {yr} Project Grant Round",
+            SOURCES["WCR"]["url"],
+            None,
+            closing,
+            note,
+            total_funding="Up to £275,000 over 3 years",
+            duration="Up to 3 years",
+            areas=["Health & medicine", "Life sciences & biotech"],
+        )
+    ]
+
+
+WCRF_URLS = {
+    "Regular Grant Programme (IIG & Pilot Grants)": (
+        "https://www.wcrf.org/research-policy/our-grant-programmes/regular-grant-programme/",
+        "Up to £500,000 (IIG, 4 yrs) / £60,000 (Pilot, 2 yrs)",
+    ),
+    "INSPIRE Research Challenge": (
+        "https://www.wcrf.org/research-policy/our-grant-programmes/inspire-research-challenge/",
+        "Up to £75,000 (1 year)",
+    ),
+}
+
+
+def fetch_wcrf(url):
+    return json.dumps(fetch_pages({k: v[0] for k, v in WCRF_URLS.items()}))
+
+
+def parse_wcrf(raw):
+    pages = json.loads(raw)
+    if not isinstance(pages, dict) or not pages:
+        raise ValueError("WCRF payload invalid")
+    today = datetime.date.today().isoformat()
+    out = []
+    for title, page in pages.items():
+        p = text(page)
+        if "Timelines" not in p:
+            continue
+        sec = p.split("Timelines", 1)[1][:900]
+        if re.search(r"have now closed|currently closed", sec, re.I):
+            continue
+        closing = _first_labeled_date(sec, r"deadline|closes?|due|LOI", window=80)
+        if closing and closing >= today:
+            url, funding = WCRF_URLS[title]
+            out.append(
+                call(
+                    "WCRF",
+                    f"WCRF {title}",
+                    url,
+                    None,
+                    closing,
+                    "Open to researchers worldwide (cancer prevention & survivorship)",
+                    total_funding=funding,
+                    areas=["Health & medicine"],
+                )
+            )
+    return out
+
+
+def parse_cgc(page):
+    if "Cancer Grand Challenges" not in page:
+        raise ValueError("Cancer Grand Challenges page layout changed")
+    p = text(page)
+    if re.search(r"currently no challenges open|have now closed", p, re.I):
+        return []
+    today = datetime.date.today().isoformat()
+    closing = _first_labeled_date(p, r"Expression of Interest|EOI|deadline|closes?|due", window=80)
+    if not closing or closing < today:
+        return []
+    return [
+        call(
+            "CGC",
+            f"Cancer Grand Challenges ({closing[:4]} Round)",
+            SOURCES["CGC"]["url"],
+            None,
+            closing,
+            "Expression of Interest (EOI) deadline; global interdisciplinary teams",
+            total_funding="Up to $25,000,000 / £20,000,000 over 5 years",
+            duration="5 years",
+            areas=["Health & medicine", "Life sciences & biotech"],
+            stype="Centre / large programme",
+        )
+    ]
+
+
+def parse_ash(page):
+    if "Global Research Award" not in page:
+        raise ValueError("ASH Global Research Award page layout changed")
+    p = text(page)
+    om = re.search(
+        rf"(20\d\d)\s+Letters?\s+of\s+Intent\s+Submission\s+Available\s+({MONTH_PAT}\s+\d{{1,2}},?\s+20\d\d)",
+        p,
+        re.I,
+    )
+    cm = re.search(
+        rf"(20\d\d)\s+Letter\s+of\s+Intent\s+Deadline.{{0,120}}?({MONTH_PAT}\s+\d{{1,2}},?\s+20\d\d)",
+        p,
+        re.I,
+    )
+    if not cm:
+        return []
+    cyc = cm.group(1)
+    opening = parse_date(om.group(2)) if om else None
+    closing = parse_date(cm.group(2))
+    if not closing:
+        return []
+    return [
+        call(
+            "ASH",
+            f"ASH Global Research Award ({cyc} Cycle)",
+            SOURCES["ASH"]["url"],
+            opening,
+            closing,
+            "Mandatory LOI deadline (annual Mar–Aug window); LMIC applicants also considered for $20k Explorer Pathway",
+            total_funding="$100,000–$150,000 (6 months–3 years)",
+            duration="6 months–3 years",
+            areas=["Health & medicine"],
+        )
+    ]
+
+
+LEDUCQ_URLS = {
+    "main": "https://www.fondationleducq.org/international-networks-of-excellence-how-to-apply/how-to-apply/",
+    "timetable": "https://www.fondationleducq.org/international-networks-of-excellence-how-to-apply/how-to-apply/application-timetable/",
+}
+
+
+def parse_leducq(page):
+    tt = text(page)
+    if "International Networks of Excellence" not in tt:
+        raise ValueError("Leducq timetable page layout changed")
+    cyc_m = re.search(r"Application Timetable\s+(20\d\d-20\d\d)", tt, re.I)
+    loi_m = re.search(
+        rf"Letter of Intent\s*\(LOI\)\s*Deadline\s+(?:[A-Za-z]+,?\s+)?({MONTH_PAT}\s+\d{{1,2}},?\s+20\d\d)",
+        tt,
+        re.I,
+    )
+    full_m = re.search(
+        rf"Full Application Deadline\s+(?:[A-Za-z]+,?\s+)?({MONTH_PAT}\s+\d{{1,2}},?\s+20\d\d)",
+        tt,
+        re.I,
+    )
+    closing = parse_date(loi_m.group(1)) if loi_m else None
+    if not closing:
+        return []
+    full_d = parse_date(full_m.group(1)) if full_m else None
+    cyc = f" ({cyc_m.group(1)})" if cyc_m else ""
+    note = "Annual LOI call typically opens in June; open globally across continents"
+    if full_d:
+        note = f"LOI due {closing}; invited full applications due {full_d} (next call opens June)"
+    return [
+        call(
+            "LEDUCQ",
+            f"Leducq International Networks of Excellence Program{cyc}",
+            LEDUCQ_URLS["main"],
+            None,
+            closing,
+            note,
+            total_funding="$9,500,000 over 5 years",
+            duration="5 years",
+            areas=["Health & medicine", "Life sciences & biotech"],
+            stype="Centre / large programme",
+        )
+    ]
+
+
+ASF_URLS = {
+    "Profound Autism Pilot Grants": (
+        "https://autismsciencefoundation.org/apply-for-a-profound-autism-pilot-grant/",
+        "Up to $35,000 (1 year)",
+    ),
+    "Suzanne Wright Memorial Research Accelerator Grants": (
+        "https://autismsciencefoundation.org/apply-for-a-research-accelerator-grant/",
+        "Up to $7,500",
+    ),
+}
+
+
+def fetch_asf(url):
+    return json.dumps(fetch_pages({k: v[0] for k, v in ASF_URLS.items()}))
+
+
+def parse_asf(raw):
+    pages = json.loads(raw)
+    if not isinstance(pages, dict) or not pages:
+        raise ValueError("ASF payload invalid")
+    out = []
+    for title, page in pages.items():
+        p = text(page)
+        if "Autism Science Foundation" not in p:
+            continue
+        opening = _first_labeled_date(p, r"RFA (?:to be )?released", window=50)
+        closing = _first_labeled_date(p, r"Applications Due|Deadline", window=50)
+        if not closing:
+            continue
+        url, funding = ASF_URLS[title]
+        is_accel = "accelerator" in title.lower()
+        out.append(
+            call(
+                "ASF",
+                f"ASF {title} ({closing[:4]})",
+                url,
+                opening,
+                closing,
+                "Open globally to US & non-US universities/non-profits"
+                + ("; requires an active funded autism grant with IRB approval" if is_accel else ""),
+                total_funding=funding,
+                duration="Up to primary grant IRB period" if is_accel else "1 year",
+                areas=["Health & medicine"],
+            )
+        )
+    return out
+
+
+def parse_escmid(page):
+    if "ESCMID" not in page or "Research Grants" not in page:
+        raise ValueError("ESCMID Research Grants page layout changed")
+    p = text(page)
+    m = re.search(r"Individual Research Grants\s+(20\d\d)(.{0,400})", p, re.I)
+    if not m:
+        return []
+    yr, sec = m.group(1), m.group(2)
+    if re.search(r"Call is closed|applications are closed", sec, re.I):
+        return []
+    today = datetime.date.today().isoformat()
+    closing = _first_labeled_date(sec, r"deadline|closes?|due", window=60)
+    if not closing or closing < today:
+        return []
+    return [
+        call(
+            "ESCMID",
+            f"ESCMID Individual Research Grants ({yr})",
+            SOURCES["ESCMID"]["url"],
+            None,
+            closing,
+            "Open to ESCMID members worldwide (discounted LMIC membership available)",
+            total_funding="Up to €20,000",
+            areas=["Health & medicine", "Life sciences & biotech"],
+        )
+    ]
+
+
+def parse_gfi(page):
+    if "Good Food Institute" not in page and "Research Grant Program" not in page:
+        raise ValueError("GFI research grants page layout changed")
+    p = text(page)
+    start = p.find("Current opportunities")
+    end = p.find("Recent opportunities", start) if start >= 0 else -1
+    sec = p[start : end if end > start else start + 2500] if start >= 0 else p
+    if re.search(
+        r"application period for this grant opportunity has ended|not currently accepting|no current",
+        sec,
+        re.I,
+    ):
+        return []
+    today = datetime.date.today().isoformat()
+    closing = _first_labeled_date(sec, r"deadline|due|closes?|submit by", window=70)
+    if not closing or closing < today:
+        return []
+    return [
+        call(
+            "GFI",
+            f"GFI Alternative Protein Research Grant ({closing[:4]})",
+            SOURCES["GFI"]["url"],
+            None,
+            closing,
+            "Open-access alternative protein research; open globally",
+            total_funding="Up to $250,000–$350,000",
+            areas=["Agriculture & food", "Life sciences & biotech"],
+        )
+    ]
+
+
+def parse_impetus(page):
+    if "Impetus Grants" not in page:
+        raise ValueError("Impetus Grants Round 4 page layout changed")
+    p = text(page)
+    today = datetime.date.today().isoformat()
+    closing = _first_labeled_date(p, r"deadline|applications close|due", window=60)
+    if closing and closing < today:
+        closing = None
+    raising = bool(re.search(r"Once commitments reach|We.re raising", p, re.I))
+    if not closing and not raising:
+        return []
+    note = (
+        "Forthcoming Round 4 ($15M pool for ~50 open-source aging datasets; opens once commitments reach target)"
+        if not closing
+        else "Impetus Grants Round 4 open for aging & longevity research proposals worldwide"
+    )
+    return [
+        call(
+            "IMPETUS",
+            "Impetus Grants Round 4 — Open-Source Aging Datasets for AI",
+            SOURCES["IMPETUS"]["url"],
+            None,
+            closing,
+            note,
+            total_funding="$15M round pool (grants typically up to $500,000)",
+            areas=[
+                "Life sciences & biotech",
+                "AI, data & computing",
+                "Health & medicine",
+            ],
+        )
+    ]
+
+
+def parse_bgci(page):
+    if "Global Botanic Garden Fund" not in page:
+        raise ValueError("BGCI Global Botanic Garden Fund page layout changed")
+    today = datetime.date.today().isoformat()
+    # per section, so another track's closed banner can't hide an open one
+    sections = re.findall(r'<section[^>]*class="[^"]*section-topic[^"]*"[^>]*>(.*?)</section>', page, re.S | re.I)
+    chunks = [text(s) for s in sections if "Leon Levy" not in s] or [text(page)]
+    best = None
+    for chunk in chunks:
+        if re.search(r"now closed|currently closed", chunk, re.I):
+            continue
+        d = _first_labeled_date(chunk, r"deadline|closes?|due", window=60)
+        if d and d >= today and (best is None or d < best):
+            best = d
+    if not best:
+        return []
+    return [
+        call(
+            "BGCI",
+            f"BGCI Global Botanic Garden Fund ({best[:4]})",
+            SOURCES["BGCI"]["url"],
+            None,
+            best,
+            "Plant conservation grants for botanic gardens, arboreta & seed banks worldwide (BGCI membership required for disbursement)",
+            total_funding="USD $750–$5,000 (up to $6,500 for GGI/GCC)",
+            areas=["Life sciences & biotech", "Energy, climate & environment"],
+        )
+    ]
+
+
 SOURCES = {
     # Indian public agencies
     "ANRF": {
@@ -3706,6 +4964,140 @@ SOURCES = {
     "TBD": {
         "url": "https://www.tinybluedotfoundation.org/research/rfp",
         "parse": parse_tbd,
+        "allow_empty": True,
+    },
+    # Indian public & global life-science grant funders
+    "DOP": {
+        "url": "https://www.pharma-dept.gov.in/en/schemes",
+        "parse": parse_dop,
+        "allow_empty": True,
+    },
+    "UNITAID": {
+        "url": "https://unitaid.org/calls-for-proposals/",
+        "fetch": fetch_unitaid,
+        "parse": parse_unitaid,
+        "allow_empty": True,
+    },
+    "GACD": {
+        "url": "https://www.gacd.org/funding/current-funding-calls",
+        "parse": parse_gacd,
+        "allow_empty": True,
+    },
+    "CUREPSP": {
+        "url": CUREPSP_URLS["biomarker"],
+        "portal": CUREPSP_URLS["researchers"],
+        "fetch": fetch_curepsp,
+        "parse": parse_curepsp,
+        "allow_empty": True,
+    },
+    "RUNX1": {
+        "url": "https://www.runx1-fpd.org/runx1-researchers",
+        "parse": parse_runx1,
+        "allow_empty": True,
+    },
+    "RAINWATER": {
+        "url": "https://rainwatercharitablefoundation.org/medical-research-program/s2l/",
+        "parse": parse_rainwater,
+        "allow_empty": True,
+    },
+    "TARGETALS": {
+        "url": "https://targetals.org/grants/",
+        "fetch": fetch_targetals,
+        "parse": parse_targetals,
+        "allow_empty": True,
+    },
+    "FFB": {
+        "url": "https://www.fightingblindness.org/grants-and-award-programs",
+        "parse": parse_ffb,
+        "allow_empty": True,
+    },
+    "CUREALZ": {
+        "url": "https://curealz.org/the-research/grant-process/",
+        "parse": parse_curealz,
+        "allow_empty": True,
+    },
+    "AOS": {
+        "url": "https://americanornithology.org/awards-grants/research-grants/kessel-fellowships/",
+        "parse": parse_aos,
+        "allow_empty": True,
+    },
+    "MBZFUND": {
+        "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/",
+        "parse": parse_mbzfund,
+        "allow_empty": True,
+    },
+    "ISNEPH": {
+        "url": "https://www.theisn.org/in-action/grants/isn-clinical-research/",
+        "parse": parse_isneph,
+        "allow_empty": True,
+    },
+    "PANTHERA": {
+        "url": "https://panthera.org/small-cat-action-fund",
+        "parse": parse_panthera,
+        "allow_empty": True,
+    },
+    "MARKFOUNDATION": {
+        "url": MARK_URLS["endeavor"],
+        "fetch": fetch_markfoundation,
+        "parse": parse_markfoundation,
+        "allow_empty": True,
+    },
+    "OCRA": {
+        "url": "https://ocrahope.org/research/information-for-researchers/apply-for-a-grant/",
+        "parse": parse_ocra,
+        "allow_empty": True,
+    },
+    "WCR": {
+        "url": "https://www.worldwidecancerresearch.org/for-researchers/",
+        "parse": parse_wcr,
+        "allow_empty": True,
+    },
+    "WCRF": {
+        "url": WCRF_URLS["Regular Grant Programme (IIG & Pilot Grants)"][0],
+        "fetch": fetch_wcrf,
+        "parse": parse_wcrf,
+        "allow_empty": True,
+    },
+    "CGC": {
+        "url": "https://www.cancergrandchallenges.org/apply-for-a-challenge",
+        "parse": parse_cgc,
+        "allow_empty": True,
+    },
+    "ASH": {
+        "url": "https://www.hematology.org/career-advancement/awards-and-training-programs/career-enhancement-and-training/global-research-award",
+        "parse": parse_ash,
+        "allow_empty": True,
+    },
+    "LEDUCQ": {
+        "url": LEDUCQ_URLS["timetable"],
+        "portal": LEDUCQ_URLS["main"],
+        "parse": parse_leducq,
+        "allow_empty": True,
+    },
+    "ASF": {
+        "url": ASF_URLS["Profound Autism Pilot Grants"][0],
+        "fetch": fetch_asf,
+        "parse": parse_asf,
+        "allow_empty": True,
+    },
+    "ESCMID": {
+        "url": "https://www.escmid.org/science-research/grants-awards/research-grants/",
+        "parse": parse_escmid,
+        "allow_empty": True,
+    },
+    "GFI": {
+        "url": "https://gfi.org/researchgrants/",
+        "parse": parse_gfi,
+        "allow_empty": True,
+    },
+    "IMPETUS": {
+        "url": "https://norn.group/impetus-grants/round-4",
+        "parse": parse_impetus,
+        "allow_empty": True,
+    },
+    "BGCI": {
+        "url": "https://www.bgci.org/our-work/sharing-knowledge-and-resources/global-botanic-garden-fund/",
+        "parse": parse_bgci,
         "allow_empty": True,
     },
 }
@@ -4043,6 +5435,12 @@ def selftest():
                     "file_url": "/a b.pdf",
                 },
                 {
+                    "title": "Rolling Advertisement: Letter of Intent (LoI) invited for Translational Networks",
+                    "start_date": "07-09-2026",
+                    "end_date": "07-09-2027",
+                    "file_url": "/rolling.pdf",
+                },
+                {
                     "title": "Result of M.K. Bhan Research Programme",
                     "start_date": "1-1-2026",
                     "end_date": "2-1-2026",
@@ -4051,9 +5449,10 @@ def selftest():
         )
     )
     assert (
-        len(d) == 1
+        len(d) == 2
         and d[0]["closing_date"] == "2026-10-06"
         and d[0]["url"] == "https://dbt.gov.in/a%20b.pdf"
+        and d[1]["closing_date"] == "2027-09-07"
     )
     s = parse_dst(
         json.dumps(
@@ -4528,6 +5927,26 @@ def selftest():
                     },
                     {
                         "metadata": {
+                            "identifier": ["HORIZON-CL6-2027-01-BIODIV-01"],
+                            "title": ["Biodiversity restoration"],
+                            "startDate": ["2026-10-29T00:00:00"],
+                            "deadlineDate": ["2027-04-15T17:00:00"],
+                            "status": ["31094502"],
+                            "typesOfAction": ["HORIZON Research and Innovation Actions"],
+                        }
+                    },
+                    {
+                        "metadata": {
+                            "identifier": ["HORIZON-HLTH-2026-03-DISEASE-13"],
+                            "title": ["European Partnership Cofund"],
+                            "startDate": ["2026-10-29T00:00:00"],
+                            "deadlineDate": ["2027-04-15T17:00:00"],
+                            "status": ["31094502"],
+                            "typesOfAction": ["HORIZON Programme Cofund Actions"],
+                        }
+                    },
+                    {
+                        "metadata": {
                             "identifier": ["ERC-2027-COG"],
                             "title": ["ERC Consolidator Grant"],
                             "startDate": ["2026-09-24T00:00:00"],
@@ -4540,13 +5959,15 @@ def selftest():
         )
     )
     assert (
-        len(hz) == 3
+        len(hz) == 4
         and hz[0]["closing_date"] == "2027-02-17"
         and "Health & medicine" in hz[0]["areas"]
         and hz[1]["areas"] == ["Open / any discipline"]
         and "European host" in hz[1]["eligibility"]
         and hz[2]["areas"] == ["Open / any discipline"]
         and "India" in hz[2]["eligibility"]
+        and hz[3]["closing_date"] == "2027-04-15"
+        and "Agriculture & food" in hz[3]["areas"]
         and hz[0]["url"].endswith("horizon-hlth-2027-02-ind-02-two-stage")
     )
 
@@ -4758,6 +6179,134 @@ def selftest():
         tbd[0]["closing_date"] == "2026-10-05"
         and "2027-02-25" in tbd[0]["deadline_note"]
     )
+
+    # Indian public & global life-science grant funders
+    dop = parse_dop(
+        '<tr><td>Promotion of Research and Innovation in Pharma MedTech Sector (PRIP)</td><td><a href="/sites/default/files/Scheme_Guidelines_Final.pdf">Guidelines</a></td></tr>'
+    )
+    assert len(dop) == 1 and dop[0]["url"].endswith("Scheme_Guidelines_Final.pdf")
+    uni = parse_unitaid(
+        '<div class="open-proposal-list"><div class="item my-3"><h4>TB and Hepatitis C Care...</h4>'
+        '<div class="item-link"><a href="https://unitaid.org/call-for-proposal/?sf_id=123">Learn more</a></div>'
+        "<h5>Deadline</h5><p>Monday, 01 March 2027 at 12:00 CET</p></div></div>"
+        "Previous funding opportunities <div class=\"item\"><h4>Old</h4><a href=\"https://unitaid.org/call-for-proposal/?sf_id=9\">x</a></div>"
+    )
+    assert len(uni) == 1 and uni[0]["closing_date"] == "2027-03-01" and uni[0]["title"] == "TB and Hepatitis C Care"
+    uni2 = parse_unitaid(
+        json.dumps(
+            {
+                "index": '<div class="open-proposal-list"><div class="item my-3"><h4>TB Care in...</h4>'
+                '<div class="item-link"><a href="https://unitaid.org/call-for-proposal/?sf_id=123">Learn more</a></div>'
+                "<h5>Deadline</h5><p>Monday, 01 March 2027 at 12:00 CET</p></div></div>",
+                "details": {
+                    "https://unitaid.org/call-for-proposal/?sf_id=123": '<h2 class="proposals-post-title">TB Care in High-Transmission Settings</h2>'
+                },
+            }
+        )
+    )
+    assert len(uni2) == 1 and uni2[0]["title"] == "TB Care in High-Transmission Settings"
+    gacd = parse_gacd(
+        'GACD Active calls <a href="/funding/current-funding-calls/12th-call">12th</a> '
+        "The 12th GACD Call NCD in Children and Young People: EC opened on 29 October 2026 and will close on 17 February 2027. "
+        "The joint process call will open on 11 January 2027 and close on 14 April 2027. Would this content be useful"
+    )
+    assert len(gacd) == 1 and gacd[0]["opening_date"] == "2027-01-11" and gacd[0]["closing_date"] == "2027-04-14" and "2027-02-17" in gacd[0]["deadline_note"]
+    psp = parse_curepsp(
+        json.dumps(
+            {
+                "biomarker": "Biomarker Accelerator Program Now Accepting Letters of Intent | Due December 15, 2026",
+                "researchers": "New Investigator Award Apply on ProposalCentral by October 15, 2026",
+            }
+        )
+    )
+    assert [c["closing_date"] for c in psp] == ["2026-12-15", "2026-10-15"] and "for-profit biotech ineligible" in psp[1]["eligibility"]
+    rx = parse_runx1(
+        "RUNX1 RESEARCHERS RRP-ALSF Early Career Investigator (ECI) Grant Application Deadline: Thursday, December 17, 2026 "
+        "RRP-Blood Cancer UK RUNX1 Project Grant Application Deadline: Thursday, January 21, 2027"
+    )
+    assert len(rx) == 1 and rx[0]["closing_date"] == "2026-12-17"
+    rw = parse_rainwater(
+        "Rainwater Sprint to Lead Letter of Intent Submission Dates December 1, 2026 – January 11, 2027 up to $400,000 in direct costs"
+    )
+    assert len(rw) == 1 and rw[0]["opening_date"] == "2026-12-01" and rw[0]["closing_date"] == "2027-01-11"
+    tals = parse_targetals(
+        json.dumps(
+            {
+                "index": "Target ALS Open Funding Opportunities Industry-Led Consortia OPEN NOVEMBER 9, 2026 Recently Closed Funding Opportunities",
+                "details": {
+                    "https://targetals.org/grants/industry-led-consortia/": "<h1>Industry-Led Consortia</h1> January 18 2027 Letter of Intent (LOI) Submission Deadline April 5 2027 Full Proposal Submission Deadline",
+                    "https://targetals.org/grants/in-vivo-target-validation/": "<h1>In Vivo Target Validation</h1> This is an in-kind grant. January 18 2027 Submission Deadline",
+                },
+            }
+        )
+    )
+    assert len(tals) == 1 and tals[0]["opening_date"] == "2026-11-09" and tals[0]["closing_date"] == "2027-01-18" and "2027-04-05" in tals[0]["deadline_note"] and "biotech/pharma" in tals[0]["eligibility"]
+    ffb = parse_ffb(
+        'Foundation Fighting Blindness Timetable of Application Deadlines <table>'
+        '<tr><td>Award</td><td>LOI Deadline</td><td>Application Deadline</td></tr>'
+        '<tr><td><a href="../../../career-development-program-cda">Career Development Award</a></td><td>Not Required</td><td>1/28/2027</td></tr>'
+        '<tr><td><a href="../../../individual-investigator-research-award">Individual Investigator Research Award</a></td><td>10/8/2026</td><td>2/25/2027</td></tr>'
+        '<tr><td><a href="../../../postdoctoral">Postdoctoral Fellowship Award</a></td><td>10/8/2026</td><td>2/25/2027</td></tr></table>'
+    )
+    assert [(c["title"], c["closing_date"]) for c in ffb] == [
+        ("FFB Career Development Award", "2027-01-28"),
+        ("FFB Individual Investigator Research Award", "2026-10-08"),
+    ]
+    assert parse_curealz("CureAlz proposals are accepted on a rolling basis.")[0]["rolling"] is True
+    aos = parse_aos("Kessel Fellowships Applications will open on 1 December and close on 31 January 2027 at 11:59pm ET")
+    assert len(aos) == 1 and aos[0]["opening_date"] == "2026-12-01" and aos[0]["closing_date"] == "2027-01-31" and "exempt" in aos[0]["eligibility"]
+    mbz = parse_mbzfund("Mohamed bin Zayed January Window Opens 04/01/27 Closes 31/01/27 May Window Opens 01/05/27 Closes 31/05/27")
+    assert [(c["opening_date"], c["closing_date"]) for c in mbz] == [("2027-01-04", "2027-01-31"), ("2027-05-01", "2027-05-31")]
+    isn = parse_isneph("ISN Clinical Research submit by March 1 round on May 1")
+    assert len(isn) == 1 and isn[0]["closing_date"].endswith("-03-01") and isn[0]["duration"] == "12–36 months"
+    pan = parse_panthera("Small Cat Action Fund The Letter of Interest round for 2027 will be open from February 15 through March 15, 2027.")
+    assert len(pan) == 1 and pan[0]["opening_date"] == "2027-02-15" and pan[0]["closing_date"] == "2027-03-15"
+    mk = parse_markfoundation(
+        json.dumps(
+            {
+                "endeavor": "Endeavor portal will next open in early January 2027 for submissions.",
+                "emerging": "Emerging Leader Letters of Intent must be submitted no later than 5 PM ET on April 30, 2026.",
+                "aspire_rfps": {
+                    "https://themarkfoundation.org/tbxt-rfp/": "<h1>TBXT ASPIRE Awards: Request for Proposals</h1> October 26, 2026: Applicant portal opens December 10, 2026: Concept letters due by 5pm ET"
+                },
+            }
+        )
+    )
+    assert len(mk) == 3 and mk[0]["closing_date"] is None and mk[1]["closing_date"] == "2026-04-30" and mk[2]["closing_date"] == "2026-12-10"
+    oc = parse_ocra(
+        "Ovarian Cancer Research Alliance OCRA's 2027 Grant Cycle Does not include AI Accelerator Grant. "
+        "Letter of Intent (LOI) Opens Wednesday, February 25, 2026 Passed Letter of Intent (LOI) Due Wednesday, March 25, 2026"
+    )
+    assert len(oc) == 1 and oc[0]["opening_date"] == "2026-02-25" and oc[0]["closing_date"] == "2026-03-25"
+    wcr = parse_wcr("Worldwide Cancer Research Our 2027 Grant Round will open early next year Stay up to date about our 2027 Grant Round.")
+    assert len(wcr) == 1 and wcr[0]["closing_date"] is None and "Stay up to date" not in wcr[0]["deadline_note"]
+    assert parse_wcrf(json.dumps({"Regular Grant Programme (IIG & Pilot Grants)": "Timelines Applications have now closed."})) == []
+    assert parse_cgc("Cancer Grand Challenges There are currently no challenges open for applications.") == []
+    ash = parse_ash("Global Research Award 2027 Letters of Intent Submission Available March 1, 2026 2027 Letter of Intent Deadline August 31, 2026")
+    assert len(ash) == 1 and ash[0]["opening_date"] == "2026-03-01" and ash[0]["closing_date"] == "2026-08-31" and ash[0]["duration"] == "6 months–3 years"
+    led = parse_leducq(
+        "Application Timetable 2026-2027 International Networks of Excellence Letter of Intent (LOI) Deadline Wednesday, September 2, 2026 Full Application Deadline Friday, February 12, 2027"
+    )
+    assert len(led) == 1 and led[0]["closing_date"] == "2026-09-02" and "2027-02-12" in led[0]["deadline_note"]
+    asf = parse_asf(
+        json.dumps(
+            {
+                "Profound Autism Pilot Grants": "Autism Science Foundation RFA to be released: November 10, 2025 Applications Due: March 2, 2026",
+                "Suzanne Wright Memorial Research Accelerator Grants": "Autism Science Foundation RFA released: April 21, 2026 Applications Due: July 6, 2026",
+            }
+        )
+    )
+    assert [c["closing_date"] for c in asf] == ["2026-03-02", "2026-07-06"] and "IRB" in asf[1]["duration"]
+    assert parse_escmid("ESCMID Research Grants Individual Research Grants 2027 Call is closed") == []
+    assert parse_gfi("Good Food Institute Current opportunities Our Research Grant Program is not currently accepting submissions Recent opportunities") == []
+    imp = parse_impetus("Impetus Grants We're raising $15M. Once commitments reach $15M, we'll open applications.")
+    assert len(imp) == 1 and imp[0]["closing_date"] is None
+    assert parse_bgci('Global Botanic Garden Fund <section class="section-topic">Member Grants are now closed for 2026.</section>') == []
+    bgci_open = parse_bgci(
+        'Global Botanic Garden Fund <section class="section-topic">Member Grants are now closed for 2026.</section>'
+        '<section class="section-topic">International Day of Education Grants deadline 15 February 2028.</section>'
+    )
+    assert len(bgci_open) == 1 and bgci_open[0]["closing_date"] == "2028-02-15"
     print("selftest ok")
 
 
