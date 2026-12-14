@@ -295,18 +295,6 @@
    "checked": "2026-12-13T17:44:01Z",
    "url": "https://www.tinybluedotfoundation.org/research/rfp"
   },
-  "DOP": {
-   "ok": true,
-   "count": 1,
-   "checked": "2026-12-13T17:44:01Z",
-   "url": "https://www.pharma-dept.gov.in/en/schemes"
-  },
-  "UNITAID": {
-   "ok": true,
-   "count": 1,
-   "checked": "2026-12-13T17:44:01Z",
-   "url": "https://unitaid.org/calls-for-proposals/"
-  },
   "GACD": {
    "ok": true,
    "count": 1,
@@ -331,12 +319,6 @@
    "checked": "2026-12-13T17:44:01Z",
    "url": "https://rainwatercharitablefoundation.org/medical-research-program/s2l/"
   },
-  "TARGETALS": {
-   "ok": true,
-   "count": 1,
-   "checked": "2026-12-13T17:44:01Z",
-   "url": "https://targetals.org/grants/"
-  },
   "FFB": {
    "ok": true,
    "count": 3,
@@ -348,12 +330,6 @@
    "count": 1,
    "checked": "2026-12-13T17:44:01Z",
    "url": "https://curealz.org/the-research/grant-process/"
-  },
-  "AOS": {
-   "ok": true,
-   "count": 1,
-   "checked": "2026-12-13T17:44:01Z",
-   "url": "https://americanornithology.org/awards-grants/research-grants/kessel-fellowships/"
   },
   "MBZFUND": {
    "ok": true,
@@ -438,12 +414,6 @@
    "count": 1,
    "checked": "2026-12-13T17:44:01Z",
    "url": "https://norn.group/impetus-grants/round-4"
-  },
-  "BGCI": {
-   "ok": true,
-   "count": 0,
-   "checked": "2026-12-13T17:44:01Z",
-   "url": "https://www.bgci.org/our-work/sharing-knowledge-and-resources/global-botanic-garden-fund/"
   }
  },
  "calls": [
@@ -2555,27 +2525,6 @@
    "last_seen": "2026-12-13"
   },
   {
-   "id": "targetals-target-als-industry-led-consortia",
-   "title": "Target ALS — Industry-Led Consortia",
-   "agency_code": "TARGETALS",
-   "agency": "Target ALS",
-   "agency_group": "Foundation / philanthropy",
-   "scheme_type": "Research grant",
-   "areas": [
-    "Health & medicine",
-    "Life sciences & biotech"
-   ],
-   "opening_date": "2026-11-09",
-   "closing_date": "2027-01-18",
-   "deadline_note": "LOI due 2027-01-18; invited full proposals due 2027-04-05",
-   "url": "https://targetals.org/grants/industry-led-consortia/",
-   "source": "scraper:TARGETALS",
-   "eligibility": "Worldwide eligible, but requires a 3–4 lab consortium led by a biotech/pharma industry Project Leader (academic labs join as collaborators)",
-   "total_funding": "Up to $400,000/year (consortia)",
-   "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
-  },
-  {
    "id": "gc-keystone-symposia-funding-opportunities-for-2027-conferences",
    "title": "Keystone Symposia: Funding Opportunities for 2027 Conferences",
    "agency_code": "GC",
@@ -2685,28 +2634,6 @@
    "eligibility": "Researchers & clinician-scientists worldwide (non-US / India verified in FY27 guidelines; CDA requires M.D./D.O./O.D. or foreign equiv.)",
    "total_funding": "$75,000/year for 5 years ($375,000)",
    "duration": "5 years",
-   "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "id": "aos-aos-kessel-fellowships-for-ornithological-research",
-   "title": "AOS Kessel Fellowships for Ornithological Research",
-   "agency_code": "AOS",
-   "agency": "American Ornithological Society (AOS)",
-   "agency_group": "Foundation / philanthropy",
-   "scheme_type": "Research grant",
-   "areas": [
-    "Life sciences & biotech",
-    "Energy, climate & environment"
-   ],
-   "opening_date": "2026-12-01",
-   "closing_date": "2027-01-31",
-   "deadline_note": "11:59 PM US ET via AOS Member Portal; Indian citizens exempt from AOS membership (tenure-track Ph.D.-granting faculty ineligible)",
-   "url": "https://americanornithology.org/awards-grants/research-grants/kessel-fellowships/",
-   "source": "scraper:AOS",
-   "eligibility": "Early-career ornithologists worldwide (PhD ≤10 yrs; Indian citizens exempt from AOS membership — local society suffices; tenure-track faculty at Ph.D.-granting institutions NOT eligible)",
-   "total_funding": "$15,000 ($30,000 for Arctic research)",
-   "duration": "2 years",
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13"
   },
@@ -3078,25 +3005,6 @@
    "source": "scraper:NIH",
    "eligibility": "Direct foreign (non-US) organizations eligible to apply (verify NIH Guide & NOT-OD-25-104)",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "id": "unitaid-delivering-greater-health-equity-and-impact-through-people-cent-aeefa3",
-   "title": "Delivering Greater Health Equity and Impact through People-Centered, Integrated TB and Hepatitis C Care in High-Transmission and Vulnerable Settings",
-   "agency_code": "UNITAID",
-   "agency": "Unitaid",
-   "agency_group": "Bilateral / international government",
-   "scheme_type": "RFP / EoI (commissioned work)",
-   "areas": [
-    "Health & medicine"
-   ],
-   "opening_date": null,
-   "closing_date": "2027-03-01",
-   "deadline_note": "12:00 CET deadline; focus on LMICs including India",
-   "url": "https://unitaid.org/call-for-proposal/?sf_id=119Vj000003n2JuIAI",
-   "source": "scraper:UNITAID",
-   "eligibility": "Global South lead implementers (incl. India) for large-scale implementation consortia (~$12.5M; clinical trials & small pilots out of scope)",
-   "first_seen": "2026-12-13",
    "last_seen": "2026-12-13"
   },
   {
@@ -5065,28 +4973,6 @@
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-10",
    "delisted": "2026-12-13"
-  },
-  {
-   "id": "dop-prip-promotion-of-research-innovation-in-pharma-medtech-sector",
-   "title": "PRIP — Promotion of Research & Innovation in Pharma MedTech Sector",
-   "agency_code": "DOP",
-   "agency": "Department of Pharmaceuticals (MoCF)",
-   "agency_group": "Government of India",
-   "scheme_type": "Research grant",
-   "areas": [
-    "Health & medicine",
-    "Life sciences & biotech",
-    "Entrepreneurship & translation"
-   ],
-   "opening_date": null,
-   "closing_date": null,
-   "deadline_note": "Active national R&D scheme (industry/startup lead; academia collaborator-only); check PRIP Portal (prip.pharma-dept.gov.in) for call windows",
-   "url": "https://www.pharma-dept.gov.in/sites/default/files/Scheme_Guidelines_Final.pdf",
-   "source": "scraper:DOP",
-   "eligibility": "For-profit Indian pharma/MedTech companies, startups & MSMEs (Section 8 non-profits excluded; academia eligible as collaborators only)",
-   "total_funding": "₹5,000 Cr outlay (up to ₹5 Cr early-stage / ₹100 Cr later-stage R&D)",
-   "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
   },
   {
    "id": "bfi-rfp-interconnect-innovation-catalyst-program",

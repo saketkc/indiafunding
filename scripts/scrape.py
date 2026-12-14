@@ -556,18 +556,6 @@ AGENCY = {
         "Foundation / philanthropy",
         "Universities & non-profit research institutions in any country (except sanctioned ones); PI with MD/PhD",
     ),
-    "DOP": (
-        "Department of Pharmaceuticals (MoCF)",
-        "Health & medicine",
-        "Government of India",
-        "For-profit Indian pharma/MedTech companies, startups & MSMEs (Section 8 non-profits excluded; academia eligible as collaborators only)",
-    ),
-    "UNITAID": (
-        "Unitaid",
-        "Health & medicine",
-        "Bilateral / international government",
-        "Global South lead implementers (incl. India) for large-scale implementation consortia (~$12.5M; clinical trials & small pilots out of scope)",
-    ),
     "GACD": (
         "Global Alliance for Chronic Diseases (GACD)",
         "Health & medicine",
@@ -592,12 +580,6 @@ AGENCY = {
         "Foundation / philanthropy",
         "Academic, non-profit & biotech PIs worldwide working on primary tauopathies (non-US entities execute IRS Expenditure Responsibility)",
     ),
-    "TARGETALS": (
-        "Target ALS",
-        "Health & medicine",
-        "Foundation / philanthropy",
-        "Academic & industry investigators working worldwide in collaborative ALS consortia (verify industry-lead requirement per call)",
-    ),
     "FFB": (
         "Foundation Fighting Blindness",
         "Health & medicine",
@@ -609,12 +591,6 @@ AGENCY = {
         "Health & medicine",
         "Foundation / philanthropy",
         "Not-for-profit academic & research institutions worldwide (incl. India) studying Alzheimer's disease",
-    ),
-    "AOS": (
-        "American Ornithological Society (AOS)",
-        "Life sciences & biotech",
-        "Foundation / philanthropy",
-        "Early-career ornithologists worldwide (PhD ≤10 yrs; Indian citizens exempt from AOS membership — local society suffices; tenure-track faculty at Ph.D.-granting institutions NOT eligible)",
     ),
     "MBZFUND": (
         "Mohamed bin Zayed Species Conservation Fund",
@@ -699,12 +675,6 @@ AGENCY = {
         "Life sciences & biotech",
         "Foundation / philanthropy",
         "Academic, non-profit & unaffiliated researchers worldwide (except US-sanctioned countries; incl. India) working on aging & longevity",
-    ),
-    "BGCI": (
-        "Botanic Gardens Conservation International (BGCI)",
-        "Life sciences & biotech",
-        "Foundation / philanthropy",
-        "Botanic gardens, arboreta & seed banks worldwide (incl. India; BGCI membership required before disbursement)",
     ),
 }
 
@@ -3634,130 +3604,6 @@ def parse_tbd(page):
 # ---------------------------------------------------------------------------
 
 
-def _pair_open_year(open_md, closing_iso):
-    """Resolve an opening 'Day Month' or 'Month Day' without a year against closing_iso."""
-    if not open_md or not closing_iso:
-        return None
-    yr = int(closing_iso[:4])
-    d = parse_date(f"{open_md} {yr}")
-    if d and d > closing_iso:
-        d = parse_date(f"{open_md} {yr - 1}")
-    return d
-
-
-def parse_dop(page):
-    if "Promotion of Research and Innovation" not in page and "PRIP" not in page:
-        raise ValueError("DoP schemes page layout changed")
-    m = re.search(
-        r"Promotion of Research and Innovation in Pharma MedTech Sector\s*\(PRIP\).{0,2500}?</tr>",
-        page,
-        re.S | re.I,
-    )
-    if not m:
-        return []
-    row = m.group(0)
-    gm = re.search(r'href="([^"]*Scheme_Guidelines[^"]*\.pdf)"', row, re.I)
-    url = (
-        urllib.parse.urljoin(SOURCES["DOP"]["url"], html.unescape(gm.group(1)))
-        if gm
-        else SOURCES["DOP"]["url"]
-    )
-    p = text(row)
-    today = datetime.date.today().isoformat()
-    closing = None
-    for dm in DEADLINE.finditer(p):
-        d = parse_date(dm.group(0))
-        if d and d >= today:
-            closing = d
-            break
-    return [
-        call(
-            "DOP",
-            "PRIP — Promotion of Research & Innovation in Pharma MedTech Sector",
-            url,
-            None,
-            closing,
-            "Active national R&D scheme (industry/startup lead; academia collaborator-only); check PRIP Portal (prip.pharma-dept.gov.in) for call windows",
-            total_funding="₹5,000 Cr outlay (up to ₹5 Cr early-stage / ₹100 Cr later-stage R&D)",
-            areas=[
-                "Health & medicine",
-                "Life sciences & biotech",
-                "Entrepreneurship & translation",
-            ],
-        )
-    ]
-
-
-def _unitaid_section(page):
-    start = page.find("open-proposal-list")
-    if start < 0:
-        return ""
-    end = page.find("Previous funding opportunities", start)
-    return page[start : end if end > start else start + 40000]
-
-
-def fetch_unitaid(url):
-    index = get(url, timeout=25)
-    links = sorted(
-        {
-            html.unescape(m.group(1))
-            for m in re.finditer(
-                r'href="(https://unitaid\.org/call-for-proposal/[^"]+)"', _unitaid_section(index), re.I
-            )
-        }
-    )
-    return json.dumps({"index": index, "details": fetch_details(links[:10], timeout=20)})
-
-
-def parse_unitaid(raw):
-    if raw.lstrip().startswith("{"):
-        doc = json.loads(raw)
-        page, details = doc.get("index") or "", doc.get("details") or {}
-    else:
-        page, details = raw, {}
-    if "open-proposal-list" not in page and "Calls for proposals" not in page:
-        raise ValueError("Unitaid calls-for-proposals page layout changed")
-    sec = _unitaid_section(page)
-    if not sec:
-        return []
-    out = []
-    seen = set()
-    for blk in re.split(r'<div class="item(?:\s|")', sec)[1:]:
-        tm = re.search(r"<h4[^>]*>(.*?)</h4>", blk, re.S | re.I)
-        lm = re.search(r'href="(https://unitaid\.org/call-for-proposal/[^"]+)"', blk, re.I)
-        if not tm or not lm:
-            continue
-        url = html.unescape(lm.group(1))
-        det_m = re.search(
-            r'<h[12][^>]*proposals-post-title[^>]*>(.*?)</h[12]>',
-            details.get(url) or "",
-            re.S | re.I,
-        )
-        title = (
-            text(det_m.group(1))
-            if det_m
-            else re.sub(r"(?:\.{3}|…)\s*$", "", text(tm.group(1))).strip()
-        )
-        if not title or url in seen:
-            continue
-        seen.add(url)
-        dm = re.search(r"<h5[^>]*>\s*Deadline\s*</h5>\s*<p[^>]*>(.*?)</p>", blk, re.S | re.I)
-        closing = parse_date(text(dm.group(1))) if dm else None
-        out.append(
-            call(
-                "UNITAID",
-                title,
-                url,
-                None,
-                closing,
-                "12:00 CET deadline; focus on LMICs including India",
-                areas=["Health & medicine"],
-                stype="RFP / EoI (commissioned work)",
-            )
-        )
-    return out
-
-
 def parse_gacd(page):
     if "GACD" not in page or "Active calls" not in page:
         raise ValueError("GACD current-funding-calls page layout changed")
@@ -3929,90 +3775,6 @@ def parse_rainwater(page):
     ]
 
 
-def fetch_targetals(url):
-    index = get(url, timeout=25)
-    if "Target ALS" not in index:
-        raise ValueError("Target ALS grants page layout changed")
-    start = index.find("Open Funding Opportunities")
-    end = index.find("Recently Closed Funding Opportunities", start) if start >= 0 else -1
-    sec = index[start : end if end > start else start + 25000] if start >= 0 else ""
-    links = sorted(
-        {
-            m.group(1)
-            for m in re.finditer(r'href="(https://targetals\.org/grants/[^"/]+/)"', sec, re.I)
-        }
-    )
-    details = {}
-    if links:
-        with concurrent.futures.ThreadPoolExecutor(4) as ex:
-            for u, body in zip(links[:10], ex.map(lambda l: get(l, timeout=25), links[:10])):
-                details[u] = body
-    return json.dumps({"index": index, "details": details})
-
-
-def parse_targetals(raw):
-    doc = json.loads(raw)
-    index = doc.get("index") or ""
-    details = doc.get("details") or {}
-    if "Target ALS" not in index:
-        raise ValueError("Target ALS payload invalid")
-    idx_plain = text(index)
-    out = []
-    for url, page in details.items():
-        hm = re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S | re.I)
-        title = text(hm.group(1)) if hm else ""
-        if not title:
-            continue
-        p = text(page)
-        if re.search(r"this is an in-kind grant|no funding will be provided directly", p, re.I):
-            continue
-        loi_m = re.search(
-            rf"({MONTH_PAT}\.?\s+\d{{1,2}},?\s+20\d\d)\s+Letter of Intent\s*\(LOI\)\s*Submission Deadline",
-            p,
-            re.I,
-        )
-        closing = parse_date(loi_m.group(1)) if loi_m else _first_labeled_date(p, r"LOI.*?Deadline|Submission Deadline", window=60)
-        if not closing:
-            continue
-        full_m = re.search(
-            rf"({MONTH_PAT}\.?\s+\d{{1,2}},?\s+20\d\d)\s+Full Proposal Submission Deadline",
-            p,
-            re.I,
-        )
-        open_m = re.search(
-            rf"{re.escape(title)}\s+OPEN\s+({MONTH_PAT}\.?\s+\d{{1,2}},?\s+20\d\d)",
-            idx_plain,
-            re.I,
-        )
-        opening = parse_date(open_m.group(1)) if open_m else None
-        full_d = parse_date(full_m.group(1)) if full_m else None
-        note = "LOI submission deadline; open to investigators worldwide"
-        if full_d:
-            note = f"LOI due {closing}; invited full proposals due {full_d}"
-        industry = "industry-led" in title.lower()
-        fm = re.search(r"up to\s+(\$[\d,]+(?:\s*/\s*year|\s+per\s+year)?)", p, re.I)
-        funding = f"Up to {fm.group(1)}" if fm else ("Up to $400,000/year (consortia)" if industry else None)
-        elig = (
-            "Worldwide eligible, but requires a 3–4 lab consortium led by a biotech/pharma industry Project Leader (academic labs join as collaborators)"
-            if industry
-            else None
-        )
-        out.append(
-            call(
-                "TARGETALS",
-                f"Target ALS — {title}",
-                url,
-                opening,
-                closing,
-                note,
-                eligibility=elig,
-                total_funding=funding,
-                areas=["Health & medicine", "Life sciences & biotech"],
-            )
-        )
-    return out
-
-
 FFB_FUNDING = {
     "career development": ("$75,000/year for 5 years ($375,000)", "5 years"),
     "individual investigator": ("~$100,000/year for up to 3 years ($300,000)", "Up to 3 years"),
@@ -4091,35 +3853,6 @@ def parse_curealz(page):
             total_funding="~$200,000/year average (flexible budget)",
             rolling=True,
             areas=["Health & medicine", "Life sciences & biotech"],
-        )
-    ]
-
-
-def parse_aos(page):
-    if "Kessel Fellowship" not in page:
-        raise ValueError("AOS Kessel Fellowships page layout changed")
-    p = text(page)
-    m = re.search(
-        rf"open on\s+(?P<open>\d{{1,2}}\s+{MONTH_PAT})\s+and\s+close on\s+(?P<close>\d{{1,2}}\s+{MONTH_PAT}\s+20\d\d)",
-        p,
-        re.I,
-    )
-    closing = parse_date(m.group("close")) if m else _first_labeled_date(p, r"close on|deadline", window=60)
-    if not closing:
-        return []
-    opening = _pair_open_year(m.group("open"), closing) if m else None
-    return [
-        call(
-            "AOS",
-            "AOS Kessel Fellowships for Ornithological Research",
-            SOURCES["AOS"]["url"],
-            opening,
-            closing,
-            "11:59 PM US ET via AOS Member Portal; Indian citizens exempt from AOS membership (tenure-track Ph.D.-granting faculty ineligible)",
-            total_funding="$15,000 ($30,000 for Arctic research)",
-            duration="2 years",
-            areas=["Life sciences & biotech", "Energy, climate & environment"],
-            stype="Research grant",
         )
     ]
 
@@ -4679,36 +4412,6 @@ def parse_impetus(page):
     ]
 
 
-def parse_bgci(page):
-    if "Global Botanic Garden Fund" not in page:
-        raise ValueError("BGCI Global Botanic Garden Fund page layout changed")
-    today = datetime.date.today().isoformat()
-    # per section, so another track's closed banner can't hide an open one
-    sections = re.findall(r'<section[^>]*class="[^"]*section-topic[^"]*"[^>]*>(.*?)</section>', page, re.S | re.I)
-    chunks = [text(s) for s in sections if "Leon Levy" not in s] or [text(page)]
-    best = None
-    for chunk in chunks:
-        if re.search(r"now closed|currently closed", chunk, re.I):
-            continue
-        d = _first_labeled_date(chunk, r"deadline|closes?|due", window=60)
-        if d and d >= today and (best is None or d < best):
-            best = d
-    if not best:
-        return []
-    return [
-        call(
-            "BGCI",
-            f"BGCI Global Botanic Garden Fund ({best[:4]})",
-            SOURCES["BGCI"]["url"],
-            None,
-            best,
-            "Plant conservation grants for botanic gardens, arboreta & seed banks worldwide (BGCI membership required for disbursement)",
-            total_funding="USD $750–$5,000 (up to $6,500 for GGI/GCC)",
-            areas=["Life sciences & biotech", "Energy, climate & environment"],
-        )
-    ]
-
-
 SOURCES = {
     # Indian public agencies
     "ANRF": {
@@ -4966,18 +4669,7 @@ SOURCES = {
         "parse": parse_tbd,
         "allow_empty": True,
     },
-    # Indian public & global life-science grant funders
-    "DOP": {
-        "url": "https://www.pharma-dept.gov.in/en/schemes",
-        "parse": parse_dop,
-        "allow_empty": True,
-    },
-    "UNITAID": {
-        "url": "https://unitaid.org/calls-for-proposals/",
-        "fetch": fetch_unitaid,
-        "parse": parse_unitaid,
-        "allow_empty": True,
-    },
+    # Global life-science grant funders
     "GACD": {
         "url": "https://www.gacd.org/funding/current-funding-calls",
         "parse": parse_gacd,
@@ -5000,12 +4692,6 @@ SOURCES = {
         "parse": parse_rainwater,
         "allow_empty": True,
     },
-    "TARGETALS": {
-        "url": "https://targetals.org/grants/",
-        "fetch": fetch_targetals,
-        "parse": parse_targetals,
-        "allow_empty": True,
-    },
     "FFB": {
         "url": "https://www.fightingblindness.org/grants-and-award-programs",
         "parse": parse_ffb,
@@ -5014,11 +4700,6 @@ SOURCES = {
     "CUREALZ": {
         "url": "https://curealz.org/the-research/grant-process/",
         "parse": parse_curealz,
-        "allow_empty": True,
-    },
-    "AOS": {
-        "url": "https://americanornithology.org/awards-grants/research-grants/kessel-fellowships/",
-        "parse": parse_aos,
         "allow_empty": True,
     },
     "MBZFUND": {
@@ -5093,11 +4774,6 @@ SOURCES = {
     "IMPETUS": {
         "url": "https://norn.group/impetus-grants/round-4",
         "parse": parse_impetus,
-        "allow_empty": True,
-    },
-    "BGCI": {
-        "url": "https://www.bgci.org/our-work/sharing-knowledge-and-resources/global-botanic-garden-fund/",
-        "parse": parse_bgci,
         "allow_empty": True,
     },
 }
@@ -6180,31 +5856,7 @@ def selftest():
         and "2027-02-25" in tbd[0]["deadline_note"]
     )
 
-    # Indian public & global life-science grant funders
-    dop = parse_dop(
-        '<tr><td>Promotion of Research and Innovation in Pharma MedTech Sector (PRIP)</td><td><a href="/sites/default/files/Scheme_Guidelines_Final.pdf">Guidelines</a></td></tr>'
-    )
-    assert len(dop) == 1 and dop[0]["url"].endswith("Scheme_Guidelines_Final.pdf")
-    uni = parse_unitaid(
-        '<div class="open-proposal-list"><div class="item my-3"><h4>TB and Hepatitis C Care...</h4>'
-        '<div class="item-link"><a href="https://unitaid.org/call-for-proposal/?sf_id=123">Learn more</a></div>'
-        "<h5>Deadline</h5><p>Monday, 01 March 2027 at 12:00 CET</p></div></div>"
-        "Previous funding opportunities <div class=\"item\"><h4>Old</h4><a href=\"https://unitaid.org/call-for-proposal/?sf_id=9\">x</a></div>"
-    )
-    assert len(uni) == 1 and uni[0]["closing_date"] == "2027-03-01" and uni[0]["title"] == "TB and Hepatitis C Care"
-    uni2 = parse_unitaid(
-        json.dumps(
-            {
-                "index": '<div class="open-proposal-list"><div class="item my-3"><h4>TB Care in...</h4>'
-                '<div class="item-link"><a href="https://unitaid.org/call-for-proposal/?sf_id=123">Learn more</a></div>'
-                "<h5>Deadline</h5><p>Monday, 01 March 2027 at 12:00 CET</p></div></div>",
-                "details": {
-                    "https://unitaid.org/call-for-proposal/?sf_id=123": '<h2 class="proposals-post-title">TB Care in High-Transmission Settings</h2>'
-                },
-            }
-        )
-    )
-    assert len(uni2) == 1 and uni2[0]["title"] == "TB Care in High-Transmission Settings"
+    # Global life-science grant funders
     gacd = parse_gacd(
         'GACD Active calls <a href="/funding/current-funding-calls/12th-call">12th</a> '
         "The 12th GACD Call NCD in Children and Young People: EC opened on 29 October 2026 and will close on 17 February 2027. "
@@ -6229,18 +5881,6 @@ def selftest():
         "Rainwater Sprint to Lead Letter of Intent Submission Dates December 1, 2026 – January 11, 2027 up to $400,000 in direct costs"
     )
     assert len(rw) == 1 and rw[0]["opening_date"] == "2026-12-01" and rw[0]["closing_date"] == "2027-01-11"
-    tals = parse_targetals(
-        json.dumps(
-            {
-                "index": "Target ALS Open Funding Opportunities Industry-Led Consortia OPEN NOVEMBER 9, 2026 Recently Closed Funding Opportunities",
-                "details": {
-                    "https://targetals.org/grants/industry-led-consortia/": "<h1>Industry-Led Consortia</h1> January 18 2027 Letter of Intent (LOI) Submission Deadline April 5 2027 Full Proposal Submission Deadline",
-                    "https://targetals.org/grants/in-vivo-target-validation/": "<h1>In Vivo Target Validation</h1> This is an in-kind grant. January 18 2027 Submission Deadline",
-                },
-            }
-        )
-    )
-    assert len(tals) == 1 and tals[0]["opening_date"] == "2026-11-09" and tals[0]["closing_date"] == "2027-01-18" and "2027-04-05" in tals[0]["deadline_note"] and "biotech/pharma" in tals[0]["eligibility"]
     ffb = parse_ffb(
         'Foundation Fighting Blindness Timetable of Application Deadlines <table>'
         '<tr><td>Award</td><td>LOI Deadline</td><td>Application Deadline</td></tr>'
@@ -6253,8 +5893,6 @@ def selftest():
         ("FFB Individual Investigator Research Award", "2026-10-08"),
     ]
     assert parse_curealz("CureAlz proposals are accepted on a rolling basis.")[0]["rolling"] is True
-    aos = parse_aos("Kessel Fellowships Applications will open on 1 December and close on 31 January 2027 at 11:59pm ET")
-    assert len(aos) == 1 and aos[0]["opening_date"] == "2026-12-01" and aos[0]["closing_date"] == "2027-01-31" and "exempt" in aos[0]["eligibility"]
     mbz = parse_mbzfund("Mohamed bin Zayed January Window Opens 04/01/27 Closes 31/01/27 May Window Opens 01/05/27 Closes 31/05/27")
     assert [(c["opening_date"], c["closing_date"]) for c in mbz] == [("2027-01-04", "2027-01-31"), ("2027-05-01", "2027-05-31")]
     isn = parse_isneph("ISN Clinical Research submit by March 1 round on May 1")
@@ -6301,12 +5939,6 @@ def selftest():
     assert parse_gfi("Good Food Institute Current opportunities Our Research Grant Program is not currently accepting submissions Recent opportunities") == []
     imp = parse_impetus("Impetus Grants We're raising $15M. Once commitments reach $15M, we'll open applications.")
     assert len(imp) == 1 and imp[0]["closing_date"] is None
-    assert parse_bgci('Global Botanic Garden Fund <section class="section-topic">Member Grants are now closed for 2026.</section>') == []
-    bgci_open = parse_bgci(
-        'Global Botanic Garden Fund <section class="section-topic">Member Grants are now closed for 2026.</section>'
-        '<section class="section-topic">International Day of Education Grants deadline 15 February 2028.</section>'
-    )
-    assert len(bgci_open) == 1 and bgci_open[0]["closing_date"] == "2028-02-15"
     print("selftest ok")
 
 
